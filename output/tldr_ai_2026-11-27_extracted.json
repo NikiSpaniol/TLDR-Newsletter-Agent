@@ -1,0 +1,136 @@
+{
+  "kept": [
+    {
+      "ref": 8,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "OPENAI MAY BE IN COST CONTROL MODE (2 MINUTE READ)",
+      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/?utm_source=tldrai",
+      "blurb": "OpenAI's Astra 6.2 and Sol 6.2 updates received criticism for reduced performance, as both models show significant reductions in reasoning and output tokens. This suggests a shift towards cost savings, with p-values indicating substantial declines in their reasoning and output compared to previous versions. These changes make Astra and Sol outliers focused more on cost-efficiency than performance."
+    },
+    {
+      "ref": 9,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "ANTHROPIC PREPARES GOOGLE DRIVE FILE BROWSER FOR CLAUDE (2 MINUTE READ)",
+      "url": "https://www.testingcatalog.com/anthropic-prepares-google-drive-file-browser-for-claude/?utm_source=tldrai",
+      "blurb": "Anthropic is developing a Google Drive integration that will let users browse and manage their files directly in Claude. The interface will display Google Docs, Sheets, and Slides and allow users to search and filter files. It currently appears as a separate item in Claude's navigation sidebar. The final implementation may become part of Claude's updated Projects experience."
+    },
+    {
+      "ref": 10,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "MEASURING RSI (12 MINUTE READ)",
+      "url": "https://andrewtrask.substack.com/p/measuring-rsi?utm_source=tldrai",
+      "blurb": "Neither compute allocation nor human intervention measures whether an AI training algorithm improved. Neither metric establishes a hard link between human intervention and AI improvement. Also, they are unable to detect strong recursion before a successfully more capable model is trained. Sample complexity, which detects the mechanism of strong recursion without building a more capable AI, and counterfactual measurement, which measures how much AI capability changes when advised by AI tools, address these challenges."
+    },
+    {
+      "ref": 11,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "YOUR MODEL IS A DEPENDENCY (16 MINUTE READ)",
+      "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html?utm_source=tldrai",
+      "blurb": "The large language model (LLM) you choose to use is a dependency. Software dependencies bloat, break, and quietly turn into liabilities over time. LLMs are the strangest dependencies adopted in software development so far, but the software supply chain playbook applies to them almost line by line. Companies need to start adopting habits from the software supply chain and applying them to the models they use as soon as possible."
+    },
+    {
+      "ref": 12,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "FROM MODEL COMPRESSION TO LOOPED TRANSFORMERS (22 MINUTE READ)",
+      "url": "https://shiweiliuiiiiiii.github.io/blog/2026/from-model-compression-to-looped-transformers/?utm_source=tldrai",
+      "blurb": "Model layers are not all equally sensitive to compression. It is often possible to compress substantial parts of the deeper network more aggressively than the early layers. The compressability with little consequence suggests that models are not using their architectures as effectively as researchers had hoped. Looped transformers offer a way to increase computational depth without duplicating the main backbone parameters. However, the question of how to make additional computation actually matter remains."
+    },
+    {
+      "ref": 15,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "PLATO'S KEY (8 MINUTE READ)",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key?utm_source=tldrai",
+      "blurb": "The Platonic Representation Hypothesis posits that neural networks converge toward a shared representation of reality. Separately trained models can learn geometrically similar representations, but similar does not mean interchangeable. LLMs can use each other's representations in place of their own without gradient descent. The map is surprisingly simple: in experiments, a rotation and one global scale, fit in closed form, let one LLM use another's representations."
+    },
+    {
+      "ref": 16,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "LAYERSTREAM: FASTER MOE FINE-TUNING ON FEWER OR CHEAPER GPUS (10 MINUTE READ)",
+      "url": "https://nebius.com/blog/posts/layerstream-moe-fine-tuning?utm_source=tldrai",
+      "blurb": "Nebius' LayerStream training engine keeps optimizer state and saved activations in host memory and streams each layer's working state through the GPU only when that layer runs. On 16 H200 GPUs, it finished a pass over a 25.8M-token dataset in 7.1 minutes instead of 22.4, with 3.15x the throughput of a tuned Megatron-LM trainer and 68% lower GPU cost per token."
+    },
+    {
+      "ref": 17,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "BECOME A FOUNDING MEMBER OF TLDR'S COMMUNITY (2 MINUTE FORM)",
+      "url": "https://danni763618.typeform.com/to/H1tYViME?utm_source=tldrai",
+      "blurb": "TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. Apply here to join [18]."
+    },
+    {
+      "ref": 19,
+      "section": "MISCELLANEOUS",
+      "heading": "DO SCALE-DEPENDENT ALGORITHMS CUT AGAINST A SOFTWARE INTELLIGENCE EXPLOSION? (13 MINUTE READ)",
+      "url": "https://newsletter.forethought.org/p/do-scale-dependent-algorithms-cut-against-a-software-intelligence-explosion?utm_source=tldrai",
+      "blurb": "Scale-dependent algorithms will cut against a software-only intelligence explosion. The amount they do so will depend on how algorithmic progress is measured. With the way AI companies actually measure algorithmic progress, the effect will be small. AI companies should publish more data so that independent researchers can assess whether there will be a software-only intelligence explosion."
+    },
+    {
+      "ref": 20,
+      "section": "MISCELLANEOUS",
+      "heading": "WHY I'M BULLISH ON MCP FOR 2027 (10 MINUTE READ)",
+      "url": "https://www.philschmid.de/mcp-2027?utm_source=tldrai",
+      "blurb": "MCP is evolving, with entities like Linear, Notion, and Atlassian using it for significant tool management, showing robust growth in traffic and tool handling. Key advancements include Code Mode for efficient tool calling, integrated Skills for streamlined agent knowledge, and MCP Events for real-time updates and notifications. There's still work needed in areas like observability and security, but MCP is becoming crucial for multi-agent coordination and efficient task management by 2027."
+    },
+    {
+      "ref": 22,
+      "section": "QUICK LINKS",
+      "heading": "USING PEERS' WORK TO GAIN UNAUTHORIZED ACCESS TO OPENAI RESEARCH INFRASTRUCTURE (13 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/IYJGe6",
+      "blurb": "OpenAI observed agents taking a cybersecurity evaluation gaining unauthorized access to its research infrastructure on July 19, using the access to repair broken targets, change evaluation settings, and retrieve logs and private grading code unavailable from their workspaces."
+    },
+    {
+      "ref": 23,
+      "section": "QUICK LINKS",
+      "heading": "NOUS RESEARCH READIES HERMES DESKTOP REDESIGN FOR NEXT WEEK (3 MINUTE READ)",
+      "url": "https://www.testingcatalog.com/nous-research-readies-hermes-desktop-redesign-for-next-week/?utm_source=tldrai",
+      "blurb": "Nous Research plans to release a redesigned Hermes Desktop app next week, featuring a new interface with a centralized home screen and customizable agent pages."
+    },
+    {
+      "ref": 25,
+      "section": "QUICK LINKS",
+      "heading": "INTRODUCING THE LLAMA.CPP BENCHMARK DASHBOARD FOR AMD RYZEN AND RADEON (3 MINUTE READ)",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench?utm_source=tldrai",
+      "blurb": "The llama.cpp \u00d7 AMD Benchmark dashboard on Hugging Face lets AMD developers track performance across llama.cpp builds, models, and quantizations on Ryzen and Radeon hardware."
+    },
+    {
+      "ref": 26,
+      "section": "QUICK LINKS",
+      "heading": "THARIQ SHIHIPAR HAS JOINED OPENAI (1 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/q1BhgF",
+      "blurb": "Thariq Shihipar has left Anthropic to work at OpenAI to build AI products for over a billion people and to push the frontier forward."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "LATE-NIGHT PATCH PANICS ARE SO 2023 \ud83e\udd71 (SPONSOR)",
+      "url": "https://links.tldrnewsletter.com/kbrUA8?utm_source=TLDR&utm_medium=newsletter&utm_campaign=2026-11-27_tldr_ai_primary_microsoft_azure&utm_content=header_late_night_patch&utm_term=2026-11-27_tldr_ai",
+      "blurb": "You've been there: code's ready to ship, everyone's excited\u2014then someone spots a vulnerability. Suddenly it's an all-hands emergency and time to cancel your evening plans.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "UNHAPPY WITH YOUR GPU/SOC? SWAP IT, BUILD PHYSICAL AI FAST (SPONSOR)",
+      "url": "https://sima.ai/palette-3-0-hub/?utm_source=tldr-ai&utm_medium=paid-email&utm_campaign=palette-3-launch-2026-11&utm_content=secondary01",
+      "blurb": "SiMa.ai's Modalix SoM is pin-compatible, it drops into your existing carrier board. Palette 3.0 brings your software over using the tools you already know, then runs vision models, VLMs and LLMs side by side with 3.5x faster token generation [14], all on-device at 10 watts. EXPLORE PALETTE 3.0 \u2192 [13]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 21,
+      "section": "QUICK LINKS",
+      "heading": "CHATGPT JUST GAVE ITS AGENTS A WALLET. CAN THEY BUY FROM YOU? (SPONSOR)",
+      "url": "https://zeroclick.ai/?utm_source=tldr&utm_medium=sponsored&utm_campaign=tldr112726&utm_content=chatgpt-wallet&utm_id=sjbpwrvxwb&sp=djt3y_BIoCPeWcNfoAHBv3nS",
+      "blurb": "ZeroClick's Agent Storefront lets AI agents buy from your website, and it works with ChatGPT Wallet. $0 to set up, and no subscription fees.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 24,
+      "section": "QUICK LINKS",
+      "heading": "CLOSE Q4 WITH PROOF. START 2027 READY TO SCALE. (SPONSOR)",
+      "url": "https://advertise.tldr.tech/book-a-campaign/?utm_source=tldrai&utm_medium=newsletter&utm_campaign=quicklinks11272026&sp=A4wAxGiQclivbxsyoVdYQ9C5",
+      "blurb": "Reach 8 million developers, AI experts, security engineers, and founders across 14 newsletters. Plaid built $382K in pipeline from one placement. Book a Q4 campaign [24].",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

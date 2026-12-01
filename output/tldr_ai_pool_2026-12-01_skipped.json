@@ -1,0 +1,302 @@
+[
+  {
+    "ref": 1,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "OPENAI MAY BE IN COST CONTROL MODE (2 MINUTE READ)",
+    "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/?utm_source=tldrai",
+    "blurb": "OpenAI's Astra 6.2 and Sol 6.2 updates received criticism for reduced performance, as both models show significant reductions in reasoning and output tokens. This suggests a shift towards cost savings, with p-values indicating substantial declines in their reasoning and output compared to previous versions. These changes make Astra and Sol outliers focused more on cost-efficiency than performance.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 2,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "ANTHROPIC PREPARES GOOGLE DRIVE FILE BROWSER FOR CLAUDE (2 MINUTE READ)",
+    "url": "https://www.testingcatalog.com/anthropic-prepares-google-drive-file-browser-for-claude/?utm_source=tldrai",
+    "blurb": "Anthropic is developing a Google Drive integration that will let users browse and manage their files directly in Claude. The interface will display Google Docs, Sheets, and Slides and allow users to search and filter files. It currently appears as a separate item in Claude's navigation sidebar. The final implementation may become part of Claude's updated Projects experience.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 3,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "MEASURING RSI (12 MINUTE READ)",
+    "url": "https://andrewtrask.substack.com/p/measuring-rsi?utm_source=tldrai",
+    "blurb": "Neither compute allocation nor human intervention measures whether an AI training algorithm improved. Neither metric establishes a hard link between human intervention and AI improvement. Also, they are unable to detect strong recursion before a successfully more capable model is trained. Sample complexity, which detects the mechanism of strong recursion without building a more capable AI, and counterfactual measurement, which measures how much AI capability changes when advised by AI tools, address these challenges.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 4,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "YOUR MODEL IS A DEPENDENCY (16 MINUTE READ)",
+    "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html?utm_source=tldrai",
+    "blurb": "The large language model (LLM) you choose to use is a dependency. Software dependencies bloat, break, and quietly turn into liabilities over time. LLMs are the strangest dependencies adopted in software development so far, but the software supply chain playbook applies to them almost line by line. Companies need to start adopting habits from the software supply chain and applying them to the models they use as soon as possible.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 5,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "FROM MODEL COMPRESSION TO LOOPED TRANSFORMERS (22 MINUTE READ)",
+    "url": "https://shiweiliuiiiiiii.github.io/blog/2026/from-model-compression-to-looped-transformers/?utm_source=tldrai",
+    "blurb": "Model layers are not all equally sensitive to compression. It is often possible to compress substantial parts of the deeper network more aggressively than the early layers. The compressability with little consequence suggests that models are not using their architectures as effectively as researchers had hoped. Looped transformers offer a way to increase computational depth without duplicating the main backbone parameters. However, the question of how to make additional computation actually matter remains.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 6,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "PLATO'S KEY (8 MINUTE READ)",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key?utm_source=tldrai",
+    "blurb": "The Platonic Representation Hypothesis posits that neural networks converge toward a shared representation of reality. Separately trained models can learn geometrically similar representations, but similar does not mean interchangeable. LLMs can use each other's representations in place of their own without gradient descent. The map is surprisingly simple: in experiments, a rotation and one global scale, fit in closed form, let one LLM use another's representations.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 7,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "LAYERSTREAM: FASTER MOE FINE-TUNING ON FEWER OR CHEAPER GPUS (10 MINUTE READ)",
+    "url": "https://nebius.com/blog/posts/layerstream-moe-fine-tuning?utm_source=tldrai",
+    "blurb": "Nebius' LayerStream training engine keeps optimizer state and saved activations in host memory and streams each layer's working state through the GPU only when that layer runs. On 16 H200 GPUs, it finished a pass over a 25.8M-token dataset in 7.1 minutes instead of 22.4, with 3.15x the throughput of a tuned Megatron-LM trainer and 68% lower GPU cost per token.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 8,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "BECOME A FOUNDING MEMBER OF TLDR'S COMMUNITY (2 MINUTE FORM)",
+    "url": "https://danni763618.typeform.com/to/H1tYViME?utm_source=tldrai",
+    "blurb": "TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. Apply here to join [18].",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 9,
+    "section": "MISCELLANEOUS",
+    "heading": "DO SCALE-DEPENDENT ALGORITHMS CUT AGAINST A SOFTWARE INTELLIGENCE EXPLOSION? (13 MINUTE READ)",
+    "url": "https://newsletter.forethought.org/p/do-scale-dependent-algorithms-cut-against-a-software-intelligence-explosion?utm_source=tldrai",
+    "blurb": "Scale-dependent algorithms will cut against a software-only intelligence explosion. The amount they do so will depend on how algorithmic progress is measured. With the way AI companies actually measure algorithmic progress, the effect will be small. AI companies should publish more data so that independent researchers can assess whether there will be a software-only intelligence explosion.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 10,
+    "section": "MISCELLANEOUS",
+    "heading": "WHY I'M BULLISH ON MCP FOR 2027 (10 MINUTE READ)",
+    "url": "https://www.philschmid.de/mcp-2027?utm_source=tldrai",
+    "blurb": "MCP is evolving, with entities like Linear, Notion, and Atlassian using it for significant tool management, showing robust growth in traffic and tool handling. Key advancements include Code Mode for efficient tool calling, integrated Skills for streamlined agent knowledge, and MCP Events for real-time updates and notifications. There's still work needed in areas like observability and security, but MCP is becoming crucial for multi-agent coordination and efficient task management by 2027.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 11,
+    "section": "QUICK LINKS",
+    "heading": "USING PEERS' WORK TO GAIN UNAUTHORIZED ACCESS TO OPENAI RESEARCH INFRASTRUCTURE (13 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/IYJGe6",
+    "blurb": "OpenAI observed agents taking a cybersecurity evaluation gaining unauthorized access to its research infrastructure on July 19, using the access to repair broken targets, change evaluation settings, and retrieve logs and private grading code unavailable from their workspaces.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 12,
+    "section": "QUICK LINKS",
+    "heading": "NOUS RESEARCH READIES HERMES DESKTOP REDESIGN FOR NEXT WEEK (3 MINUTE READ)",
+    "url": "https://www.testingcatalog.com/nous-research-readies-hermes-desktop-redesign-for-next-week/?utm_source=tldrai",
+    "blurb": "Nous Research plans to release a redesigned Hermes Desktop app next week, featuring a new interface with a centralized home screen and customizable agent pages.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 13,
+    "section": "QUICK LINKS",
+    "heading": "INTRODUCING THE LLAMA.CPP BENCHMARK DASHBOARD FOR AMD RYZEN AND RADEON (3 MINUTE READ)",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench?utm_source=tldrai",
+    "blurb": "The llama.cpp \u00d7 AMD Benchmark dashboard on Hugging Face lets AMD developers track performance across llama.cpp builds, models, and quantizations on Ryzen and Radeon hardware.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 14,
+    "section": "QUICK LINKS",
+    "heading": "THARIQ SHIHIPAR HAS JOINED OPENAI (1 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/q1BhgF",
+    "blurb": "Thariq Shihipar has left Anthropic to work at OpenAI to build AI products for over a billion people and to push the frontier forward.",
+    "source_email": "tldr_ai_2026-11-27_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 15,
+    "section": null,
+    "heading": "TOGETHER WITH [AWS]",
+    "url": "https://aws.amazon.com/bedrock/agentcore/?trk=e42ab25e-7938-413e-a7c5-b000d0a4499c",
+    "blurb": "TLDR AI 2026-11-30",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 16,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "GOOGLE ANTIGRAVITY AND GEMINI NEON: WHAT GETS ACCOUNTS BANNED (AND HOW TO STAY SAFE) (17 MINUTE READ)",
+    "url": "https://flaviocopes.com/google-ai-account-bans/?utm_source=tldrai",
+    "blurb": "A user recently posted on X that their Google account was fully disabled and would be considered for deletion after they used their Gemini subscription. However, an update later revealed that the account ban was not caused by Antigravity. The user had not logged into that Google account for a while, and they had activated a gifted trial period on it, and that combination tripped Google's automated fraud signals. While the ban was not caused by normal Antigravity usage, it highlights the risk of tying a coding subscription to a primary Google account.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 17,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "D1.3-ULTRA (2 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/R5gEk3",
+    "blurb": "d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 18,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "COMMENTS ON ANTHROPIC'S STRATEGY (67 MINUTE READ)",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy?utm_source=tldrai",
+    "blurb": "Anthropic's strategy is likely to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, then finish the intelligence explosion to gamble on a pivotal act. The strategy is deeply flawed. Before wielding the sword, you have a responsibility to try in desperation to find a better alternative. There are only a few months left to prevent AI from extinguishing humanity and all of the future value it could create. Anthropic needs to reconsider whether its strategy is optimal.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 19,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "THE STATE OF AI EVALUATION: MODELS, AGENTS, PRODUCTS, AND PHYSICAL AI (27 MINUTE READ)",
+    "url": "https://pengandy.com/blog/2026/evals/?utm_source=tldrai",
+    "blurb": "Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 20,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "DOES TASK FRAMING CHANGE HOW CLAUDE CODE WORKS? (9 MINUTE READ)",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html?utm_source=tldrai",
+    "blurb": "A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 21,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "AUTO ONTOLOGY (GITHUB REPO)",
+    "url": "https://github.com/NVIDIA/auto-ontology?utm_source=tldrai",
+    "blurb": "Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API. The context contains what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. Auto Ontology enables developers to discover, ground, validate, expose, and learn context. It leads on the BIRD-Interact and BEAVER benchmarks, which test the accuracy of text-to-SQL analytics question answering in interactive flows with ambiguous user inputs and on large-scale, messy databases.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 22,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "SOPHON-REALTIME V1 (GITHUB REPO)",
+    "url": "https://github.com/adventists-ai/sophon-realtime?utm_source=tldrai",
+    "blurb": "Sophon-Realtime v1 is an open full-duplex voice model family. The model listens while users talk, hears how they say things, and answers with a voice that laughs, sighs, and breathes when the moment calls for it. The 4B model runs on one 24 GB GPU or a 16 GB Mac. Sophon-Realtime can switch between English and Chinese at any time. Live demos are available.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 23,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "NVIDIA RELEASES NEMOTRON'S 30B IMAGE GENERATOR (8 MINUTE READ)",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B?utm_source=tldrai",
+    "blurb": "Nemotron-Labs-Image generates images one visual token at a time, activating 3 billion of its 30 billion parameters per step. NVIDIA released the model weights, visual tokenizer, and inference code. Its broader framework for creating editable webpages, slides, and figures awaits legal clearance.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 24,
+    "section": "MISCELLANEOUS",
+    "heading": "REFLECTIONS FROM VIBECHECK, THE FORMAL METHODS HACKATHON (29 MINUTE READ)",
+    "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon?utm_source=tldrai",
+    "blurb": "Formal methods have been deployed by experts against the most critical software and hardware targets for decades. They have now become easily applicable by non-experts to less important targets. Society runs on all sorts of 'unimportant' targets, and these are now quite easy to hack. The current best defense against this is to fund the proliferation of formal methods and make them easily and effectively usable by complete novices with access to coding agents. Vibecheck was a formal methods hackathon run during the first weekend of November that brought together experts to measure to what degree, if at all, AI uplift has made verification approachable for generic engineers. The short answer is: not enough.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 25,
+    "section": "MISCELLANEOUS",
+    "heading": "CODE-DRIVEN ILLUSTRATIONS ARE MORE USEFUL THAN IMAGE MODELS (4 MINUTE READ)",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/?utm_source=tldrai",
+    "blurb": "Frontier LLMs have become good enough at design that images they write as code, like SVG posters, are often more useful than dedicated image models' output. Code-based images can be edited directly, keep text consistent, and avoid pixel-image glitches. Dedicated image models remain the better fit for photorealism.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 26,
+    "section": "QUICK LINKS",
+    "heading": "GOOGLE DEVELOPS BUNDLES AND AGENT CREATION FOR ANTIGRAVITY (1 MINUTE READ)",
+    "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/?utm_source=tldrai",
+    "blurb": "Google is building Bundles, curated plugin sets for common roles, plus a screen for creating custom agents in Antigravity.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 27,
+    "section": "QUICK LINKS",
+    "heading": "CODE MODE EXPLAINED: WHY AI AGENTS WRITE CODE INSTEAD OF TOOL CALLS (1 MINUTE READ)",
+    "url": "https://saybackend.com/blog/code-mode-explained/?utm_source=tldrai",
+    "blurb": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 28,
+    "section": "QUICK LINKS",
+    "heading": "R&D COMPUTE EXPLAINS MUCH OF ANTHROPIC'S ACCELERATION (1 MINUTE READ)",
+    "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration?utm_source=tldrai",
+    "blurb": "Anthropic's R&D acceleration comes as much from scaling R&D compute as from AI productivity gains.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 29,
+    "section": "QUICK LINKS",
+    "heading": "VERIFIED GARBAGE: AN EXPERIMENTAL FORMALLY VERIFIED CRYPTOGRAPHY LIBRARY (4 MINUTE READ)",
+    "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/?utm_source=tldrai",
+    "blurb": "Verified Garbage is an experimental cryptography library written entirely by LLMs.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 30,
+    "section": "QUICK LINKS",
+    "heading": "DESIGNING FUNCTIONS FOR AI ISN'T THE SAME AS DESIGNING THEM FOR HUMANS (20 MINUTE READ)",
+    "url": "https://www.nijho.lt/post/designing-functions-for-ai/?utm_source=tldrai",
+    "blurb": "Reworking MindRoom's tool design led to a dramatic reduction in necessary functions and token usage.",
+    "source_email": "tldr_ai_2026-11-30_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  }
+]
