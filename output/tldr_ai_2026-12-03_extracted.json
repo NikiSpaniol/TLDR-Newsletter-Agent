@@ -1,0 +1,143 @@
+{
+  "kept": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "TOGETHER WITH [AWS]",
+      "url": "https://aws.amazon.com/quick/?trk=f282ec0e-eb1a-47e6-90f9-e90380cb06bf&sc_channel=display+ads",
+      "blurb": "TLDR AI 2026-12-03"
+    },
+    {
+      "ref": 5,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "GEMINI 4 LIVE AND GEMINI 4 LIVE TRANSLATE (7 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/?utm_source=tldrai",
+      "blurb": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live."
+    },
+    {
+      "ref": 6,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "JEFF DEAN'S NEW STARTUP DISCOVERY LOOP RAISES WHOPPING $1.2B SEED (5 MINUTE READ)",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/?utm_source=tldrai",
+      "blurb": "Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. The startup plans to use AI to conduct research experiments, with the results presumably eventually being turned into products. It has so far built a scalable version control system, a distributed file system, a cluster scheduling system, and a coding harness organized around collaboration. Building its own in-house tools gives the startup more control over the experiments it can run and allows it to automatically improve its systems based on the resulting observations."
+    },
+    {
+      "ref": 8,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "THE BITTER LESSON FOR AGENT MEMORY (26 MINUTE READ)",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory?utm_source=tldrai",
+      "blurb": "Memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time. Allowing an agent to run SQL queries and search over its own event log beats or matches specialized memory systems in all major memory benchmarks and scales with model intelligence."
+    },
+    {
+      "ref": 9,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "PLAYING WITH INKLING-2-MINI, A SMALL OPEN SOURCE MODEL (4 MINUTE READ)",
+      "url": "https://rnikhil.com/2026/12/02/playing-with-inkling-mini?utm_source=tldrai",
+      "blurb": "Inkling-2-Mini LoRA is a 3.4B model trained for $0 on Tinker. It was trained on 619 real human tweets from 64 accounts. The model beats Opus 5.5 10/10 on sounding human. This post looks at how to train and run the model locally."
+    },
+    {
+      "ref": 10,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "DISTILLKIT (1 MINUTE READ)",
+      "url": "https://www.arcee.ai/tools/distillkit?utm_source=tldrai",
+      "blurb": "DistillKit provides easy-to-use tools to research, explore, and adopt open-source LLM distillation methods. It supports logit-based distillation and hidden states-based distillation. Support for Supervised Fine-tuning, DPO, and CPT is planned. DistillKit can be used with both online and offline distillation workflows."
+    },
+    {
+      "ref": 11,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "INTRODUCING RSI BENCH: MEASURING WHETHER AI AGENTS CAN IMPROVE THEMSELVES (8 MINUTE READ)",
+      "url": "https://labs.scale.com/blog/rsi-bench?utm_source=tldrai",
+      "blurb": "RSI Bench was developed with the help of 60 AI researchers, who contributed 45 tasks that span 10 areas of AI research and development. The benchmark asks agents to choose experiments, interpret results, and produce improvements that hold up under independent evaluation. To achieve recursive self-improvement, AI agents need to be at least proficient at these tasks. Initial tests found that recursive self-improvement isn't here yet."
+    },
+    {
+      "ref": 12,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "OPENAI'S MCPFS (GITHUB REPO)",
+      "url": "https://github.com/openai/mcpfs?utm_source=tldrai",
+      "blurb": "OpenAI's mcpfs turns MCP servers into a read-only filesystem that can be mounted locally or inside a Linux virtual machine. Each resource becomes a file, each skill a directory, and each tool a script that runs from the shell."
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "JOIN 4,700 BUILDERS IN TLDR COMMUNITY (<1 MINUTE)",
+      "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=newsletter&utm_campaign=2026-12-03&em-tldr=95c45f08a08003358a2af4444efb3d63c65a28cf252e5109496e4846d42baf82",
+      "blurb": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started. [13]"
+    },
+    {
+      "ref": 14,
+      "section": "MISCELLANEOUS",
+      "heading": "THE DEMAND FOR FRONTIER INTELLIGENCE (2 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/iyEBFJ",
+      "blurb": "Weekly requests to OpenAI's top reasoning models grew 3.5-fold per active business user between April and late November. Overall requests per user grew 1.4-fold over the same period."
+    },
+    {
+      "ref": 15,
+      "section": "MISCELLANEOUS",
+      "heading": "QUADRILLION'S QUALIA RUNS RESEARCH EXPERIMENTS IN PARALLEL (3 MINUTE READ)",
+      "url": "https://quadrillion.ai/qualia?utm_source=tldrai",
+      "blurb": "Qualia, an autonomous AI researcher, streamlines the ML research process by running experiments, interpreting results, and suggesting new directions. It allows for training transformers and testing improvements on WikiText-103 using scalable workflows and data preprocessing. With collaborative cloud capabilities, Qualia offers traceable findings in a shared knowledge graph and delivers publication-ready writeups."
+    },
+    {
+      "ref": 16,
+      "section": "QUICK LINKS",
+      "heading": "DELETE THE PAPER, BEAT THE AUTHORS: FRONTIERCS 2 (9 MINUTE READ)",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/?utm_source=tldrai",
+      "blurb": "FrontierCS 2 is a benchmark of 48 tasks built by deleting the core code from a published paper's repository."
+    },
+    {
+      "ref": 17,
+      "section": "QUICK LINKS",
+      "heading": "DEVIN GETS A GPU (8 MINUTE READ)",
+      "url": "https://devin.ai/blog/devin-gets-a-gpu?utm_source=tldrai",
+      "blurb": "Cognition launched GPU support for Devin's cloud machines, giving each GPU session its own Nvidia T4."
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "THE CASE FOR TRAINING AND OWNING YOUR OWN AI MODELS (49 MINUTE VIDEO)",
+      "url": "https://links.tldrnewsletter.com/gB5fjc",
+      "blurb": "Open-weight models can run up to 1,000 times cheaper than frontier models."
+    },
+    {
+      "ref": 20,
+      "section": "QUICK LINKS",
+      "heading": "DEEPSEEK SPEEDS UP HUAWEI'S ASCEND 950DT BY 2.75X TO ~6,800 TOKENS/SEC WHILE GENERATING ~40% OF NVIDIA BLACKWELL'S HOURLY REVENUE WITH ONLY 17% OF ITS FLOPS (7 MINUTE READ)",
+      "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/?utm_source=tldrai",
+      "blurb": "The Ascend 950DT is now pulling in nearly 40 percent of Blackwell's hourly inference revenue."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "THE AI ASSISTANT BUILT ONLY FOR WORK (SPONSOR)",
+      "url": "https://aws.amazon.com/quick/?trk=f282ec0e-eb1a-47e6-90f9-e90380cb06bf&sc_channel=display+ads",
+      "blurb": "Business goals keep growing, but the hours in the day don't. AWS Quick [4] is the AI assistant built only for work, giving every teammate a thought partner.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 4,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "GIVE EVERY TEAMMATE A THOUGHT PARTNER (SPONSOR)",
+      "url": "https://aws.amazon.com/quick/?trk=f282ec0e-eb1a-47e6-90f9-e90380cb06bf&sc_channel=display+ads",
+      "blurb": "AWS Quick [4] is the AI assistant built only for work. It knows your context, builds docs, decks and dashboards in the conversation, and takes action for you. Customer data never trains anyone else's models. See what it can build. [4]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 4,
+      "section": "QUICK LINKS",
+      "heading": "AWS QUICK (SPONSOR)",
+      "url": "https://aws.amazon.com/quick/?trk=f282ec0e-eb1a-47e6-90f9-e90380cb06bf&sc_channel=display+ads",
+      "blurb": "The AI assistant built only for work. It connects to the tools you already use, builds deliverables in the conversation and takes action for your team. Try AWS Quick. [4]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 18,
+      "section": "QUICK LINKS",
+      "heading": "A FRONTIER OPEN WEIGHT MODEL BUILT FOR CODING. (SPONSOR)",
+      "url": "https://aws.amazon.com/products/ergo/?trk=4a221506-156a-4d40-ab57-67dcdca1e699&sc_channel=display+ads",
+      "blurb": "Amazon Ergo is a fast, cost-effective frontier open weight model for coding. Customize and deploy its weights, or run it on Amazon Bedrock with enterprise security and data protection. Go Build! [18]",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

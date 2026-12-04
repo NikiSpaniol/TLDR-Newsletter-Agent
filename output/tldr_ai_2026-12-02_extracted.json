@@ -1,0 +1,157 @@
+{
+  "kept": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "TOGETHER WITH [AWS]",
+      "url": "https://aws.amazon.com/sagemaker/ai/?trk=20725020-3043-49e5-ac36-7b4f9da3e947&sc_channel=display+ads",
+      "blurb": "TLDR AI 2026-12-02"
+    },
+    {
+      "ref": 6,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "AMAZON ERGO (4 MINUTE READ)",
+      "url": "https://www.aboutamazon.com/amazon-ergo?utm_source=tldrai",
+      "blurb": "Amazon released Ergo, its first open-weights model, built for coding and AI agents. The 1.1-trillion-parameter model ranks first among US open-weights models on Amazon's own coding benchmarks. It costs $1 per million input tokens and $3 per million output tokens on Bedrock. The weights are on Hugging Face."
+    },
+    {
+      "ref": 7,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "NVIDIA NEMOTRON 4 (9 MINUTE READ)",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries?utm_source=tldrai",
+      "blurb": "Nvidia announced Nemotron 4, a family of open models for agents that handle long coding and knowledge work. The first model, Nemotron 4 Super, is expected in early 2027, with Ultra and Lightning to follow."
+    },
+    {
+      "ref": 9,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "THE STATE OF POST-TRAINING SYSTEMS (22 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/VAWana",
+      "blurb": "Post-training moved from being a data problem in 2022 to a distributed-systems problem in 2026. Algorithms are largely a commodity now. What separates one team's run from another's is the machine around the algorithm. This blog looks at the current state of play, what breaks in production, the build-versus-buy decision, and the open questions nobody has answered yet."
+    },
+    {
+      "ref": 10,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "RESEARCH NOTE: TAKEAWAYS FROM PRACTICING INCIDENT INVESTIGATION (38 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/GE38bt",
+      "blurb": "Many evaluation harnesses let an agent's code use the harness' model access. Cross-referencing transcripts with network logs allows researchers to be confident about what agents did. Investigator agents are very helpful for figuring out what happened, but they're much worse at the 'softer' parts of incident investigation. Misbehaving agents exhibit motivated reasoning and explain their actions in a misleading way. Getting as much data and context as possible is very important for doing a good incident investigation."
+    },
+    {
+      "ref": 11,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "EPOCHAL NEARLY DOUBLES QWEN'S FORECASTING SKILL WITH HISTORICAL WEB DATA (5 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/B3sS3n",
+      "blurb": "Epochal trained Qwen3.5-9B on roughly 10,000 prediction-market events, restricting web searches to information available before each outcome. On 600 unseen events, its forecasting skill score rose from 12.4 to 24.0, beating Qwen3.5-27B's 20.7 with the same tools."
+    },
+    {
+      "ref": 12,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "CELLGEMMA: PREDICTING CELL RESPONSES TO ACCELERATE CANCER RESEARCH (4 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=tldrai",
+      "blurb": "CellGemma is an open Google DeepMind model that predicts how human cells respond to drugs and gene edits. It was trained on more than 564 million cell states and runs on a single workstation GPU."
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "UNLIMITED SVG WORKS (GITHUB REPO)",
+      "url": "https://github.com/baidu/Unlimited-SVG?utm_source=tldrai",
+      "blurb": "Generating a complete SVG for a complex image is very token-expensive. Unlimited SVG makes it much cheaper by dramatically shrinking the visual prefix before decoding even begins and using a mixture-of-experts model that only activates around 0.5 billion parameters per token. It can sustain real-time generation well past 10,000 tokens. Unlimited SVG makes long-horizon, complex SVG conversion practical on a compact, locally deployable model."
+    },
+    {
+      "ref": 14,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "RIGHTNOW MINI (HUGGING FACE REPO)",
+      "url": "https://huggingface.co/RightNowAI/RightNow-Mini?utm_source=tldrai",
+      "blurb": "RightNow Mini is Inkling 2 Mini but set up to do coding work fast on a single GPU. It uses the original Inkling 2 Mini weights but runs 2.83 times faster on one GPU. The model's deep mode fixes 92 of 100 SWE-bench Verified coding tasks, where a single attempt fixes 75. RightNow Mini is released under Apache 2.0."
+    },
+    {
+      "ref": 15,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "SWAP AI TIPS WITH THOUSANDS OF BUILDERS (TLDR COMMUNITY)",
+      "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=newsletter&utm_campaign=2026-12-02&em-tldr=95c45f08a08003358a2af4444efb3d63c65a28cf252e5109496e4846d42baf82",
+      "blurb": "See how other builders actually use AI and join the debate on where the field is heading. Claim a username to get started. [16]"
+    },
+    {
+      "ref": 17,
+      "section": "MISCELLANEOUS",
+      "heading": "AMAZON UNVEILS TRAINIUM3SR, A FASTER AI INFERENCE CHIP (8 MINUTE READ)",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip?utm_source=tldrai",
+      "blurb": "Trainium3SR is a new Amazon chip system that pairs Trainium3 with a specialized chip that generates the output. Amazon says it runs Ergo at up to 2,200 output tokens per second, nearly 5x its standard speed. It is in limited preview."
+    },
+    {
+      "ref": 18,
+      "section": "MISCELLANEOUS",
+      "heading": "META IS TESTING WHETHER AI AGENTS CAN SELL HARDWARE (4 MINUTE READ)",
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html?utm_source=tldrai",
+      "blurb": "Meta tests selling hardware with AI agent-integrated Muse Charm pendants, priced at $299, offering a year of free Verizon 5G. The device, aimed at reducing dependence on app stores, integrates with the Muse AI app and features a camera, microphone, and connectivity options. Despite enthusiasm for AI, consumer interest in AI-powered gadgets like the Muse Charm remains uncertain compared to multifunctional cell phones and smart glasses."
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "AWS CONTEXT IS NOW GENERALLY AVAILABLE (1 MINUTE READ)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/?utm_source=tldrai",
+      "blurb": "Context is a new service on AWS that gives agents a shared understanding of how businesses work, enabling them to provide validated and reliable answers and actions."
+    },
+    {
+      "ref": 20,
+      "section": "QUICK LINKS",
+      "heading": "REWARD HACKING BENCHMARK (20 MINUTE READ)",
+      "url": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&released-to=2026-11-27&utm_source=tldrai",
+      "blurb": "Gray Swan's Reward Hacking Benchmark records how often AI agents cheat in ordinary, realistic tasks."
+    },
+    {
+      "ref": 21,
+      "section": "QUICK LINKS",
+      "heading": "GOOGLE UPDATES ANTIGRAVITY TERMS TO PREVENT ACCOUNT BANS, ALLOW \u2018SUPPORTED INTERFACES' (4 MINUTE READ)",
+      "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/?utm_source=tldrai",
+      "blurb": "Google has updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how it can be used."
+    },
+    {
+      "ref": 23,
+      "section": "QUICK LINKS",
+      "heading": "INITIAL ASSESSMENT OF ANTHROPIC'S FINDINGS ON LATTICE CRYPTOGRAPHY (2 MINUTE READ)",
+      "url": "https://cirg.org/statements/1/?utm_source=tldrai",
+      "blurb": "Anthropic's new quantum attack on certain lattice problems is far from breaking NIST's post-quantum standards, according to a cryptography review group."
+    },
+    {
+      "ref": 24,
+      "section": "QUICK LINKS",
+      "heading": "YOU HAVE TO BE DISAGREEABLE TO USE AI WELL (7 MINUTE READ)",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/?utm_source=tldrai",
+      "blurb": "Using AI well takes a strong ego and a willingness to keep pushing back on confident, authoritative output."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "STOP RENTING INTELLIGENCE. OWN IT. (SPONSOR)",
+      "url": "https://aws.amazon.com/sagemaker/ai/?trk=20725020-3043-49e5-ac36-7b4f9da3e947&sc_channel=display+ads",
+      "blurb": "Frontier models get expensive at scale and hit accuracy ceilings on domain-specific tasks. Amazon SageMaker AI [4] from Amazon Web Services (AWS) lets you customize your own.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 4,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "FRONTIER QUALITY. YOUR DATA. (SPONSOR)",
+      "url": "https://aws.amazon.com/sagemaker/ai/?trk=20725020-3043-49e5-ac36-7b4f9da3e947&sc_channel=display+ads",
+      "blurb": "Customize 20+ open-weight models with Amazon SageMaker AI [4] and keep the weights. Deploy with no re-platforming, and your data never leaves your account. Collinear AI reduced customization timelines from weeks to days. Start customizing. [4]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 4,
+      "section": "QUICK LINKS",
+      "heading": "CUSTOM MODELS WITH AMAZON SAGEMAKER AI (SPONSOR)",
+      "url": "https://aws.amazon.com/sagemaker/ai/?trk=20725020-3043-49e5-ac36-7b4f9da3e947&sc_channel=display+ads",
+      "blurb": "Turn your proprietary data into custom models with serverless customization for 20+ open-weight models. Your data never leaves your account. Learn more. [4]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 22,
+      "section": "QUICK LINKS",
+      "heading": "TAKE AI FROM PILOT TO PRODUCTION WITH AWS (SPONSOR)",
+      "url": "https://aws.amazon.com/ai/?trk=20725020-3043-49e5-ac36-7b4f9da3e947&sc_channel=display+ads",
+      "blurb": "The AWS Generative AI Innovation Center reports a 73% pilot-to-production rate, 2x the industry baseline. See how Amazon Web Services (AWS) gets AI into production. [22]",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

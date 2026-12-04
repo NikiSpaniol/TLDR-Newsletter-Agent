@@ -1,0 +1,365 @@
+{
+  "kept": [
+    {
+      "ref": 1,
+      "section": null,
+      "heading": "TOGETHER WITH [AWS]",
+      "url": "https://aws.amazon.com/events/reinvent/livestream/?trk=6a666463-390e-4517-b496-3850bdc99d23&sc_channel=display+ads",
+      "blurb": "TLDR MARKETING 2026-12-01",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 2,
+      "section": null,
+      "heading": "WHAT THIS YEAR'S BLACK FRIDAY TRENDS SAY ABOUT HOW PEOPLE SHOP (3 MINUTE READ)",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/?utm_source=tldrmarketing",
+      "blurb": "Black Friday shoppers used AI to research products and validate deals rather than make impulse purchases. Google searches for return policies surged over 5,000% year over year while Gemini prompts asking if deals were worthwhile rose 190%. Gift searches became more conversational, with over half of Gemini prompts including personal interests or budgets. Interest in same-day pickup grew 110%, showing physical stores remain important. Apparel and electronics led product searches.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 3,
+      "section": null,
+      "heading": "CTR FOR GOOGLE'S #1 ORGANIC RESULT FELL 44% IN 2026 (9 MINUTE READ)",
+      "url": "https://seranking.com/blog/google-organic-ctr-benchmarks/?utm_source=tldrmarketing",
+      "blurb": "On mobile, CTR at Google's #1 organic spot barely moved between early 2025 and mid-2026, while on desktop it fell from 16.7% to 2.1%. That split pulled the overall #1 median down to 9.0%, with smaller declines at #2 and #3. Desktop shows AI Overview source links by default, and Search Console counts each one as a #1 impression even when nobody clicks.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "HOW TO LEGALLY STEAL ANY APP'S MARKETING PLAYBOOK IN 30 MINS (9 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/jU6kwy",
+      "blurb": "Reverse-engineer competitors' app marketing using public data and an AI agent. For Tinder, this revealed ad campaigns tied to feature launches like Group Hangouts and recurring messages around dating frustrations. Analyze organic videos and rank creators by views relative to followers. Study app store rankings and revenue by country. Mine negative reviews to find product gaps, such as complaints about bots or pricing, then turn them into product features and ad angles.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 5,
+      "section": null,
+      "heading": "IN SPLIT TESTING, MORE CLICKS CAN MEAN FEWER SALES (2 MINUTE READ)",
+      "url": "https://druriley.com/in-split-testing-more-clicks-can-mean-fewer-sales/?utm_source=tldrmarketing",
+      "blurb": "Split tests can produce misleading winners when they optimize for clicks instead of actual conversions. One sales page generated 50% more buy-button clicks but made no sales. Another had a 94% chance of generating more sales per visitor. Similar examples show that free-plan signups or purchases can hide weak revenue and refund rates. Judge tests by the final business outcome, such as purchases, paid signups, or revenue retained per visitor.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 6,
+      "section": null,
+      "heading": "THREE VIDEO AD FORMATS TO TEST ON A BUDGET WITH GEMINI OMNI 1.2 FLASH (3 MINUTE READ)",
+      "url": "https://www.stackedmarketer.com/p/tactics-2026-11-28?utm_source=tldrmarketing",
+      "blurb": "Gemini Omni 1.2 Flash enables video ad testing without the expense of traditional production. 3 formats worth testing are virtual try-on fashion ads, seamless exterior-to-interior shots for hotels and restaurants, and narrated science explainers. Consistent reference images, detailed prompts, and storyboards help control outputs. Compare performance against static ads using CTR and cost per purchase.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 7,
+      "section": null,
+      "heading": "GOOGLE, OPENAI AND MICROSOFT REPORT AI VISIBILITY, EACH COUNTS SOMETHING DIFFERENT (8 MINUTE READ)",
+      "url": "https://duaneforresterdecodes.substack.com/p/google-openai-and-microsoft-now-report?utm_source=tldrmarketing",
+      "blurb": "A ChatGPT answer can recommend a brand by name and still log zero mentions in OpenAI's new Business Hub, because only references to the brand's own website count. Search Console counts link impressions in AI Overviews and AI Mode, while Bing Webmaster Tools counts pages displayed as cited sources. The three units can't be converted into one another, and none of the reports shows the prompt behind an appearance.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 8,
+      "section": null,
+      "heading": "THE REDDIT PIXEL IS ON 8.5% OF UNICORN HOMEPAGES AND 5.0% OF YC'S (2 MINUTE READ)",
+      "url": "https://installmap.com/research/reddit-pixel-unicorns-vs-yc?utm_source=tldrmarketing",
+      "blurb": "Reddit's ad pixel appears on 8.5% of unicorn homepages and 5% of Y Combinator startups, with B2B software companies leading adoption. Productivity tools, developer platforms, and security products show the highest usage among YC companies. Reddit is used more often than X across all company groups, but remains behind Meta and LinkedIn.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 9,
+      "section": "MISCELLANEOUS",
+      "heading": "HOW OPENAI DECIDES WHICH CHATGPT ADS TO SHOW YOU (4 MINUTE READ)",
+      "url": "https://www.adexchanger.com/ai/how-openai-decides-which-chatgpt-ads-to-show-you/?utm_source=tldrmarketing",
+      "blurb": "OpenAI's ChatGPT ad system uses an AI orchestrator to analyze conversations and understand user intent before selecting ads. It first evaluates whether an ad would benefit the user, then considers advertiser bids, brand relevance, and landing page quality. Ads can draw on current conversations and past chats to match users' evolving interests. The highest bidder doesn't automatically win, giving niche brands with relevant products a chance to compete against larger advertisers.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 10,
+      "section": "MISCELLANEOUS",
+      "heading": "DO WHAT THEY CAN'T, DO WHAT THEY WON'T (7 MINUTE READ)",
+      "url": "https://brycewatson.com/research/do-what-they-cant/?utm_source=tldrmarketing",
+      "blurb": "Businesses competing against larger rivals should avoid fighting on advantages money can buy. Instead, find differentiation competitors can't or won't copy. Challenge category norms by making familiar products feel unfamiliar or new products feel familiar. Build around beliefs that contradict industry conventions and lean into overlooked strengths. Examples include Warby Parker's home try-on program and Ryanair's price-first positioning.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 11,
+      "section": "QUICK LINKS",
+      "heading": "META MAKES IT EASIER TO REPORT ILLEGAL CONTENT, AVOIDS EU TECH FINE (1 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/DCfChA",
+      "blurb": "Meta cut EU reporting of illegal content from as many as 20 clicks to 2.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 12,
+      "section": "QUICK LINKS",
+      "heading": "SOCIAL MEDIA ALGORITHMS TURN INSECURITIES INTO PROFIT (4 MINUTE READ)",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/social-media-algorithms-turn-insecurities-into-profit-young-people-deserve-agency-over-whats-on-their-screens?utm_source=tldrmarketing",
+      "blurb": "Algorithms prioritize provocative content, exposing one-third of teens to misogynistic content.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 13,
+      "section": "QUICK LINKS",
+      "heading": "A PRACTICAL GUIDE TO GETTING VALUE OUT OF TECH EVENTS (6 MINUTE READ)",
+      "url": "https://thecondia.com/how-to-get-value-from-tech-events/?utm_source=tldrmarketing",
+      "blurb": "A guide to attending the right tech events and turning connections into results.",
+      "source_email": "tldr_marketing_2026-12-01_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 14,
+      "section": null,
+      "heading": "TOGETHER WITH [AWS]",
+      "url": "https://aws.amazon.com/quick/?trk=14414cba-4716-432c-8114-f7a49442bda4&sc_channel=display+ads",
+      "blurb": "TLDR MARKETING 2026-12-02",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 15,
+      "section": null,
+      "heading": "WSJ SAYS THE NEWSLETTER BOOM IS SLOWING AS OPEN RATES FALL (4 MINUTE READ)",
+      "url": "https://www.thestateofbrand.com/news/wsj-newsletter-open-rates-substack-beehiiv-growth?utm_source=tldrmarketing",
+      "blurb": "Newsletter growth is slowing as open rates decline across the industry and platforms like Substack and Beehiiv face revenue challenges. AI inbox summaries may further reduce engagement by delivering information without readers opening emails. As newsletters compete with AI-generated summaries, publishers are leaning toward original interviews and firsthand insights that offer unique value. Niche publications are also proving that smaller audiences can attract advertisers when they reach highly specific professional groups.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 16,
+      "section": null,
+      "heading": "BLACK FRIDAY AND CYBER MONDAY SPENDING STAYS STRONG DESPITE INFLATION (4 MINUTE READ)",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html?utm_source=tldrmarketing",
+      "blurb": "Online spending reached $13.1B on Black Friday and $15.6B on Cyber Monday. A record 219.7M shoppers participated over the five-day weekend. Consumers sought deals but also traded up to premium products. AI referral traffic surged 51% and shoppers referred by AI spent 20% more. In-store spending also grew as shoppers returned to malls and experiential retail.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 17,
+      "section": null,
+      "heading": "11 TIPS FOR KILLER USER ACQUISITION OPERATIONS (9 MINUTE READ)",
+      "url": "https://lancaric.substack.com/p/11-tips-for-killer-ua-operations-56d?utm_source=tldrmarketing",
+      "blurb": "Your user acquisition strategy needs to put creative production at the center. Take a more active role in developing ad concepts and use AI workflows to produce variations faster. Test different hooks and formats through reusable playable templates rather than building every ad from scratch. Set clear performance benchmarks and use cohort ROAS, break-even economics, and CPI headroom to determine when a campaign is ready to scale. Only about 2% of creatives generate more than 50% of spend, so consistent creative testing is essential to finding winners.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 18,
+      "section": null,
+      "heading": "AUTO-RENEWAL SUBSCRIPTIONS CONVERT LESS (2 MINUTE READ)",
+      "url": "https://app.sciencesays.com/p/auto-renewal-subscriptions-convert-less?utm_source=tldrmarketing",
+      "blurb": "Auto-renewing subscriptions can reduce initial conversions by 35% because customers are wary of feeling locked into a payment. A two-year experiment involving more than 1.3 million news readers found that auto-renewal also reduced paid subscribers by 23% over 20 months, despite increasing average subscriber value. Offering manual renewals or easy cancellation can reduce signup friction and attract more customers. However, compare total revenue and customer lifetime value before making changes, since auto-renewing subscribers may generate more revenue over time.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 19,
+      "section": null,
+      "heading": "REDIRECTING SOCIAL MEDIA CONVERSATIONS TO IMPROVE CUSTOMER SENTIMENT (6 MINUTE READ)",
+      "url": "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/?utm_source=tldrmarketing",
+      "blurb": "The most effective brand reply on social media depends on how the customer's side of the conversation has gone so far. Across nearly 1M tweets about 4 major banks, staying on the customer's exact topic did the most to improve their next message. Upset customers respond to empathy and an offer to move private, while upbeat positivity mainly helps conversations that are already positive. First-name signatures and non-generic replies also lift sentiment, which matters since about 70% of incoming tweets aren't complaints.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 20,
+      "section": null,
+      "heading": "THE POLLINATOR TREND REPORT (WEBSITE)",
+      "url": "https://trends.thepollinatr.com/?utm_source=tldrmarketing",
+      "blurb": "This report identifies 20 overlooked opportunities for brands across 4 areas, including in-person gatherings, cultural moments, overlooked audiences, and creators and content. Rather than simply highlighting emerging trends, it connects cultural shifts to opportunities brands can pursue. The report is presented as an interactive video game where users explore each opportunity by pollinating flowers in a virtual garden.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 21,
+      "section": null,
+      "heading": "HOW TO BE HEARD WITHIN THE AI SEARCH CONVERSATION (6 MINUTE READ)",
+      "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation?utm_source=tldrmarketing",
+      "blurb": "Google outlined ways to improve visibility in AI Search, emphasizing unique firsthand expertise and multimodal content such as images and video. Brands should also build visibility through social platforms and authentic participation in forums, reviews, and online discussions. Google is introducing a Favorites feature that lets users signal which websites and creators they want to see more often in Search and Discover. New Search Console reporting adds AI search impressions, clicks, and CTR to help track performance.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 22,
+      "section": "MISCELLANEOUS",
+      "heading": "THE STRATEGY OF A16Z: BEFORE FOUNDER-LED MARKETING WENT MAINSTREAM (12 MINUTE READ)",
+      "url": "https://newsletter.stacysbrain.com/p/the-strategy-of-a16z?utm_source=tldrmarketing",
+      "blurb": "a16z copied Hollywood talent agency CAA, treating founders as the talent and wrapping them in recruiting, PR, and media support. It launched its first fund in 2009 with a Fortune cover rather than a trade-press release, then turned partner op-eds like \"Software Is Eating the World\" into fund theses. When major papers rejected \"It's Time to Build\" in 2020, it built its own distribution, now a podcast network and a team that coordinates portfolio launches. Around 10% of its roughly 200 employees work on marketing.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 23,
+      "section": "MISCELLANEOUS",
+      "heading": "CHATGPT AND CLAUDE CAN CITE VERY DIFFERENT PARTS OF THE WEB WHEN YOU ASK FOR SOFTWARE (8 MINUTE READ)",
+      "url": "https://hackernoon.com/chatgpt-and-claude-can-cite-very-different-parts-of-the-web-when-you-ask-for-software?utm_source=tldrmarketing",
+      "blurb": "88% of the unique sources ChatGPT cited for software-buying questions were vendors' own websites, compared with 7% for Claude. Gemini was the only engine to cite Reddit, which showed up in nearly half its answers. The most-cited domain overall was Zapier's blog roundups, which in some categories appeared more often than the recommended brands' own pages. Gaps this wide make a single pooled visibility score misleading, so mentions and citations are best tracked engine by engine.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 24,
+      "section": "QUICK LINKS",
+      "heading": "YOUTUBE CULTURE & TRENDS REPORT: TOP LISTS OF THE YEAR 2026 (3 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/itrbRX",
+      "blurb": "A compilation of YouTube's top lists for the year, plus an analysis of its annual top creator data.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 25,
+      "section": "QUICK LINKS",
+      "heading": "PANTONE 14-4812 AQUA SPLASH: THE PANTONE COLOR OF THE YEAR 2027 COLOR PALETTES (2 MINUTE READ)",
+      "url": "https://www.pantone.com/na/en-us/articles/color-of-the-year/pantone-color-of-the-year-2027-aqua-splash-color-palettes?utm_source=tldrmarketing",
+      "blurb": "The new aqua tone represents the intersection of technology, nature, and emotional well-being.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 26,
+      "section": "QUICK LINKS",
+      "heading": "GOOGLE BACKTRACKS ON CONTROVERSIAL AI TRAINING POLICY (2 MINUTE READ)",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/?utm_source=tldrmarketing",
+      "blurb": "Users will be able to keep Search, Maps, and Flights history without it training Google's generative AI.",
+      "source_email": "tldr_marketing_2026-12-02_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 27,
+      "section": null,
+      "heading": "TOGETHER WITH [AWS]",
+      "url": "https://aws.amazon.com/quick/?trk=c6c1d3ed-b4ed-4020-b84e-759bc5cc9d64&sc_channel=display+ads",
+      "blurb": "TLDR MARKETING 2026-12-03",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 28,
+      "section": null,
+      "heading": "THE PERSONALIZED ALGORITHMIC FEED FUNDAMENTALLY CHANGED THE WEB (6 MINUTE READ)",
+      "url": "https://herecomesthemoon.net/2026/12/personalized-algorithmic-feeds/index.html?utm_source=tldrmarketing",
+      "blurb": "Feeds that are personalized, algorithmic, and push-based have replaced forums as the main way people find content online. Users now expect to open an app and get what they want without searching, which makes a high-quality feed a requirement for any platform competing with social media. Building one takes large amounts of data, so decentralized Mastodon and longform-heavy Substack struggle to offer discovery. Small, tightly scoped communities can still skip the feed, but they give up scale.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 29,
+      "section": null,
+      "heading": "WHY MARKETING (AND MARKETERS) ARE IN A WEIRD PLACE RIGHT NOW (3 MINUTE READ)",
+      "url": "https://thecmojournal.substack.com/p/why-marketing-and-marketers-are-in?utm_source=tldrmarketing",
+      "blurb": "AI is pushing marketing into two increasingly specialized lanes. Demand generation is becoming faster and more automated through AI-powered targeting and lead conversion, while brand marketing depends on building attention and trust through media and creator-led distribution. At the same time, founders expect faster growth, and AI is automating traditional creative tasks like copywriting and campaign development. Marketers face pressure to redefine their roles and adapt continuously as new tools and opportunities emerge faster than long-term strategies can anticipate.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 30,
+      "section": null,
+      "heading": "WHY LOUDER ADS DON'T ALWAYS WIN ON TIKTOK (6 MINUTE READ)",
+      "url": "https://www.pocketgamer.biz/why-louder-ads-dont-always-win-on-tiktok-6154878/?utm_source=tldrmarketing",
+      "blurb": "TikTok ads perform best when their creative gives viewers a specific reason to stop watching or keep watching, not simply when they use louder audio or faster editing. An analysis of four top-performing ads found that different approaches can work: Triumph used either high-value rewards or simple price comparisons to hook viewers, while OneFootball used questions and quizzes to encourage participation. Questions, debates, and surprising facts give viewers something to answer, discuss, or share. Build ads around the reaction you want to create, whether that's excitement, curiosity, competition, or disagreement, rather than relying on volume, length, or editing speed to capture attention.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 31,
+      "section": null,
+      "heading": "SUBSTACK ISN'T AN EMAIL PLATFORM (14 MINUTE READ)",
+      "url": "https://theemailmarketer.substack.com/p/substack-isnt-an-email-platform?utm_source=tldrmarketing",
+      "blurb": "The choice between an ESP and Substack depends on the business model and what the newsletter needs to accomplish. Substack is best for creators building an audience through content and paid subscriptions, offering built-in discovery with minimal setup. ESPs remain essential for ecommerce brands that rely on behavioral segmentation and automated customer journeys. Service businesses should use both, with Substack for audience growth and an ESP for lead nurturing. Community businesses can start on Substack but should plan for its limitations as they scale.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 32,
+      "section": null,
+      "heading": "HOW TO (& WHY) TRACK ORGANIC TRAFFIC FROM CHATGPT IN GA4 (4 MINUTE READ)",
+      "url": "https://www.annsmarty.com/p/how-to-and-why-track-organic-traffic?utm_source=tldrmarketing",
+      "blurb": "Track ChatGPT referrals in GA4 by filtering Traffic Acquisition reports for sources containing \u2018gpt'. Use the Landing Pages report to identify which URLs attract clicks and investigate the prompts that surface them. For ecommerce, filter for \u2018chatgpt.com/feed' to see traffic from product recommendations. Compare mobile and desktop engagement and conversions to spot page issues. Since ChatGPT traffic may appear as Direct or Unassigned, monitor those channels too. Combine click data with brand visibility metrics for a fuller picture.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 33,
+      "section": "MISCELLANEOUS",
+      "heading": "WE ARE LIVING IN A GOLDEN ERA OF STUPID TECH ADVERTISEMENTS (7 MINUTE READ)",
+      "url": "https://www.404media.co/the-golden-era-of-bad-tech-ads/?utm_source=tldrmarketing",
+      "blurb": "Tech advertising has gone from Apple's 1984 spot, where a runner frees a crowd from conformity, to ads that treat people as the problem. OpenAI shows email workers turning in AI reports nobody checks, while Microsoft's Copilot ad has an employee win praise for a deck AI designed. The pitch is that humans are too inefficient to function without the product, and audiences have openly rejected it. Even hopeful turns, like promising AI will cure disease, clash with industry warnings that AI could make most people unemployable.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 34,
+      "section": "MISCELLANEOUS",
+      "heading": "WHEN IRONIC BRAND NAMES BACKFIRE (4 MINUTE READ)",
+      "url": "https://phys.org/news/2026-12-ironic-brand-backfire.html?utm_source=tldrmarketing",
+      "blurb": "People treat healthy eating as a moral choice, so a brand name built on dark humor can make a product seem less virtuous and therefore less healthy. The penalty holds even when shoppers recognize the joke, and it's strongest for products sold as good for you, like smoothies. Ironic names still grab more attention, yet conventionally named rivals draw more purchase interest. Listing key ingredients on the package can largely close the health perception gap.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 35,
+      "section": "QUICK LINKS",
+      "heading": "META'S MUSE CHARM IS ON SALE NOW, BUT YOU HAVE TO ASK YOUR AGENT TO BUY ONE (2 MINUTE READ)",
+      "url": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-h?utm_source=tldrmarketing",
+      "blurb": "The Tamagotchi-like AI device tests consumer appetite for dedicated AI hardware and deeper integration of AI agents into everyday life.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 36,
+      "section": "QUICK LINKS",
+      "heading": "GEMINI COULD SOON PROACTIVELY CREATE SKILLS BASED ON YOUR PAST CHATS (2 MINUTE READ)",
+      "url": "https://www.androidauthority.com/gemini-proactive-skill-creation-apk-teardown-3742039/?utm_source=tldrmarketing",
+      "blurb": "Gemini may automatically turn recurring tasks and preferences from past conversations into reusable Skills without manual setup.",
+      "source_email": "tldr_marketing_2026-12-03_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    }
+  ],
+  "dropped": []
+}
