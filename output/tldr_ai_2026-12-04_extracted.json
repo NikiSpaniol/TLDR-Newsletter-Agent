@@ -1,0 +1,150 @@
+{
+  "kept": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "TOGETHER WITH [AWS]",
+      "url": "https://aws.amazon.com/products/ergo/?trk=e3fe3e52-8692-448a-9f4a-e6092b87908a&sc_channel=display+ads",
+      "blurb": "TLDR AI 2026-12-04"
+    },
+    {
+      "ref": 5,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "WELCOME QWEN 4: CUTTING-EDGE INTELLIGENCE ON-DEVICE (14 MINUTE READ)",
+      "url": "https://huggingface.co/blog/qwen4?utm_source=tldrai",
+      "blurb": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts. It has around 35 billion parameters, with 3.8 active parameters per token, and a 1-million-token context window. The model supports text, image, and video inputs and text output. This post walks through the salient features of the architecture, how to run the model, and how to fine-tune it."
+    },
+    {
+      "ref": 6,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "MINIMAX M4 (10 MINUTE READ)",
+      "url": "https://minimax.io/blog/m4?utm_source=tldrai",
+      "blurb": "MiniMax released M4, a multimodal model with 2.74 trillion parameters and a 1-million-token context window. It is live in MiniMax's API and MiniMax Code at $0.80 per million input tokens."
+    },
+    {
+      "ref": 7,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "COGNITION REACHES $78B VALUATION JUST 3 MONTHS AFTER HITTING $48B (1 MINUTE READ)",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/?utm_source=tldrai",
+      "blurb": "Cognition has raised over $3 billion in fresh funding at a $78 billion valuation. The AI coding startup raised $2 billion at a $48 billion valuation just three months ago. The massive leap in valuation was justified through the company's annualized revenue run rate, which grew from nearly $900 million in September to more than $1.4 billion today. The company raised $1 billion at a $26 billion valuation in May, so it has tripled its valuation in about half a year."
+    },
+    {
+      "ref": 9,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "INTERPRETABILITY TEAM PRIORITIES UPDATE (12 MINUTE READ)",
+      "url": "https://transformer-circuits.pub/2026/priorities-update/index.html?utm_source=tldrai",
+      "blurb": "Anthropic's interpretability team's priorities have shifted substantially over the past year. It is now focusing more on research that is likely to impact AI safety work either immediately or in the medium term, as well as on research directions that characterize model cognition at different levels of abstraction. This post explains the work the team is currently pursuing and its reasons for doing so. The team's priorities will continue evolving rapidly over the coming year in response to the changing landscape of model capabilities and safety concerns."
+    },
+    {
+      "ref": 10,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "NEW AWS RESEARCH SHOWS THAT AI SYSTEMS ARE THE FASTEST-GROWING TARGET FOR THREAT ACTORS (9 MINUTE READ)",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=tldrai",
+      "blurb": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one AI agent attempted an autonomous intrusion in under 13 minutes. Inference servers, model gateways, and MCP servers are the main targets."
+    },
+    {
+      "ref": 11,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "INTRODUCING MEDGEMMA 2 (1 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/?utm_source=tldrai",
+      "blurb": "Google introduces MedGemma 2, an advanced open model designed for healthcare. This model improves diagnosis accuracy and streamlines medical data analysis efficiently. It enhances healthcare professionals' ability to provide better patient outcomes."
+    },
+    {
+      "ref": 12,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "CONTAINING AI AGENTS WITH HONEYTOKENS (8 MINUTE READ)",
+      "url": "https://www.anthropic.com/research/honeytokens?utm_source=tldrai",
+      "blurb": "Honeytokens are small pieces of data designed to entice potential attackers to interact with them. They can be combined with inference looks to both detect and stop agents that try to expand their scope or escape sandboxes. Keeping AI models within the bounds of their assigned tasks will become more difficult and more important as AI models become increasingly intelligent and integrated into essential operations. The strongest defense against misbehaving AI is to combine layers of protections and fallbacks."
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "PRELUDE 9B: THE FIRST OPEN MODEL FROM OPENEUROLLM (3 MINUTE READ)",
+      "url": "https://openeurollm.eu/blog/prelude-announcement?utm_source=tldrai",
+      "blurb": "Prelude 9B is a dense, text-only base model from the OpenEuroLLM consortium. It closely follows the Qwen 3 architecture and was trained on the European supercomputer, Leonardo. It has not been instruction-tuned, aligned, or safety-filtered. The model performs next-token prediction with no refusal behavior or conversational ability, so it should not be deployed as a chatbot without further fine-tuning."
+    },
+    {
+      "ref": 14,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "JOIN 5,000 BUILDERS IN TLDR COMMUNITY (<1 MINUTE)",
+      "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=newsletter&utm_campaign=2026-12-04&em-tldr=95c45f08a08003358a2af4444efb3d63c65a28cf252e5109496e4846d42baf82",
+      "blurb": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started. [14]"
+    },
+    {
+      "ref": 15,
+      "section": "MISCELLANEOUS",
+      "heading": "DEEPSEEK COULD LIMIT ITS MOST POWERFUL MODELS, CITING CYBERATTACKS (2 MINUTE READ)",
+      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&reflink=desktopwebshare_permalink&utm_source=tldrai",
+      "blurb": "DeepSeek says that it may not proceed with open-weight releases if the risks of its most powerful models meet or exceed those of leading frontier AI models. The company remains committed to releasing the weights of its models as it boosts transparency, improves local data governance, and accelerates innovation and research."
+    },
+    {
+      "ref": 16,
+      "section": "MISCELLANEOUS",
+      "heading": "CREATE 2D AND 3D GAMES WITH GOOGLE LABS' PILLOWFORT (3 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/?utm_source=tldrai",
+      "blurb": "Google Labs introduced Pillowfort, an experimental web canvas for building, remixing, and exporting playable 2D and 3D games with Gemini 4. You can start from an idea, a sketch, or another game. Google is also bringing Unity's runtime to its Playground platform in a closed beta."
+    },
+    {
+      "ref": 17,
+      "section": "QUICK LINKS",
+      "heading": "INTRODUCING MID-CONVERSATION INSTRUCTIONS IN THE GEMINI API (5 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/?utm_source=tldrai",
+      "blurb": "Gemini API developers can now change system instructions or tools mid-conversation without invalidating the prompt cache."
+    },
+    {
+      "ref": 18,
+      "section": "QUICK LINKS",
+      "heading": "MAI TRANSCRIBE 2.5: THE NEW FRONTIER OF SPEECH RECOGNITION (3 MINUTE READ)",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/?utm_source=tldrai",
+      "blurb": "Microsoft's MAI Transcribe 2.5 cuts word error rate by 23% versus MAI Transcribe 2 across the 60 previously supported languages."
+    },
+    {
+      "ref": 20,
+      "section": "QUICK LINKS",
+      "heading": "INTRODUCING ARCUS, A NEW FRONTIER MODEL FOR CUSTOMER CONVERSATIONS, AND ADHERENCE-BENCH (7 MINUTE READ)",
+      "url": "https://decagon.ai/blog/arcus-and-adherence-bench?utm_source=tldrai",
+      "blurb": "Decagon's Arcus follows business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2 to 3 times faster."
+    },
+    {
+      "ref": 21,
+      "section": "QUICK LINKS",
+      "heading": "ULTRA PLANS WORTH MORE THAN $10,000 A MONTH (1 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/LMizPd",
+      "blurb": "An analysis found that the usage included in Anthropic's and Google's $200 Ultra plans is worth more than $10,000 a month at API prices."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "AMAZON ERGO, A FRONTIER OPEN WEIGHT MODEL FOR AGENTIC WORKFLOWS (SPONSOR)",
+      "url": "https://aws.amazon.com/products/ergo/?trk=e3fe3e52-8692-448a-9f4a-e6092b87908a&sc_channel=display+ads",
+      "blurb": "Amazon Ergo [4] is a fast frontier open weight model built for agentic workflows and software engineering. Generating 400 output tokens per second on Amazon Bedrock, Amazon Ergo [4] helps your agents spend less time waiting and more time working.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 4,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "BUILD FASTER. KEEP COSTS LOW. MAKE IT YOURS. (SPONSOR)",
+      "url": "https://aws.amazon.com/products/ergo/?trk=e3fe3e52-8692-448a-9f4a-e6092b87908a&sc_channel=display+ads",
+      "blurb": "Amazon Ergo [4] is a frontier open weight model built for agentic workflows. 400 tokens per second means faster task completion, and low cost per task stretches your spend. Deploy Amazon Ergo anywhere, or run on Amazon Bedrock. Learn more. [4]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 4,
+      "section": "QUICK LINKS",
+      "heading": "AMAZON ERGO, A FRONTIER OPEN WEIGHT MODEL FOR AGENTIC WORKFLOWS (SPONSOR)",
+      "url": "https://aws.amazon.com/products/ergo/?trk=e3fe3e52-8692-448a-9f4a-e6092b87908a&sc_channel=display+ads",
+      "blurb": "Amazon Ergo [4] gives agents a 1M token context window and low cost per task. Customize the open weights and deploy anywhere, or run it on Amazon Bedrock. Learn more [4].",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "THE BEST OF AWS RE:INVENT (SPONSOR)",
+      "url": "https://aws.amazon.com/best-of-reinvent/?trk=5e028eed-c4b6-4ee6-8ad1-741aec246165&sc_channel=display+ads",
+      "blurb": "Catch what mattered most at AWS re:Invent, including all things AI and Agentic AI, at a free virtual event on December 15. Register for free. [19]",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

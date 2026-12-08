@@ -1,0 +1,213 @@
+{
+  "kept": [
+    {
+      "ref": 1,
+      "section": null,
+      "heading": "TOGETHER WITH [AWS]",
+      "url": "https://aws.amazon.com/best-of-reinvent/?trk=8d5323ec-b46a-4dfe-a4af-670da78821d3&sc_channel=display+ads",
+      "blurb": "TLDR MARKETING 2026-12-04",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 2,
+      "section": null,
+      "heading": "B2A MARKETING IS HERE (14 MINUTE READ)",
+      "url": "https://www.tryprofound.com/b2a-marketing?utm_source=tldrmarketing",
+      "blurb": "Business-to-agent (B2A) is a new marketing channel in which brands convince personal AI agents to buy their products. Traditional tactics like scarcity messaging and charm pricing have little effect on agents, which prioritize verifiable product information, pricing, and reliability. In tests, adding a buyer's budget or price limit changed the winning brand in up to 80% of categories. Companies need clear product details, competitive offers, and independent test results to win agent recommendations. Brand advertising still matters, though, because consumers are more likely to ask agents for brands they already recognize.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 3,
+      "section": null,
+      "heading": "10 PREDICTIONS FOR 2027, KNOWING AI COULD UPEND THEM ALL (4 MINUTE READ)",
+      "url": "https://www.adexchanger.com/data-driven-thinking/10-predictions-for-2027-knowing-ai-could-upend-them-all/?utm_source=tldrmarketing",
+      "blurb": "The IAB predicts advertisers will pay a premium for verified human-created content next year as AI-generated content becomes more widespread. AI shopping agents could capture a growing share of retail media spend by recommending products and handling checkout directly. Brands may redesign their websites so AI agents can read and verify product information. How often and favorably AI models mention a brand could become a KPI alongside share of voice and share of search.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "REDDIT ADS FOR B2B: WHEN THEY BEAT LINKEDIN, AND WHEN THEY DON'T (9 MINUTE READ)",
+      "url": "https://foundationinc.co/lab/reddit-ads-vs-linkedin-ads/?utm_source=tldrmarketing",
+      "blurb": "Reddit ads can outperform LinkedIn for B2B when buyers actively research solutions in relevant communities. A campaign for an HR and payroll software company generated 75 MQLs and nine opportunities in three months, despite targeting a non-technical audience. Use Reddit to test educational offers like buyer's guides at a potentially lower cost per click. LinkedIn is stronger for precise job-title and account targeting. Test the same offer on both platforms and compare cost per opportunity, not just clicks or leads.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 5,
+      "section": null,
+      "heading": "HOW BRANDS ARE GETTING INFLUENCERS TO POST FOR FREE (5 MINUTE READ)",
+      "url": "https://thebrandblueprint.substack.com/p/how-brands-are-getting-influencers?utm_source=tldrmarketing",
+      "blurb": "Creators post PR that helps their own videos perform and grows their personal brand, so the box itself has to be worth filming. Gisou sent creators mini fridges stocked with its products and fruit, while CeraVe's mystery box hid a full-size product for creators to reveal on camera. Other brands show up in moments creators already share, like a wedding weekend, or let creators reveal products before the official launch. Brands that host invite-only trips get posts all year, since creators share the brand hoping for the next invitation.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 6,
+      "section": null,
+      "heading": "FOUNDATIONS OF GENERATIVE AI FOR B2B MARKETING (COURSE)",
+      "url": "https://acatalyst.thinkific.com/courses/foundations-of-generative-ai-for-b2b-marketing?utm_source=tldrmarketing",
+      "blurb": "This course teaches B2B marketers how to apply generative AI across marketing functions and customize AI tools for their needs. It includes 89 lessons with 8.5 hours of video content, along with hands-on exercises and quizzes. Use promo code FREEDECEMBER to get the course for free this month.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 7,
+      "section": null,
+      "heading": "DEEPER INSIGHTS INTO YOUR SEARCH GENERATIVE AI AND PROPERTY GROUP PERFORMANCE IN SEARCH CONSOLE (4 MINUTE READ)",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights?utm_source=tldrmarketing",
+      "blurb": "Google is expanding Search Console reporting to show how your website and social content perform in AI-powered search. New reports reveal which groups of queries trigger your content, your share of AI search impressions, and the clicks and CTR generated by AI Overviews, AI Mode, and Discover. You can now track these metrics for YouTube, Instagram, TikTok, and X as well. New property groups also combine performance data across your website and social channels, giving you a consolidated view of your brand's visibility and traffic from Google Search.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 8,
+      "section": null,
+      "heading": "HOW MARKETING AND ANALYTICS PROS ARE LANDING JOBS PAYING $30K TO $60K MORE IN 2027 (WEBINAR)",
+      "url": "https://mangocareerlabs.ai/masterclass?utm_source=tldrmarketing",
+      "blurb": "This free webinar covers a 3-step job search framework for marketing and analytics professionals with 4+ years of experience looking to increase their salaries. Attendees will learn how to identify gaps in their job search process and turn interviews into higher-paying offers. The session will take place on December 8 at 12 PM PT.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 9,
+      "section": "MISCELLANEOUS",
+      "heading": "CONNECTED TV ATTRIBUTION RESTS ON AN ADDRESS MATCH THAT IS WRONG 87% OF THE TIME (8 MINUTE READ)",
+      "url": "https://karandhir.substack.com/p/connected-tv-attribution-rests-on?utm_source=tldrmarketing",
+      "blurb": "Connected TVs don't carry cookies or device IDs, so ad platforms identify viewers only by the home's IP address and guess which household it belongs to. Those guesses are usually wrong because internet providers keep reassigning IP addresses and now often share one address across up to 16 homes. So when a platform reports that a household saw an ad and later bought something, the purchase may have come from a different home. A more reliable approach is to run market-level holdouts since an IP address shows location much better than it shows the household.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 10,
+      "section": "MISCELLANEOUS",
+      "heading": "WHAT HAPPENED WHEN AN AGENCY GAVE AI AGENTS ACCESS TO A CREDIT CARD TO HOLIDAY SHOP (4 MINUTE READ)",
+      "url": "https://www.marketingbrew.com/stories/holiday-shopping-agentic-behavior-study-results-dentsu?utm_source=tldrmarketing",
+      "blurb": "OpenAI's Dot and Meta's Muse placed 22 holiday orders worth about $1,850 at four major retailers around Black Friday. Both agents rarely compared brands, with Muse checking only one brand in 8 of 10 purchases where no brand was specified. Retailers often blocked them, including one that rejected all 158 of their requests to browse its site. The agents also had trouble finding return policies, and twice the final price didn't match the price on the page.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 11,
+      "section": "MISCELLANEOUS",
+      "heading": "143 VISITS TO MY BLOG CAME FROM AI ANSWERS LAST YEAR (3 MINUTE READ)",
+      "url": "https://benenewton.com/blog/ai-answer-traffic-ga4?utm_source=tldrmarketing",
+      "blurb": "GA4 tracks visits from AI assistants through referral sources, but these visits can get buried in standard traffic reports. The author developed a GA4 MCP tool within BlackOps to isolate AI referral traffic by assistant and track changes over time. AI answers accounted for 1.4% of his blog's annual traffic (143 visits), with no conversions or visits in the last 28 days. Most Google AI Overview clicks are still classified as regular Google search traffic.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 12,
+      "section": "QUICK LINKS",
+      "heading": "ANNOUNCING THE TIKTOK AWARDS US: THE ONES WHO SPARK IT, HOSTED BY ARIANA MADIX (2 MINUTE READ)",
+      "url": "https://newsroom.tiktok.com/tiktok-awards-us-announcement?utm_source=tldrmarketing",
+      "blurb": "Voting is now open for the TikTok Awards, which will stream live on Thursday, January 28.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 13,
+      "section": "QUICK LINKS",
+      "heading": "HOW I RUN AN AI AGENT TEAM FOR MARKETING AND SALES (6 MINUTE READ)",
+      "url": "https://otsokarvinen.fi/blog/ai-agent-team/?utm_source=tldrmarketing",
+      "blurb": "A breakdown of how Parvi, an agentic AI agency, organizes its own AI agent team.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 14,
+      "section": "QUICK LINKS",
+      "heading": "INSTAGRAM CRACKS DOWN ON UNDISCLOSED REALISTIC AI-GENERATED CONTENT (2 MINUTE READ)",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/?utm_source=tldrmarketing",
+      "blurb": "Realistic AI posts without a disclosure will no longer be recommended to new audiences, though the label itself doesn't reduce reach.",
+      "source_email": "tldr_marketing_2026-12-04_extracted.json"
+    },
+    {
+      "ref": 15,
+      "section": null,
+      "heading": "THE YEAR ON TIKTOK 2026: THE MOMENTS WE ALREADY MISS (6 MINUTE READ)",
+      "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?utm_source=tldrmarketing",
+      "blurb": "TikTok's year-end report found that 85% of restaurant and dining businesses using the platform have sold out of a product after promoting it there. Creator recommendations also influence purchasing decisions, with 77% of Millennials and Gen Z more likely to buy from brands featured by creators they trust. Beyond shopping, 46% of TikTok users have tried a new hobby or activity after watching a video. Nostalgia also resonated with audiences, with \u201c2026 is the New 2016\u201d ranking as the top global trend.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 16,
+      "section": null,
+      "heading": "HOW WRAPPED-STYLE RECAPS BECAME A BRAND PHENOMENON (5 MINUTE READ)",
+      "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola?utm_source=tldrmarketing",
+      "blurb": "Brands far outside music now publish their own version of Spotify Wrapped, like Granola's recap of meeting time and most frequent collaborators. Strava has run its Year in Sport for 13 years and sees a jump in usage after users get their personal recaps. Embark's dog recap was one of its best-performing social posts last year, and it gives owners a reason to return after a one-time DNA test. Gen Z still wants music recaps most, while millennials and Gen X prefer recaps of their TV and video streaming.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 17,
+      "section": null,
+      "heading": "WHEN IS THE RIGHT TIME TO START SPENDING ON PAID? (5 MINUTE READ)",
+      "url": "https://gtm.stage2.capital/p/when-is-the-right-time-to-start-spending?utm_source=tldrmarketing",
+      "blurb": "A startup is ready to test paid ads once it has a working ICP and sees customers in it sticking around. A Series A company can test with $10K-$50K a month for a couple of months. Google Search catches buyers already looking for the product, while LinkedIn ads work best when they promote the CEO's own posts rather than the company page. Results should be judged on cost per closed deal, worked out from cost per MQL and close rate, rather than on clicks or impressions.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 18,
+      "section": null,
+      "heading": "WHY \u201cTOO MUCH TRUST\u201d COST 12% IN SALES (4 MINUTE READ)",
+      "url": "https://conversion-rate-experts.com/uk-radiators-product-carousel-win-report/?utm_source=tldrmarketing",
+      "blurb": "UK Radiators' homepage prioritized trust signals over product information, but heatmaps and user testing revealed that visitors were more interested in browsing products. Around half of visitors never scrolled beyond the initial view, while those who reached category pages faced an overwhelming number of options. The retailer tested adding a carousel of best-selling radiators directly below the Trustpilot banner. Featuring product details alongside ratings and reviews helped shoppers compare options and decide where to start, increasing purchases by 12%.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 19,
+      "section": null,
+      "heading": "2K+ SUBREDDITS TO GET YOUR BRAND MENTIONED ON (GOOGLE SHEET)",
+      "url": "https://docs.google.com/spreadsheets/d/1q2eDgs4YqRsh0e-2ZxisiVUkTtTYJkb6lWG1z0_aIN8/edit?gid=2034888240#gid=2034888240&utm_source=tldrmarketing",
+      "blurb": "A spreadsheet of over 2,000 subreddits for both B2B and B2C. Each is tagged with category, post removal risk, and more.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 20,
+      "section": null,
+      "heading": "FIND AND MANAGE ECOMMERCE 404 PAGES (2 MINUTE READ)",
+      "url": "https://www.practicalecommerce.com/find-and-manage-ecommerce-404-pages?utm_source=tldrmarketing",
+      "blurb": "Broken ecommerce pages don't directly hurt SEO, but 404 pages with backlinks waste link equity and can miss opportunities to retain shoppers. Use GA4 to identify 404 landing pages and measure how much traffic they receive. For permanently discontinued products, serve a custom 404 page that recommends similar items instead of redirecting shoppers to unrelated products or categories. Use 301 redirects for deleted categories or pages with a closely related replacement. For broken product pages that have valuable backlinks, contact the linking sites and request updated URLs.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 21,
+      "section": "MISCELLANEOUS",
+      "heading": "ARE NEWSLETTERS DEAD, OR JUST NOT ONLY FOR HUMANS ANYMORE? (4 MINUTE READ)",
+      "url": "https://creatoreconomy.so/p/are-newsletters-dead-or-just-not?utm_source=tldrmarketing",
+      "blurb": "Newsletters now need to serve both human readers and AI agents as more content gets summarized before reaching readers. Beehiiv recorded 448M AI bot requests to newsletter pages in 30 days, compared with 58K human visits. AI-driven content consumption puts pressure on paywalls and advertising models that rely on opens and clicks. Creators should keep informational content accessible and monetize through sponsorships while giving human readers reasons to engage through personal perspectives.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 22,
+      "section": "MISCELLANEOUS",
+      "heading": "SHOPIFY'S VP PRODUCT ON HOW AI AGENTS CHANGE E-COMMERCE (9 MINUTE READ)",
+      "url": "https://www.growth-memo.com/p/special-episode-shopifys-vp-product?utm_source=tldrmarketing",
+      "blurb": "Shopify's AI orders grew 3.3X YoY in Q3, though overall volume remains small. 74% of AI-attributed purchases came from outside Shopify's top 100 categories. AI shoppers tend to arrive more informed and land directly on product pages. Brands should test how LLMs search for their products and audit their content against those queries. Product pages should also communicate the brand story and provide rich visuals beyond the AI chat.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 23,
+      "section": "MISCELLANEOUS",
+      "heading": "YOUR ATTENTION COSTS $100K (3 MINUTE READ)",
+      "url": "https://tornikeo.com/your-attention-costs-100k/?utm_source=tldrmarketing",
+      "blurb": "Viral AI product launches on X can be driven by paid creator campaigns. Marketing agency Doomers AI now charges at least $200K per launch. It centers on one verifiable product claim and selects creators based on audience fit and median views rather than follower count. Creators write posts from different angles to avoid repetitive messaging. The agency coordinates posts within the first hour to generate early engagement and increase the original announcement's algorithmic reach.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 24,
+      "section": "QUICK LINKS",
+      "heading": "AI ADS ARE FLOPPING WITH THE PUBLIC (4 MINUTE READ)",
+      "url": "https://mashable.com/tech/holiday-commercials-say-no-to-ai?utm_source=tldrmarketing",
+      "blurb": "Big brands are now promoting human-made holiday ads instead of AI-generated content.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 25,
+      "section": "QUICK LINKS",
+      "heading": "CREATORS ARE DELIVERING MORE ADVERTISING VALUE THAN TV (2 MINUTE READ)",
+      "url": "https://wersm.com/creators-are-delivering-more-advertising-value-than-tv/?utm_source=tldrmarketing",
+      "blurb": "The $11.6B spent on creator ads in 2026 would've cost an estimated $61.6B to reach the same audience on linear TV.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    },
+    {
+      "ref": 26,
+      "section": "QUICK LINKS",
+      "heading": "IS THE NEWS ALWAYS NEGATIVE? WE ANALYZED 23,040 HEADLINES (11 MINUTE READ)",
+      "url": "https://www.buzzstream.com/blog/news-headline-analysis/?utm_source=tldrmarketing",
+      "blurb": "News headlines are more than twice as likely to be negative as positive because readers click on fear- and warning-based stories.",
+      "source_email": "tldr_marketing_2026-12-07_extracted.json"
+    }
+  ],
+  "dropped": []
+}

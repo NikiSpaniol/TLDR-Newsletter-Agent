@@ -1,0 +1,322 @@
+[
+  {
+    "ref": 1,
+    "section": null,
+    "heading": "TOGETHER WITH [AWS]",
+    "url": "https://aws.amazon.com/products/ergo/?trk=e3fe3e52-8692-448a-9f4a-e6092b87908a&sc_channel=display+ads",
+    "blurb": "TLDR AI 2026-12-04",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 2,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "WELCOME QWEN 4: CUTTING-EDGE INTELLIGENCE ON-DEVICE (14 MINUTE READ)",
+    "url": "https://huggingface.co/blog/qwen4?utm_source=tldrai",
+    "blurb": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts. It has around 35 billion parameters, with 3.8 active parameters per token, and a 1-million-token context window. The model supports text, image, and video inputs and text output. This post walks through the salient features of the architecture, how to run the model, and how to fine-tune it.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 3,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "MINIMAX M4 (10 MINUTE READ)",
+    "url": "https://minimax.io/blog/m4?utm_source=tldrai",
+    "blurb": "MiniMax released M4, a multimodal model with 2.74 trillion parameters and a 1-million-token context window. It is live in MiniMax's API and MiniMax Code at $0.80 per million input tokens.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 4,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "COGNITION REACHES $78B VALUATION JUST 3 MONTHS AFTER HITTING $48B (1 MINUTE READ)",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/?utm_source=tldrai",
+    "blurb": "Cognition has raised over $3 billion in fresh funding at a $78 billion valuation. The AI coding startup raised $2 billion at a $48 billion valuation just three months ago. The massive leap in valuation was justified through the company's annualized revenue run rate, which grew from nearly $900 million in September to more than $1.4 billion today. The company raised $1 billion at a $26 billion valuation in May, so it has tripled its valuation in about half a year.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 5,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "INTERPRETABILITY TEAM PRIORITIES UPDATE (12 MINUTE READ)",
+    "url": "https://transformer-circuits.pub/2026/priorities-update/index.html?utm_source=tldrai",
+    "blurb": "Anthropic's interpretability team's priorities have shifted substantially over the past year. It is now focusing more on research that is likely to impact AI safety work either immediately or in the medium term, as well as on research directions that characterize model cognition at different levels of abstraction. This post explains the work the team is currently pursuing and its reasons for doing so. The team's priorities will continue evolving rapidly over the coming year in response to the changing landscape of model capabilities and safety concerns.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 6,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "NEW AWS RESEARCH SHOWS THAT AI SYSTEMS ARE THE FASTEST-GROWING TARGET FOR THREAT ACTORS (9 MINUTE READ)",
+    "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=tldrai",
+    "blurb": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one AI agent attempted an autonomous intrusion in under 13 minutes. Inference servers, model gateways, and MCP servers are the main targets.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 7,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "INTRODUCING MEDGEMMA 2 (1 MINUTE READ)",
+    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/?utm_source=tldrai",
+    "blurb": "Google introduces MedGemma 2, an advanced open model designed for healthcare. This model improves diagnosis accuracy and streamlines medical data analysis efficiently. It enhances healthcare professionals' ability to provide better patient outcomes.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 8,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "CONTAINING AI AGENTS WITH HONEYTOKENS (8 MINUTE READ)",
+    "url": "https://www.anthropic.com/research/honeytokens?utm_source=tldrai",
+    "blurb": "Honeytokens are small pieces of data designed to entice potential attackers to interact with them. They can be combined with inference looks to both detect and stop agents that try to expand their scope or escape sandboxes. Keeping AI models within the bounds of their assigned tasks will become more difficult and more important as AI models become increasingly intelligent and integrated into essential operations. The strongest defense against misbehaving AI is to combine layers of protections and fallbacks.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 9,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "PRELUDE 9B: THE FIRST OPEN MODEL FROM OPENEUROLLM (3 MINUTE READ)",
+    "url": "https://openeurollm.eu/blog/prelude-announcement?utm_source=tldrai",
+    "blurb": "Prelude 9B is a dense, text-only base model from the OpenEuroLLM consortium. It closely follows the Qwen 3 architecture and was trained on the European supercomputer, Leonardo. It has not been instruction-tuned, aligned, or safety-filtered. The model performs next-token prediction with no refusal behavior or conversational ability, so it should not be deployed as a chatbot without further fine-tuning.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 10,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "JOIN 5,000 BUILDERS IN TLDR COMMUNITY (<1 MINUTE)",
+    "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=newsletter&utm_campaign=2026-12-04&em-tldr=95c45f08a08003358a2af4444efb3d63c65a28cf252e5109496e4846d42baf82",
+    "blurb": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started. [14]",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 11,
+    "section": "MISCELLANEOUS",
+    "heading": "DEEPSEEK COULD LIMIT ITS MOST POWERFUL MODELS, CITING CYBERATTACKS (2 MINUTE READ)",
+    "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&reflink=desktopwebshare_permalink&utm_source=tldrai",
+    "blurb": "DeepSeek says that it may not proceed with open-weight releases if the risks of its most powerful models meet or exceed those of leading frontier AI models. The company remains committed to releasing the weights of its models as it boosts transparency, improves local data governance, and accelerates innovation and research.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 12,
+    "section": "MISCELLANEOUS",
+    "heading": "CREATE 2D AND 3D GAMES WITH GOOGLE LABS' PILLOWFORT (3 MINUTE READ)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/?utm_source=tldrai",
+    "blurb": "Google Labs introduced Pillowfort, an experimental web canvas for building, remixing, and exporting playable 2D and 3D games with Gemini 4. You can start from an idea, a sketch, or another game. Google is also bringing Unity's runtime to its Playground platform in a closed beta.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 13,
+    "section": "QUICK LINKS",
+    "heading": "INTRODUCING MID-CONVERSATION INSTRUCTIONS IN THE GEMINI API (5 MINUTE READ)",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/?utm_source=tldrai",
+    "blurb": "Gemini API developers can now change system instructions or tools mid-conversation without invalidating the prompt cache.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 14,
+    "section": "QUICK LINKS",
+    "heading": "MAI TRANSCRIBE 2.5: THE NEW FRONTIER OF SPEECH RECOGNITION (3 MINUTE READ)",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/?utm_source=tldrai",
+    "blurb": "Microsoft's MAI Transcribe 2.5 cuts word error rate by 23% versus MAI Transcribe 2 across the 60 previously supported languages.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 15,
+    "section": "QUICK LINKS",
+    "heading": "INTRODUCING ARCUS, A NEW FRONTIER MODEL FOR CUSTOMER CONVERSATIONS, AND ADHERENCE-BENCH (7 MINUTE READ)",
+    "url": "https://decagon.ai/blog/arcus-and-adherence-bench?utm_source=tldrai",
+    "blurb": "Decagon's Arcus follows business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2 to 3 times faster.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 16,
+    "section": "QUICK LINKS",
+    "heading": "ULTRA PLANS WORTH MORE THAN $10,000 A MONTH (1 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/LMizPd",
+    "blurb": "An analysis found that the usage included in Anthropic's and Google's $200 Ultra plans is worth more than $10,000 a month at API prices.",
+    "source_email": "tldr_ai_2026-12-04_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 17,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "OPENAI AND ANTHROPIC JOINT STATEMENT ON CRYPTOGRAPHY (2 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/XgF8bN",
+    "blurb": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models. The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 18,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "GEMINI 4 NEON PUSHES USAGE TO \u2018ALL-TIME HIGHS,' SUNDAR PICHAI SAYS (1 MINUTE READ)",
+    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/?utm_source=tldrai",
+    "blurb": "Google CEO Sundar Pichai posted on X that Gemini app usage is at all-time highs following the release of Gemini 4 Neon. Neon is relatively affordable, extremely fast, remarkably intelligent, and free of affect. Google has processed over 100 trillion cumulative tokens so far on Neon, which launched last month. Google AI Ultra subscribers, who pay $100 per month, have more than doubled.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 19,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "INFERENCE ROUTING (30 MINUTE READ)",
+    "url": "https://ss.ekzhang.com/p/inference-routing?utm_source=tldrai",
+    "blurb": "Inference routing is about pooling compute to serve LLM inference. Systems that route requests and scale compute need to support new hardware and parallelism strategies, and have creative economics to smooth out load. We are still missing a true understanding of inference performance. This post provides an overview of the field that covers the inference performance model, local routing and KV cache systems, global routing, model routing, security, and much more.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 20,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "BENCHMARKING THE BENCHMARKS (37 MINUTE READ)",
+    "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/?utm_source=tldrai",
+    "blurb": "Official benchmark verifiers inaccurately assess solutions, failing to approve nearly 30% of valid ones and inappropriately passing 21% of faulty ones. This inaccuracy skews model rankings, favoring weaker models and penalizing stronger ones, as seen in several benchmarks like Terminal-Bench and Harvey LAB. Attempts to patch these grading issues result in unresolved discrepancies and introduce new errors, highlighting the structural limits of static verification in handling complex, open-ended tasks.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 21,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "MEASURING MODEL CAPABILITIES FOR PACING THE FRONTIER (17 MINUTE READ)",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=tldrai",
+    "blurb": "Labs should consider using pretraining loss as a metric to pace AI development. Despite its benefits, loss doesn't account for reinforcement learning (RL) progress and can be manipulated, incentivizing more RL use, which might pose more risks. Combining loss with other metrics like capability indexes and enforcing transparency could create a balanced pacing strategy for AI advancements.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 22,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "GOOGLE DEEPMIND'S FORMAL PAPERS (GITHUB REPO)",
+    "url": "https://github.com/google-deepmind/formal-papers?utm_source=tldrai",
+    "blurb": "Formal Papers is Google DeepMind's open collection of math and computer science papers rewritten in Lean, a language whose proofs a computer can check. AI systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 23,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "FREEHAND: THE BITTER LESSON COMES TO AGENT HARNESSES (12 MINUTE READ)",
+    "url": "https://microsoft.github.io/FreeHand/?utm_source=tldrai",
+    "blurb": "Freehand is a general-purpose harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else. It makes models better, cheaper, and faster at the same time. Freehand outscores the first-party harnesses of every model in tests and runs fastest on average.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 24,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "OPENAI PREPRINT CLAIMS TO DISPROVE SMOOTH POINCAR\u00c9 CONJECTURE (GITHUB REPO)",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai",
+    "blurb": "OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincar\u00e9 conjecture. It constructs exotic four-spheres, shapes the conjecture says cannot exist. OpenAI cautions that results in its math repository that aren't formally verified could have errors.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 25,
+    "section": "MISCELLANEOUS",
+    "heading": "OPENAI IS RESTRICTING INDEPENDENT EVALUATORS, APOLLO SAYS (4 MINUTE READ)",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/?utm_source=tldrai",
+    "blurb": "OpenAI has limited Apollo Research's safety evaluation to a narrow slice of one model's training, an Apollo executive says. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 26,
+    "section": "MISCELLANEOUS",
+    "heading": "JUICE (WEBSITE)",
+    "url": "https://tryjuice.ai/manifesto?utm_source=tldrai",
+    "blurb": "Juice is a new kind of LLM trained to behave and reason as a designer. It is trained to be an advisor for when designers need help with taste. The model is currently available as a research preview app. Users can copy code and use community designs as inspiration and references for their next idea.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 27,
+    "section": "QUICK LINKS",
+    "heading": "TRY MODEL API \u2192",
+    "url": "https://verda.com/models/deepseek-v4-1-flash?utm_source=tldr&utm_medium=email&utm_campaign=tldr_inference_q4_2026&utm_content=quicklinks_20261203_cta",
+    "blurb": "",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 28,
+    "section": "QUICK LINKS",
+    "heading": "COLOSSUS 2 (1 MINUTE READ)",
+    "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
+    "blurb": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 29,
+    "section": "QUICK LINKS",
+    "heading": "HIGGS REALTIME 1.5: SMARTER, FASTER, CHEAPER (9 MINUTE READ)",
+    "url": "https://www.boson.ai/blog/higgs-realtime-1-5?utm_source=tldrai",
+    "blurb": "Higgs Realtime allows developers to build realtime voice assistants over WebSocket with streaming audio, text, turn detection, and tool calling.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 30,
+    "section": "QUICK LINKS",
+    "heading": "THE CASE FOR AI SYSTEMS ENGINEERING (8 MINUTE READ)",
+    "url": "https://latent.space/p/aisys/?utm_source=tldrai",
+    "blurb": "AI Systems Engineering should adopt a systems thinking approach to address the constraints of AI implementation.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 31,
+    "section": "QUICK LINKS",
+    "heading": "TRAINING REASONING MODELS WITHOUT ANNOTATED RATIONALES (7 MINUTE READ)",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/?utm_source=tldrai",
+    "blurb": "Commitment tuning is a Google method that trains reasoning models using only questions and their final answers.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 32,
+    "section": "QUICK LINKS",
+    "heading": "INTELLIGENCE AS A RESOURCE (1 MINUTE READ)",
+    "url": "https://arxiv.org/abs/2612.04545?utm_source=tldrai",
+    "blurb": "An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives.",
+    "source_email": "tldr_ai_2026-12-07_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  }
+]
