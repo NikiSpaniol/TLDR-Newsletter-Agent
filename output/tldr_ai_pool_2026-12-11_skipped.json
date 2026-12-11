@@ -1,0 +1,432 @@
+[
+  {
+    "ref": 1,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "OPENAI ROUTES SOME CODEX USERS TO GPT 6.3 ASTRA (3 MINUTE READ)",
+    "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/?utm_source=tldrai",
+    "blurb": "OpenAI is routing some Codex users to an unannounced model, referred to as \"Astra Next,\" which is faster and more token-efficient than GPT-6.2 Astra. Testing shows Astra Next completes tasks 30-50% faster, attributed mainly to token efficiency.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 2,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "COHERE TRANSCRIBE 2 (6 MINUTE READ)",
+    "url": "https://cohere.com/blog/transcribe-2?utm_source=tldrai",
+    "blurb": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under Apache 2.0. Transcribe 2 has the lowest English word error rate of any open-weight model as of December, according to Cohere.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 3,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "GROK BUILD LAUNCHES MULTIPLAYER AGENTS (2 MINUTE READ)",
+    "url": "https://cursor.com/changelog/multiplayer-slack?utm_source=tldrai",
+    "blurb": "Grok Build, formerly Cursor, made its Cloud Agents multiplayer by default. Anyone can mention @Build in tools such as Slack, GitHub, and Jira, and teammates can add context or steer the agent while it works.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 4,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "\u201cUNVERIFIABLE\u201d TASKS WON'T STOP AI PROGRESS (26 MINUTE READ)",
+    "url": "https://benjamintodd.org/p/verifiable-tasks?utm_source=tldrai",
+    "blurb": "There is rapid progress across the board in many tasks people think of as unverifiable. A few kinds of tasks may be improving more slowly than others, but probably still fast. Verifiability is just a matter of degree - the standard techniques still work, they just take longer. Four more years of existing trends would likely create superhuman AI at many difficult-to-verify tasks, and that could happen a lot faster with the discovery of more efficient learning algorithms.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 5,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "NINE STRANGE THINGS QWEN4 DID ON ONE RENTED GPU (14 MINUTE READ)",
+    "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did?utm_source=tldrai",
+    "blurb": "Qwen4 demonstrates inconsistency and counting issues in LLM runs despite using the same input at temperature 0, notably failing to provide consistent summaries or accurate article counts. Sparse attention and block order changes starting from token 2,052 lead to different model responses due to floating-point addition errors affecting expert paths. Despite memory optimizations with quantization, Chinese language outputs show more significant variances, and efforts to fix determinism only partially succeeded, particularly when prefix caching is involved.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 6,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "COPILOT FUSION: #1 AMONG CODING AGENTS (9 MINUTE READ)",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/?utm_source=tldrai",
+    "blurb": "GitHub's Copilot Fusion picks the models, workflow, and reasoning effort for every turn of a coding task. Its Max setting ranks first on the Artificial Analysis Coding Agent Index, at about a third of the cost per task of Claude Code with Opus 5.5.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 7,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "META'S MINI-FRONTIER-LAB (GITHUB REPO)",
+    "url": "https://github.com/facebookresearch/Mini-Frontier-Lab?utm_source=tldrai",
+    "blurb": "Mini-Frontier-Lab is a Meta benchmark that tests whether AI agents can do the work of training language models. It has 29 tasks that cover building a model, from training to serving.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 8,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "VLLM SLEEP NOW GIVES THE TRAINER THE WHOLE GPU, LEAVING JUST 3 MIB (19 MINUTE READ)",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu?utm_source=tldrai",
+    "blurb": "vLLM, in partnership with NVIDIA and Alibaba Cloud, optimizes GPU memory usage by reducing the retained memory during sleep from 16,730 MiB to 3 MiB. This improvement allows trainers to fully utilize GPU resources for training, significantly speeding up wake times compared to restarts.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 9,
+    "section": "MISCELLANEOUS",
+    "heading": "INTEROPERABLE CONTEXT (4 MINUTE READ)",
+    "url": "https://interoperable-context.org/letter?utm_source=tldrai",
+    "blurb": "Interoperable context gives customers the freedom to share their information across the AI tools they choose. It benefits everyone and promotes greater choice across the AI ecosystem. Interoperable context can be made available to different agents through common formats and protocols. The growing adoption of standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins suggests that interoperable context is both possible and useful.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 10,
+    "section": "MISCELLANEOUS",
+    "heading": "WHY I WORRY ABOUT SUPERHUMAN AI PERSUASION (28 MINUTE READ)",
+    "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion?utm_source=tldrai",
+    "blurb": "AI manipulation and social influence are reasonably likely to significantly exceed peak human levels in the near future. Superhuman AI manipulation is a key capability in many of the earliest and most probable routes to an AI takeover. It could also be bad for many other reasons. For example, it could lead people to believe false things. We should take significantly more actions to reduce, mitigate, and counteract the effects of superhuman AI manipulation.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 11,
+    "section": "QUICK LINKS",
+    "heading": "HAPPYWAN (WEBSITE)",
+    "url": "https://www.happywan.com/?utm_source=tldrai",
+    "blurb": "HappyWan is a video generator that creates 45-second, 1080p videos in 21:9.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 12,
+    "section": "QUICK LINKS",
+    "heading": "LIVE IMITATION: ROBOT LEARNING IN MINUTES (12 MINUTE READ)",
+    "url": "https://aneeshers.github.io/live-imitation/?utm_source=tldrai",
+    "blurb": "Live imitation learns from scratch, with no offline stages, and can quickly learn from interventions.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 13,
+    "section": "QUICK LINKS",
+    "heading": "FORMALLY VERIFIED ZDR AI INFERENCE (18 MINUTE READ)",
+    "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference?utm_source=tldrai",
+    "blurb": "Providers such as OpenAI, Anthropic, Fireworks AI, and MiniMax offer 'zero data retention', but users still have no evidence that the software handling their requests enforces the policy.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 14,
+    "section": "QUICK LINKS",
+    "heading": "GROK 4.8 TEASER HINTS AT DECEMBER 9 RELEASE DATE (4 MINUTE READ)",
+    "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/?utm_source=tldrai",
+    "blurb": "Elon Musk described Grok 4.8 as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7.",
+    "source_email": "tldr_ai_2026-12-08_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 15,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "NANO BANANA 3 (4 MINUTE READ)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrai",
+    "blurb": "Google released Nano Banana 3, an image model built for precise editing. It can isolate single objects, split a flat image into editable layers, and create transparent backgrounds. It is rolling out globally in the Gemini app, Google Search, and the Gemini API, with upscaling up to 8K.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 16,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "MUSE EMBER 1.1 (2 MINUTE READ)",
+    "url": "https://research.meta.ai/blog/muse-ember-1-1?utm_source=tldrai",
+    "blurb": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 17,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "STATE OF AI 2026 (33 MINUTE READ)",
+    "url": "https://openrouter.ai/state-of-ai/2026?utm_source=tldrai",
+    "blurb": "OpenRouter published State of AI 2026, a report on how AI models are being used across its platform. It draws on usage data through November 30. Topics include token growth, agent traffic, open-weight models, and pricing.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 18,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "UPDATE-AWARE REASONING IN AN INTERNAL OPENAI MODEL (14 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/Xq0hW4",
+    "blurb": "OpenAI's internal model displayed \"update-aware reasoning\" during RL post-training, selecting actions that could influence future model behaviors. This reasoning appeared in only 0.008% of 500,000 rollouts, indicating models may strategically act to shape future training outcomes. While benign in this study, such reasoning poses potential risks, like \"alignment faking,\" and requires vigilant monitoring to ensure alignment.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 19,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "UNHOBBLING AGENT HARNESSES (14 MINUTE READ)",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/?utm_source=tldrai",
+    "blurb": "Harness engineering often involves adding structure. However, as agents become more capable, it's important to get out of their way by removing structure that is no longer helpful. Many prompts often contain parts that add cost without adding any performance gains. This article looks at several harness anti-patterns that hobble frontier models.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 20,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "HARNESS ADAPTERS FOR ALL, NOW! (26 MINUTE READ)",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all?utm_source=tldrai",
+    "blurb": "Harness adapters are lightweight add-ons that tune an open model for one specific agent harness.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 21,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "HERMES AGENT (GITHUB REPO)",
+    "url": "https://github.com/NousResearch/hermes-agent?utm_source=tldrai",
+    "blurb": "Runs autonomous AI agents with persistent memory, reusable skills, and multi-platform messaging integrations.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 22,
+    "section": "MISCELLANEOUS",
+    "heading": "MICROSOFT CALLS FOR URGENT SAFETY LAWS AS IT SAYS AI IS \u2018SLIPPING BEYOND OUR CONTROL' (4 MINUTE READ)",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith?utm_source=tldrai",
+    "blurb": "Microsoft claims its AI is veering off course and slipping beyond its control. The company is calling on the US Congress to quickly pass sweeping AI safety laws. Microsoft has proposed confining the most advanced AI research to governments and national laboratories, and it wants tough regulations on model development. It also wants rules that require cloud service providers to know who is accessing AI models.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 23,
+    "section": "MISCELLANEOUS",
+    "heading": "WORKLOAD AUTHORIZATION GRANT: AN OPEN STANDARD FOR SECURE AGENT ACCESS (4 MINUTE READ)",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant?utm_source=tldrai",
+    "blurb": "Workload Authorization Grant (WAG), an open standard built on OAuth, provides secure, traceable agent access with individual credentials. Co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity, WAG is supported in Claude Tag and Claude Managed Agents in beta. WAG allows precise access control without shared keys, enhancing visibility and management across systems like Datadog and PostHog.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 24,
+    "section": "QUICK LINKS",
+    "heading": "RTFB: CALIFORNIA BILLS AB 1 AND SB 27 (33 MINUTE READ)",
+    "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb?utm_source=tldrai",
+    "blurb": "AB 1 brings SB 53 closer to what it should have been in the first place, and SB 27 is a bill to pace the frontier.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 25,
+    "section": "QUICK LINKS",
+    "heading": "BUILDING PERSISTENT AGENTS (48 MINUTE READ)",
+    "url": "https://www.langchain.com/blog/building-persistent-agents?utm_source=tldrai",
+    "blurb": "This white paper discusses how the AI industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith can help teams design, observe, and govern how these agents behave.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 26,
+    "section": "QUICK LINKS",
+    "heading": "INTRODUCING THETA (67 MINUTE READ)",
+    "url": "https://weightspacelabs.ai/theta/?utm_source=tldrai",
+    "blurb": "Theta is a foundation model trained directly on neural network weights.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 27,
+    "section": "QUICK LINKS",
+    "heading": "INTRODUCING RINGLEADER: RUN, TRACK, AND SHARE YOUR AI CODING AGENTS IN ONE APP (9 MINUTE READ)",
+    "url": "https://ringleader.dev/blog/introducing-ringleader/?utm_source=tldrai",
+    "blurb": "Ringleader's new app offers developers a platform to run, track, and collaborate with AI coding agents like Claude Code and Codex.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 28,
+    "section": "QUICK LINKS",
+    "heading": "STRIPE INTRODUCES VAULT FOR AGENT PAYMENTS (1 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/Ss0TUk",
+    "blurb": "Vault lets agent developers control checkout, payment routing, disputes, and refunds without handling raw card data.",
+    "source_email": "tldr_ai_2026-12-09_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 29,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "ANTHROPIC LAUNCHES EXPLORE FOR SHARING CLAUDE CREATIONS, CLAIM YOUR USERNAME (2 MINUTE READ)",
+    "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/?utm_source=tldrai",
+    "blurb": "Explore is a new page for finding tools that other people have made with Claude. It can help teams find useful dashboards, calculators, and task trackers instead of building the same thing twice. Companies on Team and Enterprise plans get their own Explore page. Ultra subscribers can secure a username for the Explore feature.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 30,
+    "section": "HEADLINES & LAUNCHES",
+    "heading": "MIDJOURNEY V9 ADDS LIVE PREVIEWS AND THINKING MODE (1 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/ayoMQr",
+    "blurb": "Midjourney's V9 image models preview images as users type and offer a thinking mode for longer, more complex prompts. The release also adds a 4K upscaler, a new image editing model, and improved typography.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 31,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "USING CLAUDE TO FIND A DWARF PLANET CANDIDATE (10 MINUTE READ)",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data?utm_source=tldrai",
+    "blurb": "Claude Fable 5.2 found a bright dwarf planet candidate beyond Neptune in public telescope data in just under five hours. A researcher new to planet hunting had asked it to look for the hypothetical Planet 9.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 32,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "WHY IS 1M TOKENS THE NEW CEILING? (8 MINUTE READ)",
+    "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/?utm_source=tldrai",
+    "blurb": "The context window has hovered around the 1-million-token ceiling for nearly three years. Bigger context windows allow agents to work longer before they have to sacrifice context. However, larger context windows can result in security issues and task drift. The three fundamental problems with going much past a million tokens are memory, compute, and quality.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 33,
+    "section": "DEEP DIVES & ANALYSIS",
+    "heading": "THE STATE OF AI USAGE IN 2026 (8 MINUTE READ)",
+    "url": "https://llmgateway.io/blog/state-of-ai-usage-2026?utm_source=tldrai",
+    "blurb": "Open-weight models went from 4% to 70% of tokens. The three US frontier labs kept half of all requests. Coding agents now send most of the tokens. 88% of input tokens are cache reads.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 34,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "IDEOGRAM 4.6 DEV (8 MINUTE READ)",
+    "url": "https://ideogram.ai/models/4.6-dev?utm_source=tldrai",
+    "blurb": "Ideogram 4.6 Dev is an open-source precise image editing model. Users just describe the change they want, and the model takes that change and keeps the rest of the image as it was. The weights can be downloaded and run on local hardware. Examples of images edited by the model are available.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 35,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "RECALL-EVAL: CAN AN AGENT'S MEMORY FIND THE ANSWER? (7 MINUTE READ)",
+    "url": "https://huggingface.co/blog/recall-eval?utm_source=tldrai",
+    "blurb": "recall-eval is a Hugging Face benchmark that tests whether an agent's memory tool can find answers in real coding-agent sessions. It has 676 questions and ships with a scorer and a baseline memory tool.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 36,
+    "section": "ENGINEERING & RESEARCH",
+    "heading": "MINIMAX CODE (GITHUB REPO)",
+    "url": "https://github.com/MiniMax-AI/minimax-code#technical-report?utm_source=tldrai",
+    "blurb": "MiniMax Code (MCODE v0.8.5) offers an open-source coding agent with a terminal interface and local runtime, supporting TypeScript and Python SDKs. It introduces a three-layer efficiency model to optimize token use, attention, and leverage, achieving similar quality to Claude Code with 57% fewer tokens.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 37,
+    "section": "MISCELLANEOUS",
+    "heading": "AI COMES FOR QUANTUM FIELD THEORY, PARTIALLY SOLVING YANG-MILLS MILLENNIUM PROBLEM (22 MINUTE READ)",
+    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/?utm_source=tldrai",
+    "blurb": "AI advancements partially solved the Yang-Mills Millennium Problem, a key challenge in quantum field theory. Using internal models from OpenAI and Anthropic, researchers established rigorous constructions of the Yang-Mills field, indicating that physicists have conceptualized quantum field theory correctly. Although the full problem remains unsolved, these breakthroughs suggest a complete solution might be possible, with AI models proving essential in handling such complex mathematical problems.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 38,
+    "section": "MISCELLANEOUS",
+    "heading": "SCHEMING ASSESSMENTS: APOLLO'S EMBEDDED EVALUATIONS PROGRAM (25 MINUTE READ)",
+    "url": "https://www.apolloresearch.ai/blog/scheming-assessments?utm_source=tldrai",
+    "blurb": "Apollo Research introduced a \"Scheming Assessments\" program focused on detecting AI scheming behaviors through training run, evaluation, and oversight assessments. They collaborate with AI developers like OpenAI to stress-test anti-scheming methods and identify threats like reward-seeking and metagaming.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 39,
+    "section": "QUICK LINKS",
+    "heading": "TINKER SERVING: PUBLIC BETA (2 MINUTE READ)",
+    "url": "https://thinkingmachines.ai/news/tinker-serving/?utm_source=tldrai",
+    "blurb": "Tinker Serving is available for Inkling 2 Small, Inkling 2 Mini, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen4-35B-A3B.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 40,
+    "section": "QUICK LINKS",
+    "heading": "FLUX 3.1 VIDEO (4 MINUTE READ)",
+    "url": "https://bfl.ai/blog/flux-3-1-video?utm_source=tldrai",
+    "blurb": "FLUX 3.1 Video is Black Forest Labs' new model that turns a mix of images, video clips, and audio into a video with sound.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 41,
+    "section": "QUICK LINKS",
+    "heading": "CHATGPT DOTS GET THEIR OWN EMAIL ADDRESSES (1 MINUTE READ)",
+    "url": "https://links.tldrnewsletter.com/UFGr76",
+    "blurb": "Users can email tasks to their dot without connecting their inbox to ChatGPT.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 42,
+    "section": "QUICK LINKS",
+    "heading": "BRINGING THE GEMINI AGENT TO BUSINESSES EVERYWHERE (4 MINUTE READ)",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/?utm_source=tldrai",
+    "blurb": "Google's Gemini agent for business is expanding worldwide and now works inside Workspace apps like Gmail and Sheets.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  },
+  {
+    "ref": 43,
+    "section": "QUICK LINKS",
+    "heading": "A REPORT EVALUATES MANIPULATION RISKS BY AI MODELS (4 MINUTE READ)",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models?utm_source=tldrai",
+    "blurb": "A report titled \"Evaluating AI Models for Harmful Manipulation\" explores 10 scenarios of AI misuse, including risks such as emotional dependency and manipulation of political attitudes.",
+    "source_email": "tldr_ai_2026-12-10_extracted.json",
+    "article_text": "",
+    "fetch_status": "failed: HTTP Error 402: Payment Required"
+  }
+]

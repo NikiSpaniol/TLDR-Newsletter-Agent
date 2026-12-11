@@ -1,0 +1,136 @@
+{
+  "kept": [
+    {
+      "ref": 7,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "OPENAI ROUTES SOME CODEX USERS TO GPT 6.3 ASTRA (3 MINUTE READ)",
+      "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/?utm_source=tldrai",
+      "blurb": "OpenAI is routing some Codex users to an unannounced model, referred to as \"Astra Next,\" which is faster and more token-efficient than GPT-6.2 Astra. Testing shows Astra Next completes tasks 30-50% faster, attributed mainly to token efficiency."
+    },
+    {
+      "ref": 8,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "COHERE TRANSCRIBE 2 (6 MINUTE READ)",
+      "url": "https://cohere.com/blog/transcribe-2?utm_source=tldrai",
+      "blurb": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under Apache 2.0. Transcribe 2 has the lowest English word error rate of any open-weight model as of December, according to Cohere."
+    },
+    {
+      "ref": 9,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "GROK BUILD LAUNCHES MULTIPLAYER AGENTS (2 MINUTE READ)",
+      "url": "https://cursor.com/changelog/multiplayer-slack?utm_source=tldrai",
+      "blurb": "Grok Build, formerly Cursor, made its Cloud Agents multiplayer by default. Anyone can mention @Build in tools such as Slack, GitHub, and Jira, and teammates can add context or steer the agent while it works."
+    },
+    {
+      "ref": 10,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "\u201cUNVERIFIABLE\u201d TASKS WON'T STOP AI PROGRESS (26 MINUTE READ)",
+      "url": "https://benjamintodd.org/p/verifiable-tasks?utm_source=tldrai",
+      "blurb": "There is rapid progress across the board in many tasks people think of as unverifiable. A few kinds of tasks may be improving more slowly than others, but probably still fast. Verifiability is just a matter of degree - the standard techniques still work, they just take longer. Four more years of existing trends would likely create superhuman AI at many difficult-to-verify tasks, and that could happen a lot faster with the discovery of more efficient learning algorithms."
+    },
+    {
+      "ref": 11,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "NINE STRANGE THINGS QWEN4 DID ON ONE RENTED GPU (14 MINUTE READ)",
+      "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did?utm_source=tldrai",
+      "blurb": "Qwen4 demonstrates inconsistency and counting issues in LLM runs despite using the same input at temperature 0, notably failing to provide consistent summaries or accurate article counts. Sparse attention and block order changes starting from token 2,052 lead to different model responses due to floating-point addition errors affecting expert paths. Despite memory optimizations with quantization, Chinese language outputs show more significant variances, and efforts to fix determinism only partially succeeded, particularly when prefix caching is involved."
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "COPILOT FUSION: #1 AMONG CODING AGENTS (9 MINUTE READ)",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/?utm_source=tldrai",
+      "blurb": "GitHub's Copilot Fusion picks the models, workflow, and reasoning effort for every turn of a coding task. Its Max setting ranks first on the Artificial Analysis Coding Agent Index, at about a third of the cost per task of Claude Code with Opus 5.5."
+    },
+    {
+      "ref": 14,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "META'S MINI-FRONTIER-LAB (GITHUB REPO)",
+      "url": "https://github.com/facebookresearch/Mini-Frontier-Lab?utm_source=tldrai",
+      "blurb": "Mini-Frontier-Lab is a Meta benchmark that tests whether AI agents can do the work of training language models. It has 29 tasks that cover building a model, from training to serving."
+    },
+    {
+      "ref": 15,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "VLLM SLEEP NOW GIVES THE TRAINER THE WHOLE GPU, LEAVING JUST 3 MIB (19 MINUTE READ)",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu?utm_source=tldrai",
+      "blurb": "vLLM, in partnership with NVIDIA and Alibaba Cloud, optimizes GPU memory usage by reducing the retained memory during sleep from 16,730 MiB to 3 MiB. This improvement allows trainers to fully utilize GPU resources for training, significantly speeding up wake times compared to restarts."
+    },
+    {
+      "ref": 16,
+      "section": "MISCELLANEOUS",
+      "heading": "INTEROPERABLE CONTEXT (4 MINUTE READ)",
+      "url": "https://interoperable-context.org/letter?utm_source=tldrai",
+      "blurb": "Interoperable context gives customers the freedom to share their information across the AI tools they choose. It benefits everyone and promotes greater choice across the AI ecosystem. Interoperable context can be made available to different agents through common formats and protocols. The growing adoption of standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins suggests that interoperable context is both possible and useful."
+    },
+    {
+      "ref": 17,
+      "section": "MISCELLANEOUS",
+      "heading": "WHY I WORRY ABOUT SUPERHUMAN AI PERSUASION (28 MINUTE READ)",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion?utm_source=tldrai",
+      "blurb": "AI manipulation and social influence are reasonably likely to significantly exceed peak human levels in the near future. Superhuman AI manipulation is a key capability in many of the earliest and most probable routes to an AI takeover. It could also be bad for many other reasons. For example, it could lead people to believe false things. We should take significantly more actions to reduce, mitigate, and counteract the effects of superhuman AI manipulation."
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "HAPPYWAN (WEBSITE)",
+      "url": "https://www.happywan.com/?utm_source=tldrai",
+      "blurb": "HappyWan is a video generator that creates 45-second, 1080p videos in 21:9."
+    },
+    {
+      "ref": 20,
+      "section": "QUICK LINKS",
+      "heading": "LIVE IMITATION: ROBOT LEARNING IN MINUTES (12 MINUTE READ)",
+      "url": "https://aneeshers.github.io/live-imitation/?utm_source=tldrai",
+      "blurb": "Live imitation learns from scratch, with no offline stages, and can quickly learn from interventions."
+    },
+    {
+      "ref": 22,
+      "section": "QUICK LINKS",
+      "heading": "FORMALLY VERIFIED ZDR AI INFERENCE (18 MINUTE READ)",
+      "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference?utm_source=tldrai",
+      "blurb": "Providers such as OpenAI, Anthropic, Fireworks AI, and MiniMax offer 'zero data retention', but users still have no evidence that the software handling their requests enforces the policy."
+    },
+    {
+      "ref": 23,
+      "section": "QUICK LINKS",
+      "heading": "GROK 4.8 TEASER HINTS AT DECEMBER 9 RELEASE DATE (4 MINUTE READ)",
+      "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/?utm_source=tldrai",
+      "blurb": "Elon Musk described Grok 4.8 as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "CLOSE YOUR AI GOVERNANCE GAP WITH THIS FIELD GUIDE FROM SANS'S CHRIS COCHRAN (SPONSOR)",
+      "url": "https://www.sans.org/go/2026-ai-govern-field-guide?utm_medium=Sponsored_Content&utm_source=TLDR&utm_content=AIGovernFieldGuide_12.8.26&utm_campaign=AI_Security_Maturity_Model_eBook_2026&utm_rdetail=Global&utm_goal=Leads&utm_type=Global_Campaign",
+      "blurb": "Governance sets the ceiling on your entire AI security program. In the SANS AI Security Maturity Model, overall maturity can't rise more than one stage above your Govern score.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 12,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "YOUR TEAM BUILT THE APP. WHO GETS THE API KEY? (SPONSOR)",
+      "url": "https://workos.com/atlas?utm_source=tldrai&utm_medium=newsletter&utm_campaign=q42026",
+      "blurb": "Ops built a renewals tracker in Cursor. Now it needs real company data for Monday's review. With WorkOS Atlas [12], an admin can approve the connection without handing the builder an API key. The tracker is private by default. Admins choose who can open it, and coworkers sign in with company SSO.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 18,
+      "section": "QUICK LINKS",
+      "heading": "YOU MOVED TO AWS. YOUR SCHEDULER DIDN'T. (SPONSOR)",
+      "url": "https://runmyjobs.redwood.com/lp/aws-orchestration?utm_source=tldr&utm_medium=listing&utm_campaign=ai_quicklink&sp=CbDxG1chorySaAzZMkvWwTRY",
+      "blurb": "Legacy schedulers keep polling on an always-on clock, and your AWS bill shows it. RunMyJobs by Redwood replaces them with event-driven triggers via EventBridge, SQS, Lambda and more. Get a demo [18]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 21,
+      "section": "QUICK LINKS",
+      "heading": "AI SECURITY RFP TEMPLATE: ALIGN STAKEHOLDERS AND BUILD A BUSINESS CASE (SPONSOR)",
+      "url": "https://www.wiz.io/lp/ai-security-rfp-template?utm_source=tldr-ai&utm_medium=paid-email&utm_campaign=FY27Q3_INB_FORM_AI-Security-RFP-Template&sfcid=701Vh00000l6WyIIAU&utm_term=FY27Q4-tldr-ai-quicklinks-december&utm_content=AI-Security-RFP-Template",
+      "blurb": "Rate vendors across 33 criteria, compare against benchmark answers, align cross-functional teams with pre-RFP readiness checklists, and apply six YES AND principles for engineering buy-in. Get the template [21]",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

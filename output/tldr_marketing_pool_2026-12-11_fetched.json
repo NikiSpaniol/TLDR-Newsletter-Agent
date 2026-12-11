@@ -1,0 +1,375 @@
+{
+  "kept": [
+    {
+      "ref": 1,
+      "section": null,
+      "heading": "FIVE TAKEAWAYS FROM WPP MEDIA'S ADVERTISING FORECAST (4 MINUTE READ)",
+      "url": "https://creative.salon/articles/features/wpp-media-forecast-2027-radical-uncertainty?utm_source=tldrmarketing",
+      "blurb": "Global advertising revenue is forecast to grow 8.5% in 2027, down from 11% in 2026. Social media is becoming more video- and creator-led, with global creator payments outside paid media estimated at up to $230B. Affluent consumers are becoming harder to reach as they opt for ad-free subscriptions. Open-web advertising faces pressure from retail media and zero-click search, while spending on generative search is expected to grow rapidly in the UK.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 2,
+      "section": null,
+      "heading": "2027 PREDICTION: VIBE-SHOPPING (5 MINUTE READ)",
+      "url": "https://retailmediabreakfastclub.com/2027-prediction-vibe-shopping/?utm_source=tldrmarketing",
+      "blurb": "Vibe shopping is where consumers describe a feeling or aesthetic to AI rather than search for specific products. Shoppers can have strong purchase intent without knowing exactly what they want to buy. Walmart's already organizing products around desired moods, with a beverage category dedicated to needs like focusing and unwinding. Retail media networks could follow suit by selling ad placements around shopping occasions and consumer needs alongside traditional keywords.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 3,
+      "section": null,
+      "heading": "FORTINET IS WORTH $131 BILLION AND GOOGLE JUST TOOK ITS HOMEPAGE OFF THE TOP SPOT FOR THE KEYWORD \u2018FORTINET' (6 MINUTE READ)",
+      "url": "https://www.simplitas.com/blog/fortinet-loses-brand-ranking?utm_source=tldrmarketing",
+      "blurb": "Fortinet lost its top Google ranking for its own brand name, with estimated organic traffic falling 48% in 9 days. The decline may be linked to self-promotional listicles ranking Fortinet first, though Google hasn't confirmed a penalty. Instead of ranking themselves, brands should identify third-party listicles that ChatGPT cites for relevant buyer queries. Where competitors are featured, pitch the writers with evidence of what makes the brand different. Then monitor whether new placements lead to AI mentions.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "YOUR GEO STRATEGY IS PROBABLY FLAWED\u2014HERE'S HOW TO FIX IT (9 MINUTE READ)",
+      "url": "https://conversion-rate-experts.com/geo-strategy/?utm_source=tldrmarketing",
+      "blurb": "GEO strategies should be built around actual customer prompts rather than estimated queries. Post-purchase surveys can ask buyers which AI assistants they used and what questions they asked, while anonymized chat transcripts reveal the full conversation. Sales and customer success calls can capture additional prompts. User testing should involve prospects researching a category through their own AI accounts and visiting recommended websites before choosing a product. AI can then expand these real prompts into a representative GEO tracking list.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 5,
+      "section": null,
+      "heading": "YOUR BEST MARKETERS AREN'T ON PAYROLL - GOODPOP'S PLAYBOOK FOR WINNING SHOPPERS (WEBINAR)",
+      "url": "https://www.hummingbirds.com/event/cart-culture-your-best-marketers-arent-on-payroll-goodpops-playbook-for-winning-shoppers?utm_source=tldrmarketing",
+      "blurb": "On December 16, GoodPop's VP of Marketing, Kristi Kleila, will share how the brand turned a viral fan TikTok into a lasting partnership and increased watermelon pop sales by 29% in the natural channel. Learn how GoodPop identifies collaboration partners to reach new shoppers and uses limited-edition collaborations to test new products. The session will also cover how to turn organic fan moments into repeatable marketing programs.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 6,
+      "section": null,
+      "heading": "INSTANTDM (TOOL)",
+      "url": "https://instantdm.com/?utm_source=tldrmarketing",
+      "blurb": "InstantDM is a social media automation tool that sends automated direct messages when people comment on posts, Reels, or Stories. The tool offers a free tier with capped monthly automations. Paid plans start around $9.99/month for unlimited automations.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 7,
+      "section": "MISCELLANEOUS",
+      "heading": "SHOULD YOU LET AI MAX WRITE YOUR ADS? (5 MINUTE READ)",
+      "url": "https://adalysis.com/blog/data-study-let-ai-max-write-your-ads/?utm_source=tldrmarketing",
+      "blurb": "Headlines and descriptions that advertisers write themselves usually convert better than the ones AI Max adds. In ad groups where both had at least 1000 monthly impressions, advertisers' headlines earned more conversions per impression 52% of the time, compared with 42% for AI. AI headlines won more often on CTR at that volume but lost on conversion rate. Some AI copy also promoted offers the company didn't have, so advertisers using AI Max should set text guidelines and term exclusions.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 8,
+      "section": "MISCELLANEOUS",
+      "heading": "AI SHOPPING ASSISTANTS ARE GRADING YOUR RETURN POLICY (4 MINUTE READ)",
+      "url": "https://www.retailcustomerexperience.com/blogs/ai-shopping-assistants-are-grading-your-return-policy/?utm_source=tldrmarketing",
+      "blurb": "AI assistants compare brands based on verifiable information, so a 60-day return window carries more weight than a promise of hassle-free returns. In one test, ChatGPT penalized a product for its 20% restocking fee and return shipping costs, recommending a competitor with no restocking fee. However, return and warranty pages each account for 0.1% or less of AI citations, while product pages account for roughly 1 in 6. Retailers should display return windows and associated costs near product prices in plain text that matches their return policies.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 9,
+      "section": "MISCELLANEOUS",
+      "heading": "EVERYTHING WE EVER WANTED TO KNOW ABOUT AI CLICKS ON GOOGLE (14 MINUTE READ)",
+      "url": "https://www.growth-memo.com/p/everything-we-ever-wanted-to-know?utm_source=tldrmarketing",
+      "blurb": "Google's new Search Console report tracks clicks and CTR from AI Overviews and AI Mode. An analysis of 9 sites found that regular search clicks fell 16.7% while AI clicks grew 6.8%, failing to offset traffic losses. Strong SEO and AEO can help counter the decline, with one site growing total search clicks by 43.5%. Report AI and total search performance separately and compare clicks at the page level across multiple periods to identify trends.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 10,
+      "section": "QUICK LINKS",
+      "heading": "WHICH MARKETING SKILLS MATTER IN 2027 (18 MINUTE READ)",
+      "url": "https://shorts.growthx.club/p/which-marketing-skills-matter-in?utm_source=tldrmarketing",
+      "blurb": "A guide on 7 marketing functions and whether AI will replace them.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 11,
+      "section": "QUICK LINKS",
+      "heading": "SPOTIFY'S TWIN IDEA WAS REALLY, REALLY CLEVER (2 MINUTE READ)",
+      "url": "https://www.marketingideas.com/p/spotifys-twin-idea-was-really-really?utm_source=tldrmarketing",
+      "blurb": "Spotify's \u201caudio twin\u201d in this year's Wrapped used anonymous matches based on shared tastes to encourage social sharing.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 12,
+      "section": "QUICK LINKS",
+      "heading": "THE 12 DAYS OF MADNESS OF A MODERN MARKETING CHRISTMAS (7 MINUTE READ)",
+      "url": "https://www.thedrum.com/news/the-12-days-of-madness-of-a-modern-marketing-christmas?utm_source=tldrmarketing",
+      "blurb": "Marketing lessons on self-gifting, early promotions, and AI-assisted shopping.",
+      "source_email": "tldr_marketing_2026-12-08_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 13,
+      "section": null,
+      "heading": "GOOGLE'S AI CITES YOUTUBE VIDEOS IN MORE THAN 4 IN 10 ANSWERS TO B2B SEARCHES (7 MINUTE READ)",
+      "url": "https://foundationinc.co/lab/youtube-ai-search/?utm_source=tldrmarketing",
+      "blurb": "Google's AI search features rely heavily on YouTube for B2B answers, citing videos in 55.3% of AI Overviews and 33.2% of AI Mode responses. Review and best-of videos generate 24.3% of B2B YouTube citations despite making up just 7.5% of cited videos. Brand-owned channels account for 37.7% of citations, and half of all citations go to videos with fewer than 1,000 views. Cited videos are typically 5 to 15 minutes long, and Google often links directly to relevant moments within them. YouTube citations are common throughout the B2B buyer journey, including at the purchase stage.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 14,
+      "section": null,
+      "heading": "\u2018DEPTH LIVING' EMERGES AS DEFINING TREND FOR 2027 IN BBDO JAPAN'S CONSUMER TREND REPORT (3 MINUTE READ)",
+      "url": "https://lbbonline.com/news/depth-living-2027-bbdo-japan-consumer-trend-report?utm_source=tldrmarketing",
+      "blurb": "BBDO Japan identifies \u201cDepth Living\u201d as a defining consumer mindset for 2027, with 63% of Japanese respondents identifying with the concept. As AI becomes embedded in everyday life, consumers are seeking experiences that feel distinctly human. This is reflected in the popularity of handwritten diaries and a renewed appreciation for simpler ways of living. Consumers are expected to invest more time and effort in experiences that offer personal fulfillment.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 15,
+      "section": null,
+      "heading": "EVERY PRODUCT NEEDS EMAIL (5 MINUTE READ)",
+      "url": "https://newsletter.posthog.com/p/every-product-needs-email?utm_source=tldrmarketing",
+      "blurb": "PostHog's onboarding emails start an hour after signup and guide users toward actions that predict retention and paid conversions. Each email depends on which activation milestones users have completed. Behavioral emails help prevent potential problems by providing relevant data and specific solutions. Timing matters more than personalized copy, while frequency caps prevent email fatigue. Product announcements are tailored to relevant user segments. Major launches warrant dedicated emails, while smaller updates can be grouped into changelogs.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 16,
+      "section": null,
+      "heading": "MAKE AI CHATBOTS CALL PEOPLE BY THEIR NAME (2 MINUTE READ)",
+      "url": "https://app.sciencesays.com/p/make-ai-chatbots-call-people-by-their-name?utm_source=tldrmarketing",
+      "blurb": "Using a person's name in AI chatbot conversations can increase purchase intent by 15.1%, according to five experiments involving 1,826 people. Name-based personalization also increased the likelihood of sharing an email address by 35.5%. However, the effect depends on natural delivery and chatbot performance. Overusing a person's name can backfire, making users 86.3% more annoyed and causing them to view the chatbot as 12.1% less helpful.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 17,
+      "section": null,
+      "heading": "HOW TO DO A COMPLETE AI VISIBILITY AUDIT FOR YOUR BRAND - ALL 29 PROMPTS INCLUDED (8 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/8m23cP",
+      "blurb": "AI assistants can describe a brand accurately but still leave it out when buyers ask for recommendations. To test for both, ask 4 assistants 25 buyer questions, including category questions that never name the brand. Grade the answers against a fact sheet of prices, policies, and features built from the brand's own site. Add any facts the site is missing, then get the brand onto the \"best of\" lists the assistants cited.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 18,
+      "section": null,
+      "heading": "SEE WHAT WORKED IN 2026 BEFORE YOU PLAN 2027, WITH ASK ADVISOR IN GOOGLE ANALYTICS (1 MINUTE READ)",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/?utm_source=tldrmarketing",
+      "blurb": "Google Analytics' new Ask Advisor feature uses Gemini to help you analyze performance and understand what caused changes in results. You can ask questions about revenue trends, audience conversions, or funnel performance, then use follow-up questions to investigate specific issues like conversion drops during Cyber Week. It provides personalized insights, visualizations, and links to relevant reports based on your Analytics data. The feature is currently available in beta for English-language properties.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 19,
+      "section": null,
+      "heading": "25+ DTC LEADERS ON 2027 PLANNING (VIRTUAL EVENT)",
+      "url": "https://www.9operators.com/2027?utm_source=tldrmarketing",
+      "blurb": "Operators Assemble brings together over 25 DTC, ecommerce, and retail leaders to share 2027 planning strategies. The event features hands-on training sessions focused on leadership, marketing, and AI. A lightning panel of 10 ecommerce leaders will each share one actionable tactic or strategy in 5 minutes. It takes place on December 15 from 1-4 PM ET.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 20,
+      "section": "MISCELLANEOUS",
+      "heading": "WHY PEOPLE SAY YES AND THEN DO NOTHING: THE INTENTION-ACTION GAP IN EMAIL MARKETING (5 MINUTE READ)",
+      "url": "https://weareastral.co.uk/thevault/why-people-say-yes-and-then-do-nothing-the-intention-action-gap-in-email-marketing?utm_source=tldrmarketing",
+      "blurb": "Most email calls to action ask readers to do something without helping them plan when or how. Readers can be more likely to follow through when an email ties the task to a moment already in their week, like the Monday team call. Emails should also say how long the task takes and what readers will need. Test this first on webinar sign-ups or free trials, where people have already shown interest, and measure completions rather than clicks.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 21,
+      "section": "MISCELLANEOUS",
+      "heading": "OFFSITE AEO IS BROKEN (2 MINUTE READ)",
+      "url": "https://marketingadvice.substack.com/p/offsite-aeo-is-broken?utm_source=tldrmarketing",
+      "blurb": "AI search visibility requires genuine brand authority, not paid mentions or automated outreach that replicate outdated link-building tactics. Many GEO agencies charge retainers and publisher fees for placements on low-quality sites or private blog networks. These tactics can produce short-term gains but create reputational risks when AI platforms refine their spam filters or paid placements disappear. Citation rate also fails to measure content quality, making it a weak standalone metric for AI visibility. Buying AI tracking software does not create an AEO strategy. The quality of the work behind it matters more than the tool itself.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 22,
+      "section": "MISCELLANEOUS",
+      "heading": "STREAMERS ARE BUYING PROVEN YOUTUBE IDEAS, BUT CREATOR CONTROL IS THE STICKING POINT (5 MINUTE READ)",
+      "url": "https://www.netinfluencer.com/streamers-are-buying-proven-youtube-ideas-but-creator-control-is-the-sticking-point/?utm_source=tldrmarketing",
+      "blurb": "Netflix and Disney are turning to YouTube creators for proven content ideas that can be tested faster than traditional TV programming. Subscriber growth and viewing patterns matter more than total subscriber counts when evaluating shows. Content often needs adapting to suit streaming audiences, while creative control and ownership remain barriers to deals. Existing brand sponsorships may also be removed during the transition unless advertisers coordinate distribution with both the creator and streaming platform.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 23,
+      "section": "QUICK LINKS",
+      "heading": "GOOGLE PREPARES TO BRING ADS TO THE GEMINI APP (2 MINUTE READ)",
+      "url": "https://searchengineland.com/google-prepares-to-bring-ads-to-the-gemini-app-503824?utm_source=tldrmarketing",
+      "blurb": "A Google job listing reveals plans for Gemini ads based on users' full conversations, a reversal from its earlier \"no plans for ads\" stance.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 24,
+      "section": "QUICK LINKS",
+      "heading": "AI INFLUENCED NEARLY $1 IN $4 SPENT DURING CYBER WEEK (2 MINUTE READ)",
+      "url": "https://www.customerexperiencedive.com/news/ai-influenced-nearly-1-in-4-spent-during-cyber-week/876575/?utm_source=tldrmarketing",
+      "blurb": "1 in 5 shoppers started their Cyber Week shopping with AI, and shoppers who used a brand's own AI agent spent 54% more.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 25,
+      "section": "QUICK LINKS",
+      "heading": "WHAT B2B MARKETERS WOULD KEEP, KILL, OR REINVENT IN 2027 (3 MINUTE READ)",
+      "url": "https://www.thestateofbrand.com/news/what-b2b-marketers-would-keep-kill-or-reinvent-in-2027?utm_source=tldrmarketing",
+      "blurb": "B2B leaders share which practices are worth keeping or rethinking as they plan for next year.",
+      "source_email": "tldr_marketing_2026-12-09_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 26,
+      "section": null,
+      "heading": "TOGETHER WITH [Lob]",
+      "url": "https://www.lob.com/ebooks/what-great-direct-mail-campaigns-get-right?utm_source=tldr&utm_medium=sponsored-content&utm_campaign=2026-community-marketing?utm_source=tldr&utm_medium=sponsored-content&utm_campaign=2026-community-marketing",
+      "blurb": "TLDR MARKETING 2026-12-10",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 27,
+      "section": null,
+      "heading": "DEAL-BASED HOLIDAY ADS ARE LOSING SOME EFFECTIVENESS (10 MINUTE READ)",
+      "url": "https://adage.com/ad-age-video-podcast/marketers-brief/aa-holiday-ads-data-2026-edo-ceo-kevin-krim/?utm_source=tldrmarketing",
+      "blurb": "Deal-focused holiday TV ads drove 27% more searches than emotional ads by mid-November, down from a 65% edge a year earlier. Shoppers are seeing so many offers that a discount stands out less than it used to. Value retailers like Walmart and luxury brands like Lexus still lead, while mid-market gifting brand Omaha Steaks saw ad engagement fall 47%. Only 8 of 42 brands drew a stronger response from their holiday ads than from their everyday creative.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 28,
+      "section": null,
+      "heading": "HOW AMERICANS PLAN TO CELEBRATE IN 2027 (3 MINUTE READ)",
+      "url": "https://theharrispoll.com/articles/how-americans-plan-to-celebrate-in-2027/?utm_source=tldrmarketing",
+      "blurb": "Americans are cutting back on everyday spending but continue to prioritize celebrations. 29% would cut dining out or takeout first, compared to just 5% who would cut celebrations. 56% are more inclined to celebrate at home than a few years ago, while 73% prefer gifts that can be experienced together over traditional presents.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 29,
+      "section": null,
+      "heading": "HOW TO PARTNER WITH YOUTUBE CREATORS (2 MINUTE READ)",
+      "url": "https://www.practicalecommerce.com/how-to-partner-with-youtube-creators?utm_source=tldrmarketing",
+      "blurb": "Google Ads lets advertisers find YouTube creators by topic and evaluate potential partners based on subscriber count, engagement, posting activity, and audience demographics. Advertisers can contact creators directly through Google Ads to discuss video requirements, collaboration goals, and fees, which typically start around $1,500 per partnership. These collaborations appear on the creator's channel rather than as Google Ads campaigns. Advertisers can also repurpose partnership videos into 15- and 30-second clips for Performance Max and Demand Gen campaigns.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 30,
+      "section": null,
+      "heading": "HOW KFC HIJACKED 500,000+ YOUTUBE VIDEOS (2 MINUTE READ)",
+      "url": "https://marketingshots.substack.com/p/how-kfc-hijacked-500000-youtube-videos?utm_source=tldrmarketing",
+      "blurb": "KFC Spain answered copycat recipe videos with a giveaway in 2021 rather than copyright strikes. Anyone who pasted a copycat video's link into its microsite got a code for free chicken strips, but each link worked only once. That rule sent people digging through old, obscure videos and flooding their comment sections with notes about free chicken. The campaign posted a 46% conversion rate against KFC's usual 4% and lifted store visits by 20%.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 31,
+      "section": null,
+      "heading": "HOW TO FIND YOUR FIRST CUSTOMERS (WEBINAR)",
+      "url": "https://www.hiten.com/how-to-find-your-first-customers?utm_source=tldrmarketing",
+      "blurb": "Hiten Shah, CEO of Crazy Egg, will share how he uses AI to identify potential customers for new products and features. His approach focuses on finding people already spending time or money solving a problem, using product reviews and online discussions to research prospects. He'll explain how to prioritize outreach and get potential customers to try or buy a product. The live session will take place on December 11 at 10 AM PT.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 32,
+      "section": null,
+      "heading": "HOW TO GET HIRED IN 2027 (WEBINAR)",
+      "url": "https://luma.com/bqrteeit?utm_source=tldrmarketing",
+      "blurb": "Olga Andrienko, CMO at Foxtery and former VP of Brand at Semrush, and Yuliia Hychka, founder of H!People and career coach, will share a framework for navigating the 2027 job market. Learn how to automate job searches, use Claude to tailor CVs to specific roles and connect with hiring managers. The free session on December 16 also covers interview preparation and includes a 30-minute live Q&A.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 33,
+      "section": null,
+      "heading": "GOOGLE UNVEILS NANO BANANA 3 IMAGE MODEL SUPPORTING TRANSPARENCY AND LAYERS (4 MINUTE READ)",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/?utm_source=tldrmarketing",
+      "blurb": "Nano Banana 3 adds object-level editing, hex-code colors, font swaps, and SVG output in the API, while keeping faces and details consistent across edits. The Gemini app now returns up to 4 images per prompt for free and Plus users and up to 10 for Pro and Ultra users. API pricing stays at $1.50 per 1M input tokens and $30 per 1M image output tokens.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 34,
+      "section": "MISCELLANEOUS",
+      "heading": "DOES CHATGPT ADS HAVE A PRODUCT-MARKET FIT PROBLEM? (5 MINUTE READ)",
+      "url": "https://www.startupdaily.net/advice/business-strategy/does-chatgpt-ads-have-a-product-market-fit-problem/?utm_source=tldrmarketing",
+      "blurb": "78% of new ChatGPT Ads advertisers stopped using the platform within 4 months, compared with 33% for Google Ads. Despite most early adopters having experience with Google Ads, businesses running both platforms received 41 Google Ads leads for every ChatGPT Ads lead. Advertisers have limited control over which conversations their ads appear in, and placements below AI responses are easy to overlook. Poor retention raises questions about whether ChatGPT Ads has found product-market fit.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 35,
+      "section": "MISCELLANEOUS",
+      "heading": "WHAT'S BEHIND THE LOYALTY PROGRAM GENDER GAP? (4 MINUTE READ)",
+      "url": "https://www.customerexperiencedive.com/news/behind-the-loyalty-program-gender-gap/876076/?utm_source=tldrmarketing",
+      "blurb": "Women join and use loyalty programs more than men, a gap that mostly reflects how programs are built rather than gender itself. Most programs reward frequent purchases with discounts in grocery, pharmacy, and beauty, where women do more of the shopping, and loyalty teams then put more effort behind the women who respond. Men value premium tiers and recognition over deals, and they more often say a program made them feel emotionally connected to a brand. Women drop out faster when points expire or rewards take too many purchases to earn, and shoppers of either gender skip programs that pay back too little.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 36,
+      "section": "QUICK LINKS",
+      "heading": "PINTEREST PREDICTS 2027 (8 MINUTE READ)",
+      "url": "https://newsroom.pinterest.com/en-au/news/pinterest-predicts-2027/?utm_source=tldrmarketing",
+      "blurb": "21 trends that reveal how people are claiming their time and not letting their algorithms call the shots.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 37,
+      "section": "QUICK LINKS",
+      "heading": "THE MOST HYPED TREND OF EACH YEAR BETWEEN 2020\u20132027 (2 MINUTE READ)",
+      "url": "https://www.visualcapitalist.com/most-hyped-global-trends-2020-2027/?utm_source=tldrmarketing",
+      "blurb": "Data center backlash is the standout prediction theme for 2027, following AI agents in 2026 and generative AI in 2024.",
+      "source_email": "tldr_marketing_2026-12-10_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    }
+  ],
+  "dropped": []
+}
