@@ -1,0 +1,136 @@
+{
+  "kept": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "FIND YOUR FLOW WITH AZURE >>",
+      "url": "https://links.tldrnewsletter.com/ySTSRm",
+      "blurb": "\ud83d\ude80"
+    },
+    {
+      "ref": 5,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "OPENAI'S SKYDIVE (6 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/zjodMR",
+      "blurb": "OpenAI launched Skydive, a ChatGPT feature that sees a Mac's screen and operates its apps in real time from spoken or typed requests. It works over 10 times faster than ChatGPT's existing computer use feature and is rolling out to Pro and Business Premium users."
+    },
+    {
+      "ref": 6,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "THE NEW GEMINI AGENT (6 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/?utm_source=tldrai",
+      "blurb": "Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia, and South Korea."
+    },
+    {
+      "ref": 7,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "COLLABORATION BEATS ROUTING (23 MINUTE READ)",
+      "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing?utm_source=tldrai",
+      "blurb": "Collaborative multi-agent systems outperform traditional whole-task routing by delegating subtasks to appropriate models, providing a cost-effective solution for complex tasks. Experiments with Gemini 4 Neon and DeepSeek-V4.1-Flash demonstrate a 53.1% success rate at a reduced cost compared to hosted routers. Key factors for successful collaboration include letting the stronger model lead, tailoring hand-off instructions, and maintaining a warm prompt cache to minimize costs without sacrificing performance."
+    },
+    {
+      "ref": 8,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "GPT-6.3 ASTRA'S SYSTEM CARD (12 MINUTE READ)",
+      "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/?utm_source=tldrai",
+      "blurb": "GPT-6.3 Astra demonstrates stronger jailbreak resistance and greater persistence when encountering obstacles. This post examines declining chain-of-thought monitorability, increased reasoning controllability on difficult math tasks, and gaps in OpenAI's safety disclosures, including missing external evaluation results and sycophancy measurements."
+    },
+    {
+      "ref": 10,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "DEEPSEEK-V4.1-FLASH-1214 (HUGGING FACE REPO)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214?utm_source=tldrai",
+      "blurb": "The DeepSeek-V4.1-Flash-1214 update systematically addresses key limitations from earlier versions. The model achieves overall performance on par with open-source models several times its size. It still trails leading proprietary models."
+    },
+    {
+      "ref": 11,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "CODE PROOF FOR EVERYBODY (13 MINUTE READ)",
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody?utm_source=tldrai",
+      "blurb": "Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input. The proofs are checked in the Lean proof assistant."
+    },
+    {
+      "ref": 12,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "SAKANA CODE AND FUGU MAX V2: CLOSING THE LOOP FOR EVOLVING AGENTS (57 MINUTE READ)",
+      "url": "https://sakana.ai/sakana-code-release/?utm_source=tldrai",
+      "blurb": "Sakana Code is a high-performance, extensible coding agent built for transparency and deep customization. Fugu Max v2 is an orchestration model. Together, they push the Pareto frontier for cost-efficiency and agentic performance. Sakana Code is now available via a desktop application for macOS or a CLI for macOS and Linux, with Fugu Max v2 configured as the default model. Fugu Max v2 is also accessible directly through Sakana's API."
+    },
+    {
+      "ref": 13,
+      "section": "MISCELLANEOUS",
+      "heading": "THE SHRINKING HALF-LIFE OF AN INFERENCE ADVANTAGE (9 MINUTE READ)",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage?utm_source=tldrai",
+      "blurb": "AI agents are commoditizing inference performance by making it dramatically cheaper to catch up to a known performance target. The agents that make it cheaper to optimize make it cheaper for everyone else to catch up. The more general an optimization, the faster it gets commoditized. The industry has historically been willing to sacrifice some hardware flexibility to save on expensive software engineering, but as the cost of specialization falls, it will likely become increasingly willing to make the opposite trade."
+    },
+    {
+      "ref": 14,
+      "section": "MISCELLANEOUS",
+      "heading": "GPT-6.3 ASTRA IS A BEAST AT VIDEO CREATION (6 MINUTE READ)",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/?utm_source=tldrai",
+      "blurb": "GPT-6.3 Astra makes animated videos without a video model by writing code around a few generated images. For one 30-second clip, it wrote a custom animation engine in C++, plus code for narration, music, and captions. In Blender, its 3D parrot looked great but moved awkwardly."
+    },
+    {
+      "ref": 16,
+      "section": "QUICK LINKS",
+      "heading": "A MODEL ROUTER FOR CLAUDE ENTERPRISE (3 MINUTE READ)",
+      "url": "https://claude.com/resources/articles/auto-model-router?utm_source=tldrai",
+      "blurb": "Claude Enterprise admins can now turn on Auto, a model router in beta that picks Haiku, Sonnet, or Opus and an effort level from each chat's first message."
+    },
+    {
+      "ref": 17,
+      "section": "QUICK LINKS",
+      "heading": "CLAUDE CAN NOW MAKE PHONE WIDGETS (2 MINUTE READ)",
+      "url": "https://claude.com/resources/articles/make-widgets?utm_source=tldrai",
+      "blurb": "Claude can now build custom Home Screen widgets for iPhone, iPad, and Android from a plain description, pulling in data from a connected app."
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "MUSE TO GET MEETING BOT, GAMES, AND VIDEO EDITING FEATURES (3 MINUTE READ)",
+      "url": "https://www.testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features/?utm_source=tldrai",
+      "blurb": "Meta plans to update Muse with a meeting bot, multiplayer games, and video editing capabilities."
+    },
+    {
+      "ref": 20,
+      "section": "QUICK LINKS",
+      "heading": "COMPRESSING THE WORLD (17 MINUTE READ)",
+      "url": "https://xinmingtu.cn/blog/2026/compressing-the-world/?utm_source=tldrai",
+      "blurb": "Models can learn far more than language."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "MULTITASKING MAKING YOUR HEAD SPIN? (SPONSOR)",
+      "url": "https://links.tldrnewsletter.com/ySTSRm",
+      "blurb": "It's never been harder to focus on one thing. You've got one tab open for logs, another for metrics. Half a dozen cloud services to monitor. Eight terminal windows open for your AI agents. And somewhere in there is the code you're actually trying to ship...",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 9,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "LIVE SESSION TODAY! BUILD AI ACCESS CONTROL LIKE OPENAI AND ANTHROPIC (SPONSOR)",
+      "url": "https://withpersona.com/events/preventing-ai-misuse?utm_source=tldr&utm_medium=ppc&utm_audience=&utm_campaign=acq_ds_ai-misuse-tldr-ai-1215",
+      "blurb": "Hear how Persona's identity experts help AI companies [9] implement the same solutions that power trusted access programs for frontier models. See how to screen users and businesses against sanctions and ownership risk without slowing down legitimate applicants, and fight novel threats such as identity mules and fraud rings. Join live or watch on-demand [9]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 15,
+      "section": "QUICK LINKS",
+      "heading": "YOUR AGENT BUILT THE APP. NOW HELP IT LAUNCH. (SPONSOR)",
+      "url": "https://developer.godaddy.com/en/docs/api-users?utm_source=tldrai&utm_medium=newsletter&utm_campaign=explore&utm_id=quicklinks",
+      "blurb": "Bring hosting, domains, and professional email into your AI agent's workflow with GoDaddy's APIs.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 18,
+      "section": "QUICK LINKS",
+      "heading": "ENFORCE YOUR AI POLICY AT RUNTIME, ON EVERY AGENT ACTION (SPONSOR)",
+      "url": "https://tldr-tech-git-content-delinea-ai-policy-runtime-tldr.vercel.app/blog/ai-policy-runtime-authorization",
+      "blurb": "Nearly every company has an AI data-access policy, yet 87% of IT leaders report an agent overreached.\u00a0Delinea extends identity security controls from the point of access to the moment of action. Find out how [18]",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

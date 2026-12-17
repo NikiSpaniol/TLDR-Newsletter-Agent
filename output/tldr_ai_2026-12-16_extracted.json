@@ -1,0 +1,164 @@
+{
+  "kept": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "TOGETHER WITH [DX]",
+      "url": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents/?utm_source=tldr&utm_medium=newsletter&utm_campaign=ax-launch&utm_content=dec16_header_tokens_you_pay&utm_term=2026-12-16_tldr_ai",
+      "blurb": "TLDR AI 2026-12-16"
+    },
+    {
+      "ref": 7,
+      "section": null,
+      "heading": "DOWNLOAD THE AX PAPER",
+      "url": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents/?utm_source=tldr&utm_medium=newsletter&utm_campaign=ax-launch&utm_content=dec16_cta_download_ax_paper&utm_term=2026-12-16_tldr_ai",
+      "blurb": "\ud83d\ude80"
+    },
+    {
+      "ref": 8,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "LYRIA 4 (7 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=tldrai",
+      "blurb": "Lyria 4 is Google DeepMind's newest music model. Built to work like a studio collaborator, it plans songs before generating, builds around users' recordings, and can change one section or instrument while keeping the rest."
+    },
+    {
+      "ref": 9,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "GEMINI DECISION 2 (4 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=tldrai",
+      "blurb": "Google has released Gemini Decision 2. A faster and more accurate version of its decision model, it tied for first on the Artificial Analysis Decision Index, up 13 points."
+    },
+    {
+      "ref": 10,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "MEASURING AI ABILITIES TO CONCEAL AND DETECT OFF TASK ACTIONS (14 MINUTE READ)",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/?utm_source=tldrai",
+      "blurb": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both sides improved as models shipped, and the monitor gains did not clearly outpace the concealment gains, at least through Opus 5. Refusals and provider content blocks left the team unsure how much better concealment would look from a model that fully cooperated."
+    },
+    {
+      "ref": 11,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "THE JUDGEMENT BUBBLE (14 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/rvrtsl",
+      "blurb": "A superintelligent advisor cannot take over the decisions that need a human present, since explaining a decision costs something and some calls stay human. This leaves a protected space called the judgement bubble, which shrinks where the work is asynchronous and separable, like memos, code, or tax filings, and widens where you have to decide for yourself."
+    },
+    {
+      "ref": 12,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "ANTHROPIC ECONOMIC INDEX REPORT: UNDERCURRENTS (37 MINUTE READ)",
+      "url": "https://anthropic.com/research/economic-index-december-2026-report?utm_source=tldrai",
+      "blurb": "Anthropic's December index puts annual labor productivity growth in the most AI-exposed quarter of US industries 6 percentage points ahead of the rest since 2025, though it says AI is probably not the only cause. Unemployment and pay gaps between exposed and unexposed jobs have barely moved, while the share of Claude users in exposed roles who say AI raises their productivity a lot or enormously rose from 73% to 84% between April and October. Workers now put the share of their tasks AI could do entirely on its own at 44%, up from 36%."
+    },
+    {
+      "ref": 14,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "NIBBLING: OPEN-SOURCE POST-TRAINING OF INKLING 2 SMALL (42 MINUTE READ)",
+      "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training?utm_source=tldrai",
+      "blurb": "Researchers audited a number of datasets to see how far they could improve the capabilities and efficiency of an already strong open-source model with just open-source data. The audit checked how many tasks were appropriate for Inkling 2 Small and had graders that could be trusted. The percentage of tasks meeting the bar varied significantly from source to source and was generally quite low. The researchers used the audit to form six high-quality synthetic environments and post-trained Inkling 2 Small on them to create Nibbling."
+    },
+    {
+      "ref": 15,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "OPENAI PRESENTS A PROPOSED PROOF OF BEAL'S CONJECTURE (111 MINUTE READ)",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf?utm_source=tldrai",
+      "blurb": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993. As a special case, it gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result."
+    },
+    {
+      "ref": 16,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "DIFFUSERS.JS: LOCAL IMAGE, VIDEO AND MUSIC GENERATION (7 MINUTE READ)",
+      "url": "https://huggingface.co/blog/diffusersjs?utm_source=tldrai",
+      "blurb": "Diffusers.js is a new Hugging Face JavaScript library that runs image, video, and music generation models locally in the browser. It uses the user's own GPU, so no server or API key is needed, and prompts never leave the device."
+    },
+    {
+      "ref": 17,
+      "section": "MISCELLANEOUS",
+      "heading": "REREADING VETTA (14 MINUTE READ)",
+      "url": "https://www.beren.io/2026-12-15-Rereading-Vetta/?utm_source=tldrai",
+      "blurb": "A blog from nearly 20 years ago predicted, based on an extrapolation of compute quantity, that there would be human-level AGI with a mode of 2025, a mean of 2028, and a 90% credibility interval extending to 2036. The industry has found it much easier to make extremely strong crystallized intelligence, and much harder to make strong fluid intelligence. Current AIs lag dramatically on fluid intelligence and have a highly unusual 'shape' compared to humans. For humans, intelligence and meta-intelligence (the process of acquiring further intelligence) are always bundled together. AI seems to have unbundled them."
+    },
+    {
+      "ref": 18,
+      "section": "MISCELLANEOUS",
+      "heading": "ALL MODELS ARE HARDWARE CO-DESIGN (5 MINUTE READ)",
+      "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/?utm_source=tldrai",
+      "blurb": "Hardware choices show up in model architectures in all kinds of ways. Despite Blackwell chips being banned, it seems many of the big labs in China are still using them. It is clear that researchers will choose Nvidia hardware given the choice, even if it requires smuggling it in."
+    },
+    {
+      "ref": 20,
+      "section": "QUICK LINKS",
+      "heading": "OPENAI'S DYNAMIC WEIRD MACHINE PROGRAMMING (9 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/hMnljl",
+      "blurb": "Some security bugs once considered too hard to exploit may now be reliably exploitable with AI."
+    },
+    {
+      "ref": 21,
+      "section": "QUICK LINKS",
+      "heading": "NVIDIA NEMOTRON 3.5 DECISION BRINGS FAST, ACCURATE DECISIONS TO AI AGENTS (8 MINUTE READ)",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents?utm_source=tldrai",
+      "blurb": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model that makes fast, accurate choices from a set of user-defined options."
+    },
+    {
+      "ref": 22,
+      "section": "QUICK LINKS",
+      "heading": "MCP EVENTS ARE NOW IN BETA IN CLAUDE CODE (2 MINUTE READ)",
+      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code?utm_source=tldrai",
+      "blurb": "Claude Code can now subscribe to events from Model Context Protocol servers that offer them."
+    },
+    {
+      "ref": 24,
+      "section": "QUICK LINKS",
+      "heading": "OPENAI PLUGINS (WEBSITE)",
+      "url": "https://developers.openai.com/plugins?utm_source=tldrai",
+      "blurb": "This page contains developer documentation for building, testing, and publishing plugins on OpenAI's platform."
+    },
+    {
+      "ref": 25,
+      "section": "QUICK LINKS",
+      "heading": "OPENROUTER'S DECISIONS API V1 (7 MINUTE READ)",
+      "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/?utm_source=tldrai",
+      "blurb": "OpenRouter's Decisions API v1 merges judgments and data extraction into a single endpoint."
+    },
+    {
+      "ref": 26,
+      "section": "QUICK LINKS",
+      "heading": "HOW SCIENTISTS REALLY USE AI, ACCORDING TO NEW DATA (4 MINUTE READ)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026?utm_source=tldrai",
+      "blurb": "Google, DeepMind, and MIT FutureTech looked at more than 1 million Gemini science interactions, 185,000 Antigravity workflows, and 22,000 science tools, and surveyed over 1,600 scientists."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "GET MORE FROM THE TOKENS YOU PAY FOR (SPONSOR)",
+      "url": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents/?utm_source=tldr&utm_medium=newsletter&utm_campaign=ax-launch&utm_content=dec16_header_tokens_you_pay&utm_term=2026-12-16_tldr_ai",
+      "blurb": "DX's research on Agent Experience (AX) [5] found that poor context can burn nearly twice as many tokens. The extra tokens go to rework: the agent asks to clarify, retries, re-researches and corrects its own assumptions before finishing. AX scoring in DX [6] rates agent sessions on context quality and shows where friction recurs across teams. Teams can then fix those problems at the source and build more with the tokens they already have.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "WHAT OFFENSIVE AI TESTING FOUND IN THE FIRST 14 HOURS (SPONSOR)",
+      "url": "https://www.wiz.io/reports/ai-offensive-security-report?utm_source=tldr-ai&utm_medium=paid-email&utm_campaign=FY27Q4_INB_FORM_The-AI-Offensive-Security-Report&sfcid=701Vh00000m452UIAQ&utm_term=FY27Q4-tldr-ai-secondary-december&utm_content=AI-Offensive-Report",
+      "blurb": "The new AI Offensive Security Report [13] looks at Wiz Red Agent telemetry, collected from autonomous testing across hundreds of cloud environments. Access control failures drove over 52% of confirmed findings, remote code execution just 4%. Teams saw a first Critical exploit path in a median 14 hours. Read the report [13]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "\ud83d\ude82 TRAIN YOUR OWN MODEL FOR FREE ON FIREWORKS (SPONSOR)",
+      "url": "https://app.fireworks.ai/signup?utm_source=tldr&utm_medium=newsletter&fw_exp=training",
+      "blurb": "Take control over your model's quality, speed, and cost. Train Inkling 2 Small and GLM-5.3-Flash free through January 7, with help from your coding agent. Start training [19]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 23,
+      "section": "QUICK LINKS",
+      "heading": "REACH 8 MILLION TECH PROFESSIONALS READING TLDR (SPONSOR)",
+      "url": "https://advertise.tldr.tech/?utm_source=tldrai&utm_medium=newsletter&utm_campaign=quicklinks12162026&sp=Khe6OPNFqhlhGHMW9yznRpjF",
+      "blurb": "Ads get ignored on social media but not in TLDR! Reach AI engineers, researchers and ML leaders where they actually pay attention. Learn more about sponsorship opportunities [23].",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

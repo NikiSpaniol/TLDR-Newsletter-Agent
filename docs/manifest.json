@@ -466,5 +466,17 @@
     "newsletter": "Marketing",
     "edition_label": "Friday the 11th of December",
     "run_date": "2026-12-11"
+  },
+  {
+    "filename": "tldr_ai_pool_2026-12-18_digest.html",
+    "newsletter": "AI",
+    "edition_label": "Friday the 18th of December",
+    "run_date": "2026-12-18"
+  },
+  {
+    "filename": "tldr_marketing_pool_2026-12-18_digest.html",
+    "newsletter": "Marketing",
+    "edition_label": "Friday the 18th of December",
+    "run_date": "2026-12-18"
   }
 ]

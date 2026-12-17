@@ -1,0 +1,295 @@
+{
+  "kept": [
+    {
+      "ref": 1,
+      "section": null,
+      "heading": "THE REGRET ECONOMY (11 MINUTE READ)",
+      "url": "https://www.derekthompson.org/p/the-regret-economy?_sp=7b571d78-3f73-49e3-ad3e-a4deb121e1f1.1797287064661&utm_source=tldrmarketing",
+      "blurb": "The \u201cregret economy\u201d describes how digital platforms profit from activities consumers repeatedly engage in but rarely feel good about afterward. A survey of over 1,000 Americans found that Instagram, TikTok, and Facebook rank among the most regretted leisure activities. Reading and listening to music rank among the least regretted. 36% of Americans under 30 wish they had spent much or all of their free time differently. High engagement doesn't necessarily reflect consumer enjoyment or satisfaction.",
+      "source_email": "tldr_marketing_2026-12-15_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 2,
+      "section": null,
+      "heading": "2027 PREDICTIONS (17 MINUTE READ)",
+      "url": "https://www.growth-memo.com/p/2027-predictions?utm_source=tldrmarketing",
+      "blurb": "Google's AI Mode could push its zero-click search rate above 72% in 2027, while AI referrals are expected to remain a small share of website traffic. ChatGPT's ad revenue could exceed $11B as its advertising platform expands. Conversational AI is predicted to influence 30% of sales, though consumers will remain reluctant to let agents complete purchases. Growing bot and AI crawler activity could also make traffic and impression metrics less reliable.",
+      "source_email": "tldr_marketing_2026-12-15_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 3,
+      "section": null,
+      "heading": "STEAL THE FLYWHEEL BEHIND MY 150,000-SUBSCRIBER NEWSLETTER (10 MINUTE VIDEO)",
+      "url": "https://www.marketingideas.com/p/steal-the-flywheel-behind-my-150000?utm_source=tldrmarketing",
+      "blurb": "Featuring outside experts can make a newsletter grow on its own, since they supply the ideas and then share the posts with their audiences. Marketing Ideas, a Substack newsletter, grew to 150K subscribers and 2K paid members in 3 years using this flywheel. The newsletter started by buying MarketingIdeas.com and publishing original ideas every week, which eventually ranked it #1 on Google for \"marketing ideas\". The premium domain and top ranking convinced CMOs and founders to contribute, and many now send in ideas without being asked.",
+      "source_email": "tldr_marketing_2026-12-15_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "META'S MUSE DROVE 9X MORE CONVERSIONS THAN CHATGPT FOR THIS TEA BRAND (3 MINUTE READ)",
+      "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/?utm_source=tldrmarketing",
+      "blurb": "Meta's Muse drove nearly 2.5K organic conversions for Art of Tea in November, 9X more than ChatGPT. A paid Instagram ad generated another 1K conversions through Muse. Research from Profound found that 28% of Muse conversations carry commercial intent, compared with 17% on ChatGPT. These early findings suggest Muse users may be closer to making a purchase.",
+      "source_email": "tldr_marketing_2026-12-15_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 5,
+      "section": null,
+      "heading": "GOOGLE ANALYTICS MISSED THE SOURCE OF 1 IN 5 VISITS (5 MINUTE READ)",
+      "url": "https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/?utm_source=tldrmarketing",
+      "blurb": "GA4 classified 21% of recorded sessions as direct or unknown in a dark traffic study across 22 platforms. Vimeo, Twitch, Slack, and Claude received no referral credit, while 84% of TikTok sessions were misattributed. Claude and Perplexity generated nearly identical traffic, yet GA4 correctly attributed 92% of Perplexity sessions and none from Claude. These discrepancies mean referral reports can significantly underestimate certain channels' contributions to website traffic, particularly when links lack UTM tags.",
+      "source_email": "tldr_marketing_2026-12-15_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 6,
+      "section": "MISCELLANEOUS",
+      "heading": "FEATURE GATING (6 MINUTE READ)",
+      "url": "https://konvoy.beehiiv.com/p/title-fd4a5e8b9d61c6e7?utm_source=tldrmarketing",
+      "blurb": "Australia's under-16 social media ban has had limited impact, with usage among 10- to 15-year-olds falling from 86% to 82% in the first 3 months. Research linking social media to harm remains mixed, with stronger evidence around compulsive use and contact from strangers. Regulators are moving toward feature gating, which restricts features like infinite scrolling and personalized feeds based on age.",
+      "source_email": "tldr_marketing_2026-12-15_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 7,
+      "section": "MISCELLANEOUS",
+      "heading": "141 TOP BRANDS WASTING AD DOLLARS ON AI SLOP (5 MINUTE READ)",
+      "url": "https://www.newsguardrealitycheck.com/p/141-top-brands-wasting-ad-dollars?utm_source=tldrmarketing",
+      "blurb": "439 companies spent an estimated $3M advertising on 42 AI content farms over 6.5 months, with Disney and Google spending the most. Google and Yahoo ran ads on these sites despite having policies designed to prevent low-quality placements. Automated programmatic advertising makes it difficult to monitor where ads appear. NewsGuard has identified over 6,000 AI content farms, suggesting the actual ad spend could be considerably higher.",
+      "source_email": "tldr_marketing_2026-12-15_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 8,
+      "section": null,
+      "heading": "ECOMMERCE'S BOT TRAFFIC DILEMMA (3 MINUTE READ)",
+      "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma?utm_source=tldrmarketing",
+      "blurb": "Ecommerce sites need to optimize for AI shopping agents while ensuring fraud prevention systems can distinguish legitimate automated shoppers from malicious bots. This creates a new marketing opportunity as AI agents increasingly discover products, interact with shopping carts, and complete purchases on behalf of consumers. DataDome identified 605 million AI agent requests to account, cart, and payment pages in the first half of 2026, highlighting the growing volume of automated shopping activity. However, fraudsters can impersonate legitimate agents or hijack trusted ones, making agent identity verification and behavioral analysis increasingly important for ecommerce security.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 9,
+      "section": null,
+      "heading": "THE NEW YORK TIMES AND GOOGLE EXPAND RELATIONSHIP TO INCLUDE AI CONTENT AGREEMENT (1 MINUTE READ)",
+      "url": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/?utm_source=tldrmarketing",
+      "blurb": "The New York Times has signed an AI content licensing agreement with Google. As AI platforms license journalism to power their answers and recommendations, earned media could become more valuable for brand visibility.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 10,
+      "section": null,
+      "heading": "THE BEST BRAND CHANNEL IS ALREADY ON YOUR PAYROLL (4 MINUTE READ)",
+      "url": "https://www.thestateofbrand.com/news/exos-rebrand-employee-engagement-danielle-lajoie?utm_source=tldrmarketing",
+      "blurb": "Build employee advocacy before launching a rebrand publicly. Exos gathered employee feedback to understand whether their experiences aligned with the brand's promise. Its internal communications plan familiarized business leaders with the new brand direction so they could communicate it to customers before the launch. The team also defined what it could deliver and deferred lower-priority work to protect resources. Housing brand, communications, and experience within one team helped identify inconsistencies between internal and external messaging.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 11,
+      "section": null,
+      "heading": "THE GREAT IN-APP COMEBACK: WHY MAJOR BRANDS SHOULD RECLAIM MOBILE ADVERTISING (3 MINUTE READ)",
+      "url": "https://www.thecurrent.com/opinion/op-ed-katie-evans-in-app-advertising-comeback-brands?utm_source=tldrmarketing",
+      "blurb": "In-app advertising is emerging as a brand-building channel after years of being dominated by direct-response campaigns. 64% of surveyed advertisers shifted mobile budgets away from walled gardens over the past year, and nearly half expect to increase in-app budgets by 5-10 percentage points. Curated marketplaces and direct publisher deals give advertisers greater control over placements and inventory quality. Less intrusive formats like native and rewarded video also address longstanding concerns about the user experience.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 12,
+      "section": null,
+      "heading": "WEBFLOW: FUTURE OF MARKETING 2026 - 2027 (80 MINUTE READ)",
+      "url": "https://webflow.com/resources/reports/future-of-marketing-2026-report?utm_source=tldrmarketing",
+      "blurb": "96% of surveyed marketers regularly use AI, but only 39% have fully integrated it into their workflows. The findings, drawn predominantly from B2B marketers, reveal gaps in measurement and resources. Nearly 63% of teams still rely on single-touch attribution, while 32% of managers cite overwork and burnout as their biggest internal challenge. Marketing budgets are also polarized, with 31% exceeding $1M and 11% falling below $10K. An email address is required to download the full report.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 13,
+      "section": null,
+      "heading": "THE TWO THINGS THAT CHANGED IN AI THIS YEAR (56 MINUTE VIDEO)",
+      "url": "https://links.tldrnewsletter.com/GlZYlA",
+      "blurb": "Agentic coding started working at scale this year, while major cloud providers' AI infrastructure spending began exceeding their cash flows. In this video, Benedict Evans and Steven Sinofsky discuss why AI adoption remains broad but shallow and why giving employees access to chatbots doesn't change how companies operate. They also explore whether foundation models will become commodity infrastructure and where opportunities lie in building industry-specific AI applications rather than automating existing workflows.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 14,
+      "section": "MISCELLANEOUS",
+      "heading": "CIGARETTE EMOJI (4 MINUTE READ)",
+      "url": "https://aliveinsocialmedia.substack.com/p/cigarette-emoji?utm_source=tldrmarketing",
+      "blurb": "Cigarettes are reemerging as a cultural symbol across social media, fashion, and entertainment, even among young people who have never smoked. The aesthetic appeals to different online communities as a way to express identity, signal rebellion against wellness culture, or recreate nostalgic pop culture moments. Pinterest searches for smoking poses among 18- to 24-year-olds doubled between December 2024 and December 2026, showing the growing reach of the trend. Brands and celebrities are incorporating cigarette imagery into fashion events, music videos, and social content because it creates an edgy, recognizable aesthetic. This growing cultural visibility also raises concerns about tobacco marketing reaching young audiences through seemingly harmless entertainment and lifestyle content.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 15,
+      "section": "MISCELLANEOUS",
+      "heading": "PERFORMANCE TV IS MORE \u2018TV' THAN \u2018PERFORMANCE' (8 MINUTE READ)",
+      "url": "https://mediaadsandcommerce.substack.com/p/performance-tv-is-more-tv-than-performance?utm_source=tldrmarketing",
+      "blurb": "Performance TV campaigns generate more incremental sales when brands prioritize audience reach and cross-retailer impact over traditional ROAS benchmarks. An Incremental study of 1,200 campaigns found that 69% of Performance TV's incremental return came from sales at other retailers, which standard ROAS measurement misses. Category Buyers and Demographic targeting delivered the strongest combination of scale and efficiency, while Retargeting ranked poorly on incrementality despite producing the highest ROAS. Brands that optimized for impression scale generated more than twice the incremental sales of those optimizing for cross-retailer iROI.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 16,
+      "section": "MISCELLANEOUS",
+      "heading": "HAVE WE HIT PEAK BRANDED ADVENT CALENDAR, OR IS THERE ROOM TO INNOVATE? (5 MINUTE READ)",
+      "url": "https://www.marketingbrew.com/stories/branded-advent-calendar-strategy-innovation-skims?utm_source=tldrmarketing",
+      "blurb": "Advent calendars still have room to grow, but only for brands whose products can fill 25 days without repeating. More than 300 brands joined the trend this year, and Skims refunded buyers after backlash over a $148 calendar filled mostly with hair ties and keychains. Some brands skipped selling a calendar entirely, giving them away as a thank-you or offering daily rewards inside a loyalty app. Brands can still try collaborations with other brands, first looks at new products, and calendars for milestones outside the holidays.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 17,
+      "section": "QUICK LINKS",
+      "heading": "MY BIGGEST SOCIAL MEDIA PREDICTION FOR 2027 IS THE SAME AS 2026 (3 MINUTE READ)",
+      "url": "https://futuresocial.beehiiv.com/p/my-biggest-social-media-prediction-for-2027-is-the-same-as-2026?utm_source=tldrmarketing",
+      "blurb": "Winning on social media in 2027 requires prioritizing short-form vertical videos and knowing the emotional needs of customers.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 18,
+      "section": "QUICK LINKS",
+      "heading": "SAY \u201cSUSTAINABLE\u201d NOT \u201cGREEN\u201d (2 MINUTE READ)",
+      "url": "https://app.sciencesays.com/p/say-sustainable-not-green?utm_source=tldrmarketing",
+      "blurb": "Shoppers were up to 92% more likely to pick an eco-friendly product labeled \"sustainable\" over one labeled \"green,\" because they assumed it would last longer.",
+      "source_email": "tldr_marketing_2026-12-16_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 19,
+      "section": null,
+      "heading": "TOGETHER WITH [Lob]",
+      "url": "https://www.lob.com/ebooks/the-holiday-direct-mail-kit?utm_source=tldr&utm_medium=sponsored-content&utm_campaign=2026-community-marketing",
+      "blurb": "TLDR MARKETING 2026-12-17",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 20,
+      "section": null,
+      "heading": "THE BEST OF YOUTUBE ON TVS IN 2026 (2 MINUTE READ)",
+      "url": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/?utm_source=tldrmarketing",
+      "blurb": "YouTube viewers watch over 2B hours of Shorts on TVs monthly and watched over 900M hours of podcasts on TVs in October alone. Microdrama views on TVs grew more than 90% YoY in the first half of 2026, while sports content views rose over 50% YoY. TVs accounted for over half of Coachella's livestream watch time for the third consecutive year. US podcasters' advertising earnings per hour on YouTube grew over 40% in 2 years.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 21,
+      "section": null,
+      "heading": "WHAT DO AMERICANS WANT FOR CHRISTMAS? (3 MINUTE READ)",
+      "url": "https://yougov.com/en-us/articles/56176-what-do-americans-want-for-christmas?utm_source=tldrmarketing",
+      "blurb": "Clothes and shoes top Christmas wish lists across all generations, with 38% of American adults including them among their three preferred gift categories. Food and snacks rank second at 21%, followed by books at 19%. Gen Z adults are the most likely to want video games at 24% and toys and games at 14%. Millennials show the strongest interest in experiences and consumer electronics. Baby Boomers and older adults favor food and snacks more than other generations.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 22,
+      "section": null,
+      "heading": "HOW TO GET QUOTED IN NEWS ARTICLES (3 MINUTE READ)",
+      "url": "https://classymediapr.com/pr-faq/how-to-get-quoted-in-the-media?utm_source=tldrmarketing",
+      "blurb": "Getting quoted in the media requires fast responses, specialized expertise, and original commentary that journalists can use directly. Respond to journalist source requests within hours, pitch comments on breaking news, and prepare a short bio, headshot, and credentials in advance. HARO data shows that journalists receive about 19 pitches per request, and human-written pitches are roughly 3x more likely to be used than AI-generated ones. Quotes should offer a clear opinion, a specific example or statistic, and plain language rather than product promotion or generic commentary. Earned media also helps with AI visibility, accounting for about 84% of sources cited by ChatGPT, Claude, and Gemini.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 23,
+      "section": null,
+      "heading": "FROM STATIC FLOWS TO AI AGENTS: WHAT ACTUALLY CHANGES IN LIFECYCLE MARKETING (3 MINUTE READ)",
+      "url": "https://hackernoon.com/from-static-flows-to-ai-agents-what-actually-changes-in-lifecycle-marketing?utm_source=tldrmarketing",
+      "blurb": "Most lifecycle email runs on fixed flows, such as an abandoned-cart series that sends every customer the same messages in the same order until someone edits it. An AI agent replaces that with a decision made for each customer at the moment of sending, based on that customer's latest orders and browsing. It might send one new customer a how-to email, give another a discount, and skip someone who just made a purchase. The agent tracks how each choice performs and uses the results for its next decisions, while the team sets limits like maximum discounts and reviews what goes out.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 24,
+      "section": null,
+      "heading": "MY FAVORITE TOOLS OF 2026 (7 MINUTE READ)",
+      "url": "https://wondertools.substack.com/p/best-tools-2026?utm_source=tldrmarketing",
+      "blurb": "This roundup shares 19 of the best tools for research, design, and productivity. Slashy consolidates multiple inboxes and flags important emails that need responses. ChatGPT Sites simplifies website creation, while Ideogram offers image generation and precision editing. Whorl creates customizable 3D graphics and text effects for marketing assets. The roundup also covers the rise of MCP connectors that link AI with existing apps and proactive AI agents.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 25,
+      "section": null,
+      "heading": "SNAPCHAT SHARES 2026 USAGE DATA (2 MINUTE READ)",
+      "url": "https://www.socialmediatoday.com/news/snapchat-shares-2026-usage-data/885984/?utm_source=tldrmarketing",
+      "blurb": "Snapchat remains a popular platform for personal communication, with global call minutes growing more than 36% YoY and video calls up 31%. Voice notes also gained popularity, while Spotlight videos saw significant growth. Valentine's Day was the most active day among US users for the second consecutive year. Despite stalled user growth in key markets, Snapchat's audience extends beyond teens and young adults, with over 60% of US users now aged 25 or older.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 26,
+      "section": "MISCELLANEOUS",
+      "heading": "WHAT CHANGED IN EMAIL SUBJECT LINES IN 2026 (9 MINUTE READ)",
+      "url": "https://emaillove.com/what-changed-in-email-subject-lines-in-2026?utm_source=tldrmarketing",
+      "blurb": "A YoY comparison of holiday email subject lines found that brands are toning down their messaging without cutting back on offers. Exclamation point usage declined across all 12 industries studied, and subject lines got slightly shorter. Decorative emojis like sparkles and fire lost popularity, while those signaling deadlines held steady. Use industry-specific benchmarks when testing subject lines, as the findings reflect sending trends rather than open rate performance.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 27,
+      "section": "MISCELLANEOUS",
+      "heading": "HOW OFTEN SHOULD BRANDS POST ON SOCIAL MEDIA, 2027 REPORT (14 MINUTE READ)",
+      "url": "https://vistasocial.com/research/how-often-to-post?utm_source=tldrmarketing",
+      "blurb": "Brands can increase social media reach by posting more often, since additional posts add impressions without significantly reducing performance per post. An analysis of 12.1 million posts found that publishing 1.25 to 2 times a brand's usual weekly volume generated 44% to 49% more total impressions across seven platforms, while impressions per post declined by no more than 4%. The returns are smaller for brands that already publish 14 or more times a week, where doubling or tripling output can reduce impressions per post by 7% to 16%. Posting less also hurts reach, reducing total weekly impressions by 35% to 43% even as impressions per post increase by just 1% to 5%.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 28,
+      "section": "QUICK LINKS",
+      "heading": "THE INFLUENCE OF \"FREE\" (1 MINUTE READ)",
+      "url": "https://marketingshots.substack.com/p/the-influence-of-free?utm_source=tldrmarketing",
+      "blurb": "People ignore the downside of a free offer because it carries no risk of loss, so a free option can beat a better deal that costs anything at all.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    },
+    {
+      "ref": 29,
+      "section": "QUICK LINKS",
+      "heading": "PREPARING YOUR PALLETTE (2 MINUTE READ)",
+      "url": "https://deanjackson.com/blog/preparing-your-pallette/?utm_source=tldrmarketing",
+      "blurb": "Like a painter mixing colors before painting, writers find ads easier to draft when every objection and selling point already has its own short paragraph.",
+      "source_email": "tldr_marketing_2026-12-17_extracted.json",
+      "article_text": "",
+      "fetch_status": "failed: HTTP Error 402: Payment Required"
+    }
+  ],
+  "dropped": []
+}
