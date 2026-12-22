@@ -1,0 +1,143 @@
+{
+  "kept": [
+    {
+      "ref": 8,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "MISTRAL 5. NANO AND FLASH (8 MINUTE READ)",
+      "url": "https://mistral.ai/news/mistral-5/?utm_source=tldrai",
+      "blurb": "Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and costs $0.21 per million input tokens and $0.60 per million output tokens."
+    },
+    {
+      "ref": 9,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "INKLING INTERACTION (12 MINUTE READ)",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/?utm_source=tldrai",
+      "blurb": "Thinking Machines' Inkling Interaction is a real-time model that follows what a user is seeing, saying, and doing. It can interject or stay quiet, and it runs background tasks while it keeps listening and speaking."
+    },
+    {
+      "ref": 10,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "WHAT HAPPENS AFTER AN AGENT PULL REQUEST MERGES (22 MINUTE READ)",
+      "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges?utm_source=tldrai",
+      "blurb": "Agent pull requests were fixed more frequently than human ones, with 13.7% of agent pull requests being bad merges versus 7% for human pull requests. This disparity is largely due to size, as 29% of agent pull requests involved over 500 lines compared to 15% for humans. Despite only a third of agent pull requests undergoing human review, it had no significant impact on reducing defects, but passing CI checks did slightly reduce the frequency of fixing changes."
+    },
+    {
+      "ref": 11,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "NEON VS OPUS: WE MEASURED WHAT BENCHMARKS CAN'T TELL YOU (10 MINUTE READ)",
+      "url": "https://devin.ai/blog/neon-vs-opus?utm_source=tldrai",
+      "blurb": "Devin integrated Google's Gemini 4 Neon into its harness, showing better user experience compared to Opus 5.5 despite similar coding benchmark scores. Neon sessions showed improved task completion, reduced user frustration, and fewer scope overreach complaints by emphasizing staying in scope and working through blockers. Though Opus excels in verification and UI work, Neon's communication and progress tracking make it a better fit for asynchronous workflows, pointing to future multi-model architectures prioritizing UX."
+    },
+    {
+      "ref": 12,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "MAPPING THE AI EVALUATION ECOSYSTEM: EXPERTISE, ACCESS AND OPENNESS (15 MINUTE READ)",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem?utm_source=tldrai",
+      "blurb": "An interactive Rolodex lists 72 organizations involved in AI evaluation, detailing their expertise, evaluation history, and access to models. Embedded access remains concentrated among developers like Anthropic and OpenAI, primarily benefiting firms in the US and UK. Open-weight models and public benchmarks facilitate broader third-party assessments, enhancing scrutiny and safety evaluations across various risks and contexts."
+    },
+    {
+      "ref": 16,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "PERPLEXITY FOR ENGINEERING (6 MINUTE READ)",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering?utm_source=tldrai",
+      "blurb": "Perplexity launched Perplexity for Engineering, a coding agent that works across local machines, remote servers, and the cloud."
+    },
+    {
+      "ref": 17,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "META'S MUSE REALTIME VOICE (2 MINUTE READ)",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice?utm_source=tldrai",
+      "blurb": "Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It keeps the conversation going while a Muse text model or the developer's own agent handles work in the background."
+    },
+    {
+      "ref": 18,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "SMOLSWARM: LEARNING TO COLLABORATE THROUGH SELF-DISTILLATION (12 MINUTE READ)",
+      "url": "https://huggingface.co/blog/smolswarm?utm_source=tldrai",
+      "blurb": "SmolSwarm is an open recipe from Hugging Face for training AI agents to collaborate through a shared message board. It fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork."
+    },
+    {
+      "ref": 19,
+      "section": "MISCELLANEOUS",
+      "heading": "CLAUDE CONJECTURES (10 MINUTE READ)",
+      "url": "https://www.anthropic.com/conjectures?utm_source=tldrai",
+      "blurb": "Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas that teams of Claude agents found in public genomics data. Each idea has strong supporting evidence and still awaits confirmation by experiment."
+    },
+    {
+      "ref": 20,
+      "section": "MISCELLANEOUS",
+      "heading": "GROK 1.7T IS IN RL (1 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/DzYAvl",
+      "blurb": "Grok 4.8 will be released next week with major improvements over Grok 4.7. Grok 4.9 will be released in three or four weeks, and all signs suggest it will be strong. The next model will start training on Christmas Eve. It will be trained from the beginning with double the context length of Grok 4.9."
+    },
+    {
+      "ref": 22,
+      "section": "QUICK LINKS",
+      "heading": "SALESFORCE HAS DEBUTED AT #1 ON THE ARTIFICIAL ANALYSIS DECISION INDEX V2.1, WITH KOA DECISIONS (PREVIEW) SCORING 81 (3 MINUTE READ)",
+      "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview?utm_source=tldrai",
+      "blurb": "Koa Decisions is a proprietary decision model accessible through Salesforce's Agentforce Labs API on a preview basis."
+    },
+    {
+      "ref": 23,
+      "section": "QUICK LINKS",
+      "heading": "MAKE AN AUDIO MODEL YOURS: INTRODUCING SIGNATURE MODELS (7 MINUTE READ)",
+      "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models?utm_source=tldrai",
+      "blurb": "Signature models can be trained on distinct styles using music clips or sound effects as reference."
+    },
+    {
+      "ref": 24,
+      "section": "QUICK LINKS",
+      "heading": "CLAUDE BRINGS VOICE TO MORE APPS AND LANGUAGES (3 MINUTE READ)",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type?utm_source=tldrai",
+      "blurb": "Claude's desktop app now has quick write, a beta feature for dictating into almost any app or website."
+    },
+    {
+      "ref": 27,
+      "section": "QUICK LINKS",
+      "heading": "HERMES MOBILE LETS YOU CONTROL YOUR HERMES AGENT FROM YOUR PHONE, WHETHER IT RUNS ON YOUR PC, LAPTOP, OR IN HERMES CLOUD (2 MINUTE READ)",
+      "url": "https://hermesagent.com/mobile?utm_source=tldrai",
+      "blurb": "Hermes Mobile lets users chat with their open-source Hermes agent from a phone to research, write, code, and automate."
+    },
+    {
+      "ref": 28,
+      "section": "QUICK LINKS",
+      "heading": "GOOGLE PREPARES GEMINI HELIUM AND ANTIGRAVITY AGENTS MENU (3 MINUTE READ)",
+      "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/?utm_source=tldrai",
+      "blurb": "Google's Antigravity build reveals a new Helium model with a \"Medium\" reasoning effort, but its release remains uncertain."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "WISPR FLOW IS NOW ON LINUX. SAY YOUR PROMPTS AND THEY LAND IN YOUR TERMINAL (SPONSOR)",
+      "url": "https://ref.wisprflow.ai/tldr-dec18-ai-primary-headline?sp=n1gfaRXomPz8PhZZ9ftEZ-KI",
+      "blurb": "If you live in a terminal, the prompt is the slow part. You know what the agent needs: which files, what broke, what not to touch. Typing it all out takes longer than the fix, so most of it gets cut.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "THE SPEECH-TO-TEXT MODEL THAT MADE FEWER ERRORS THAN GOOGLE'S AND OPENAI'S (SPONSOR)",
+      "url": "https://ref.wisprflow.ai/tldr-dec18-ai-secondary-headline?sp=izRARDmbDGwNVvQVbUIEW0vw",
+      "blurb": "Canto-2 runs inside Wispr Flow [14]. On real-world English dictation it made fewer errors than every other model tested, including Google Gemini 3.1 Pro and OpenAI GPT Transcribe. Say your prompt and clean, formatted text lands in Cursor, Claude or ChatGPT, with your library names spelled right. See the Canto-2 results [15]",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 21,
+      "section": "QUICK LINKS",
+      "heading": "AI AGENTS ARE DOING THE HOLIDAY SHOPPING. CAN THEY BUY FROM YOU? (SPONSOR)",
+      "url": "https://zeroclick.ai/?utm_source=tldr&utm_medium=sponsored&utm_campaign=tldr121826&utm_content=holiday&utm_id=2blx6du2f4&sp=e9BnveIy_mWANypqmWOlamhB",
+      "blurb": "Black Friday week saw AI agent checkout traffic rise 517%. ZeroClick's Agent Storefront lets them buy from you. $0 to set up, and no subscription fees.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 25,
+      "section": "QUICK LINKS",
+      "heading": "STOP TYPING PROMPTS. SAY THEM INSTEAD (SPONSOR)",
+      "url": "https://ref.wisprflow.ai/tldr-dec18-ai-quicklinks2-headline?sp=XNakvivRwTAgzC0nDHbIY61Y",
+      "blurb": "Wispr Flow turns what you say into clean, formatted text in Cursor, Claude Code or any app, 4x faster than typing. Mac, Windows, Linux, iPhone and Android. Try Wispr Flow free [26]",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}
