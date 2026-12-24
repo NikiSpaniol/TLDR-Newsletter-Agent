@@ -1,0 +1,3 @@
+It looks like this message doesn't actually contain any article summaries to work from — the prompt cuts off right after "Here are the article summaries for this edition:" with nothing following it.
+
+Since the brief requires everything I say to be accurate and tied to real source material (and explicitly forbids inventing or padding content), I can't write the actual episode without the stories themselves. Could you paste in the article summaries and their flagged hooks? Once I have those, I'll turn them straight into the full flowing script in Niki's voice, following all the formatting and tone rules above.
