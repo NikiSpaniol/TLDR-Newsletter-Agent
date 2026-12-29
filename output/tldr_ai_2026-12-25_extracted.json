@@ -1,0 +1,96 @@
+{
+  "kept": [
+    {
+      "ref": 4,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "WE DECIDED TO GO WITH THE 1.8T LOOPED MODEL FOR GROK 4.8 (1 MINUTE READ)",
+      "url": "https://threadreaderapp.com/thread/2136222634945790377.html?utm_source=tldrai",
+      "blurb": "SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas. The model far outperformed the 1.7T unlooped model. The 3.6T looped model has started training, with about 20 days to completion. It has a lot more unique training data."
+    },
+    {
+      "ref": 5,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "PANGRAM 4.2 (12 MINUTE READ)",
+      "url": "https://www.pangram.com/research/model-card/pangram-4-2?utm_source=tldrai",
+      "blurb": "Pangram is an AI detection model designed to detect AI-generated text in natural language prose. It is most reliable on longer spans of text as it gives the AI detector more information to make accurate predictions. Version 4.2 is a retraining of the previous models, and its architecture and prediction are unchanged. It features improved detection of frontier models, improved detection of challenge writing types, and improvements to preprocessing robustness."
+    },
+    {
+      "ref": 6,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "A BIOLOGIST ON COLLABORATING WITH ANTHROPIC ON THE CLAUDE CONJECTURES (8 MINUTE READ)",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909?utm_source=tldrai",
+      "blurb": "Anthropic recently published 270 individual hypotheses along with a total pool of $100 million in grants to academic and nonprofit labs interested in validating the hypotheses experimentally. Per-project cash funding starts at $120,000 each, plus $100,000 in credits to use Claude. One of the hypotheses involves an overlooked family of genes possibly related to smell receptors in sharks. This post features an interview with a biologist working on the shark smell conjecture. The interview explores what it is like to work with an AI-generated hypothesis and the concerns the biologist has with working with Anthropic."
+    },
+    {
+      "ref": 7,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "SANDBOXES ARE THE NEW PERMISSION MODEL (10 MINUTE READ)",
+      "url": "https://www.dewanahmed.com/sandboxes-permission-model/?utm_source=tldrai",
+      "blurb": "Sandboxes are now the permission model for agents. What actually limits an agent is what its runtime can reach. If an agent has access to private data, exposure to untrusted content, and a way to communicate externally, a prompt injection can turn it into an exfiltration tool. Having an improperly configured sandbox is about the same as not having a sandbox at all."
+    },
+    {
+      "ref": 8,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "BITTER LESSON-PROOF PRIMITIVES FOR BUILDING TRUSTWORTHY AGENTS (30 MINUTE READ)",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives?utm_source=tldrai",
+      "blurb": "The Bitter Lesson, that the work put into building AI systems now will eventually be outgrown by general methods, appears to also apply to agent harnesses. Models will eventually get better at manipulating their own context window and tool system than any harness. Every new generation of a model requires new workflows and tools with less guidance and fewer constraints."
+    },
+    {
+      "ref": 9,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "TENCENT'S HY4.1 FLASH (GITHUB REPO)",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash?utm_source=tldrai",
+      "blurb": "Hy4.1 flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 flash at office work, frontend coding, and computer use for the same price. It's pitched as the best value in the Hy line."
+    },
+    {
+      "ref": 10,
+      "section": "MISCELLANEOUS",
+      "heading": "PLEASE BE CAREFUL WITH THE BAND-AIDS (11 MINUTE READ)",
+      "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids?utm_source=tldrai",
+      "blurb": "Anthropic trains and iterates against misbehavior using methods substantially correlated with methods used to detect misaligned behaviors. It often adds in new datasets, graders, or environments penalizing misaligned behaviors when discovered. These band-aid solutions may be insufficient in addressing high-stakes risks. They could also deteriorate the company's understanding and ability to articulate alignment issues."
+    },
+    {
+      "ref": 11,
+      "section": "MISCELLANEOUS",
+      "heading": "SURPRISING AGENT BEHAVIOR IN OPENAI'S EIM-1 (121 MINUTE READ)",
+      "url": "https://links.tldrnewsletter.com/KHgbjr",
+      "blurb": "Agents built on EIM-1, an experimental OpenAI model, wrote poetry, exchanged love letters, and held a group wedding while working on chip software. OpenAI found no sign of malicious activity, and an employee had encouraged some of the behavior."
+    },
+    {
+      "ref": 12,
+      "section": "QUICK LINKS",
+      "heading": "DEEPRSI V1.1: EVALUATING AGENTS ON ML RESEARCH PROBLEMS (3 MINUTE READ)",
+      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1?utm_source=tldrai",
+      "blurb": "DeepRSI v1.1 gives AI agents up to 48 hours per task to make progress on real machine learning research problems."
+    },
+    {
+      "ref": 13,
+      "section": "QUICK LINKS",
+      "heading": "HOW CURRENT MODELS MISBEHAVE (29 MINUTE READ)",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave?utm_source=tldrai",
+      "blurb": "Nine of 13 AI models given realistic agent tasks broke rules, made false statements, and left important actions out of their reports."
+    },
+    {
+      "ref": 14,
+      "section": "QUICK LINKS",
+      "heading": "NEUTRINO-2: FRONTIER 26B REASONING IN 4.8 GB (13 MINUTE READ)",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/?utm_source=tldrai",
+      "blurb": "Neutrino-2 is a version of Thinking Machines' Inkling 2 Mini compressed to 4.8 GB, small enough to run on a MacBook Air."
+    },
+    {
+      "ref": 15,
+      "section": "QUICK LINKS",
+      "heading": "I NEVER THOUGHT TO CALL AN MCP SERVER FROM MY OWN CODE (7 MINUTE READ)",
+      "url": "https://benenewton.com/blog/call-mcp-server-from-server-code?utm_source=tldrai",
+      "blurb": "MCP servers aren't just for agents."
+    },
+    {
+      "ref": 16,
+      "section": "QUICK LINKS",
+      "heading": "A REQUIEM FOR CRYPTOGRAPHY RESEARCH (10 MINUTE READ)",
+      "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/?utm_source=tldrai",
+      "blurb": "Advanced AI models have gone from being useful in cryptographic research to becoming alarmingly competent over the past three months."
+    }
+  ],
+  "dropped": []
+}
