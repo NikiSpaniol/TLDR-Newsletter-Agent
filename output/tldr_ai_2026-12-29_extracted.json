@@ -1,0 +1,127 @@
+{
+  "kept": [
+    {
+      "ref": 6,
+      "section": null,
+      "heading": "LEARN MORE",
+      "url": "https://www.qualcomm.com/data-center?cmpid=dsp-XeE0MFSvFL&utm_source=TLDR&utm_medium=dsp&utm_campaign=fy27dragonfly&utm_content=cta_learn&utm_term=2026-12-29_tldr_ai",
+      "blurb": "\ud83d\ude80"
+    },
+    {
+      "ref": 7,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "INSIDE THE MIND OF A DEEPSEEK ENGINEER (18 MINUTE READ)",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer?utm_source=tldrai",
+      "blurb": "Liu Shengyu, a researcher at DeepSeek who specializes in kernel development and optimization, recently published a year-end reflection that shares a window into how the Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all. The essay reflects on how AI might reshape human society, the 'Big Sleep Theory', and why he has chosen to stay at DeepSeek despite the technology steadily rendering his own expertise obsolete. This post contains an AI-assisted English translation of the essay."
+    },
+    {
+      "ref": 8,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "AMAZON BEDROCK INTRODUCES MANAGED AGENTS FOR OPENAI (17 MINUTE READ)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview?utm_source=tldrai",
+      "blurb": "AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock. Bedrock handles inference and session persistence while customers retain control over tool execution, infrastructure, and permissions."
+    },
+    {
+      "ref": 9,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "OPEN PROBLEMS FOR AI EVALUATIONS (14 MINUTE READ)",
+      "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations?utm_source=tldrai",
+      "blurb": "Any controlled measurement of model properties is, at best, a partial view of the real thing. Evals give the public a very patchy view of real-world usage and impacts, and they provide very little information about anything the companies choose to keep private. AI's status as a product delivered by megacorps means that knowledge does not confer power. The technology is unprecedentedly transformational, so the public should not accept only precedented amounts of leverage over it."
+    },
+    {
+      "ref": 10,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "AS AI BECOMES EASIER TO BUILD... (18 MINUTE READ)",
+      "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build?utm_source=tldrai",
+      "blurb": "Building strong AI models is no longer a thing only well-funded labs are capable of. In the near future, domain experts will be able to build their own models from scratch, bringing intelligence to where knowledge lives. Anthropic's decision to restrict pre-training research will make it harder for emerging competitors to erode the AI lab's moat. The companies whose success was built on openly shared scientific research, open-source software, and huge amounts of human-generated knowledge, most of it taken without compensating its creators, are now restricting access to the capabilities that could enable others to follow in their footsteps."
+    },
+    {
+      "ref": 11,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "DO LANGUAGE MODELS REPORT WHAT THEY ACTUALLY WANT? (4 MINUTE READ)",
+      "url": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want?utm_source=tldrai",
+      "blurb": "Across 150 task pairs, Gemma-3-27B's stated preferences matched its actual choices over 75% of the time. Steering its internal preference axis reversed both in over 80% of cases, suggesting a shared mechanism drives self-reported preferences and behavior."
+    },
+    {
+      "ref": 13,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "INTRODUCING LEARNER-1 (24 MINUTE READ)",
+      "url": "https://supermemory.ai/learner-1/?utm_source=tldrai",
+      "blurb": "Learner-1 is a dreamer model that pushes the Pareto frontier of capabilities and cost. Dreaming is a process where an agent merges notes, corrects the ones that were wrong, and removes the stale ones to consolidate its memory. Both OpenAI and Anthropic have published research on dreaming being an effective technique for improving agent memory, but the process is expensive, and it does not scale well. Learner-1 as an auxiliary model, so the model which does the task is not the one which writes its memory. It is trained only to write memory, freeing up more expensive models from having to write notes."
+    },
+    {
+      "ref": 14,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "SUPERINTELLIGENCE 1 (HUGGING FACE REPO)",
+      "url": "https://huggingface.co/plasmova/Superintelligence-1?utm_source=tldrai",
+      "blurb": "Superintelligence 1 is a 72.9M-parameter frontier reasoning language model trained on just 20B tokens. It outperforms billion-parameter models up to 2,400x larger across math and science reasoning. The tiny research model is optimized for math and science reasoning and is not a general-purpose encyclopedia. The model code and weights are released under Apache 2.0, but users retraining for commercial applications should review upstream dataset terms."
+    },
+    {
+      "ref": 15,
+      "section": "MISCELLANEOUS",
+      "heading": "CLAUDE OPUS 5.6 IS CAPABLE BUT TROUBLED (37 MINUTE READ)",
+      "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled?utm_source=tldrai",
+      "blurb": "Claude Opus 5.6 ranks first on Artificial Analysis and leads TerminalBench 4.1 at a higher cost per task than rivals. Users report that it creates unrequested rules and has silently altered data."
+    },
+    {
+      "ref": 16,
+      "section": "MISCELLANEOUS",
+      "heading": "INTRUDER BREACHED MISTRAL AI'S VIBE SANDBOXES (3 MINUTE READ)",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html?utm_source=tldrai",
+      "blurb": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and session histories."
+    },
+    {
+      "ref": 17,
+      "section": "QUICK LINKS",
+      "heading": "TLDR IS HIRING CURATORS FOR TLDR AI, PRODUCT, AND HARDWARE! (TLDR CURATOR, 2-5 HRS/WEEK)",
+      "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrai",
+      "blurb": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions [17]."
+    },
+    {
+      "ref": 18,
+      "section": "QUICK LINKS",
+      "heading": "WHAT A ROBOT DOES WITH A BILLION TOKENS A DAY (11 MINUTE READ)",
+      "url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion?utm_source=tldrai",
+      "blurb": "Robots have to process continuous streams of high-dimensional sensor data and produce actions at correspondingly high frequency."
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "OPENAI ADDS IPHONE APP PREVIEWS TO CODEX CLOUD (3 MINUTE READ)",
+      "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446?utm_source=tldrai",
+      "blurb": "OpenAI added live iPhone and iPad app previews to Codex Cloud, letting ChatGPT Plus, Pro, and Business users build and try iOS apps without setting up Xcode."
+    },
+    {
+      "ref": 20,
+      "section": "QUICK LINKS",
+      "heading": "CLAUDE OPUS 5.6 AND SONNET 5.6 ARE NOW AVAILABLE ON GOOGLE CLOUD (2 MINUTE READ)",
+      "url": "https://discuss.google.dev/t/claude-opus-5-6-and-claude-sonnet-5-6-are-now-available-on-google-cloud/427982?utm_source=tldrai",
+      "blurb": "Developers can now access both Claude models through Google Cloud for coding, agentic workflows, and knowledge work."
+    },
+    {
+      "ref": 21,
+      "section": "QUICK LINKS",
+      "heading": "BUILD AND PUBLISH LIVE WEB APPS STRAIGHT FROM ANTIGRAVITY! (2 MINUTE READ)",
+      "url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876?utm_source=tldrai",
+      "blurb": "Antigravity Apps can turn a prompt into a live web app without users touching server setup or clicking through a cloud console."
+    }
+  ],
+  "dropped": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "WATTS IN. TOKENS OUT. OPTIMIZE EVERYTHING IN BETWEEN. (SPONSOR)",
+      "url": "https://www.qualcomm.com/data-center?cmpid=dsp-XeE0MFSvFL&utm_source=TLDR&utm_medium=dsp&utm_campaign=fy27dragonfly&utm_content=header_watts_tokens_out&utm_term=2026-12-29_tldr_ai",
+      "blurb": "At hyperscale, that ratio is your business model\u2014and right now a chunk of your watts becomes heat instead of tokens.",
+      "drop_reason": "sponsor tag"
+    },
+    {
+      "ref": 12,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "REACH 7 MILLION TECH PROFESSIONALS READING TLDR (SPONSOR)",
+      "url": "https://advertise.tldr.tech/?utm_source=tldrai&utm_medium=newsletter&utm_campaign=secondary12292026&sp=TZIsyl5Pgk74yjE2CyXjccy9",
+      "blurb": "Ads get ignored on social media but not in TLDR! Reach AI engineers, researchers and ML leaders where they actually pay attention. Learn more about sponsorship opportunities [12].",
+      "drop_reason": "sponsor tag"
+    }
+  ]
+}

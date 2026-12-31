@@ -1,0 +1,124 @@
+{
+  "kept": [
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "TOGETHER WITH [TLDR]",
+      "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrai",
+      "blurb": "TLDR AI 2026-12-31"
+    },
+    {
+      "ref": 4,
+      "section": null,
+      "heading": "TLDR IS HIRING CURATORS FOR TLDR AI, PRODUCT, AND HARDWARE! (TLDR CURATOR, 2-5 HRS/WEEK)",
+      "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrai",
+      "blurb": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions [4]."
+    },
+    {
+      "ref": 5,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "GROK 5 (1 MINUTE READ)",
+      "url": "https://threadreaderapp.com/thread/2138440381725319215.html?utm_source=tldrai",
+      "blurb": "Grok 5 exceeds all publicly released frontier models on some real-world Tesla/SpaceX benchmarks, and it keeps getting better. The Grok 5 beta is now open to select users for feedback."
+    },
+    {
+      "ref": 6,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "ANTHROPIC IS MAKING SECURITY ITS TOP PRIORITY IN THE NEW YEAR (1 MINUTE READ)",
+      "url": "https://threadreaderapp.com/thread/2138418069097906601.html?utm_source=tldrai",
+      "blurb": "Anthropic has reallocated some of its best capabilities staff to security over the last few months. The team has made a lot of progress already, and the prioritization will increase even further in January. The industry needs to greatly ramp up its investment in security, even if it slows down model development. Anthropic is broadly in support of legislation that ties the amount of available AI R&D compute to clear security milestones or standards."
+    },
+    {
+      "ref": 7,
+      "section": "HEADLINES & LAUNCHES",
+      "heading": "QWEN-IMAGE-3.5 TAKES 10 REFERENCE IMAGES (2 MINUTE READ)",
+      "url": "https://www.qwencloud.com/models/qwen-image-3.5?utm_source=tldrai",
+      "blurb": "Alibaba's new image model can combine people, products, backgrounds, and styles from up to 10 images in one request. Alibaba says users can edit an image more than 100 times while keeping untouched areas consistent."
+    },
+    {
+      "ref": 8,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "HEURISTIC LEARNING AS LLM EVALUATION (6 MINUTE READ)",
+      "url": "https://www.wangxisen.com/blogs/hl-for-llm-eval?utm_source=tldrai",
+      "blurb": "Heuristic learning is a loop where a model writes a program, runs it, reads the result, and revises it. This post turns the loop into an evaluation. The tasks, loop, and budget are fixed, and only the model is changed. Each metric in the eval ranks models by the programs they wrote."
+    },
+    {
+      "ref": 9,
+      "section": "DEEP DIVES & ANALYSIS",
+      "heading": "WHAT'S LEFT FOR ROBOT LEARNING? (18 MINUTE READ)",
+      "url": "https://itcanthink.substack.com/p/is-robot-learning-over?utm_source=tldrai",
+      "blurb": "As general AI models get better at spatial reasoning, robotics teams can gain an edge by collecting and testing data from real deployments. One robot folded 850 napkins in a day with 99.4% success and no human intervention. It still worked at about 60% of human speed."
+    },
+    {
+      "ref": 10,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "XIAOMI'S ROBOTS FOLD 3,294 BOXES (2 MINUTE READ)",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2?utm_source=tldrai",
+      "blurb": "Xiaomi reports that robots running its XR-2 model folded 3,294 boxes autonomously in a 20-hour factory run. The same model followed natural language instructions for more than 200 tasks in unfamiliar settings without additional training."
+    },
+    {
+      "ref": 11,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "QWEN-AUDIO-4-LIVE LISTENS WHILE IT SPEAKS (3 MINUTE READ)",
+      "url": "https://www.qwencloud.com/models/qwen-audio-4-live?utm_source=tldrai",
+      "blurb": "Alibaba's new voice model lets users interrupt a reply to change a request or add instructions. It uses pauses, intonation, and conversational context to distinguish an interruption from a hesitation or a quick acknowledgment."
+    },
+    {
+      "ref": 12,
+      "section": "ENGINEERING & RESEARCH",
+      "heading": "ANT'S LLADA DRAFTS TOKENS IN PARALLEL (6 MINUTE READ)",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview?utm_source=tldrai",
+      "blurb": "LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model. Ant Group reports that the open vision-language model ran 3.27 times as fast on general tasks as it did generating one token at a time."
+    },
+    {
+      "ref": 13,
+      "section": "MISCELLANEOUS",
+      "heading": "10 PREDICTIONS FOR 2027 (11 MINUTE READ)",
+      "url": "https://aspiringforintelligence.substack.com/p/predictions-for-2027?utm_source=tldrai",
+      "blurb": "In 2027, cybersecurity will have its best funding year on record, Palo Alto Networks will become the first $500 billion pureplay security company, and OpenAI will go public with a higher net favorability rating than Anthropic. Venture deal activity will fall for the first time since 2023, and a top inference cloud will get acquired for under $10 billion. A large neo-cloud will go bust, venture dollars will flow meaningfully into AI apps, and agents in the workforce will outnumber humans. Open-source models will become more widely adopted and trusted, and AI native services firms will reach over $100 million in revenue with a fraction of the headcount."
+    },
+    {
+      "ref": 14,
+      "section": "MISCELLANEOUS",
+      "heading": "2027 AI PREDICTIONS (7 MINUTE READ)",
+      "url": "https://cocohearts.substack.com/p/2027-ai-predictions?utm_source=tldrai",
+      "blurb": "2027 is when the compute buildout, RSI, and government intervention will all collide. The top five frontier labs will each reach 10 gigawatts of Blackwell-equivalent compute built or operated by the end of 2027. Full virtual coworkers will arrive in mid-2027, and the junior hiring freeze will spread past tech. There will likely be one major cybersecurity attack in 2027, but defense will hold overall thanks to proactive redteaming, a relatively small critical software surface, and increasingly widespread formal verification."
+    },
+    {
+      "ref": 15,
+      "section": "QUICK LINKS",
+      "heading": "ALMOST EVERY MODEL ON THE INTELLIGENCE VS TIME PER TASK FRONTIER WAS RELEASED IN THE LAST MONTH (1 MINUTE READ)",
+      "url": "https://threadreaderapp.com/thread/2138440325429616781.html?utm_source=tldrai",
+      "blurb": "Anthropic, OpenAI, and Google are on the Pareto frontier, with GPT-6 Luna being the fastest."
+    },
+    {
+      "ref": 16,
+      "section": "QUICK LINKS",
+      "heading": "WHAT IS A PAUSE FOR? (5 MINUTE READ)",
+      "url": "https://www.greaterwrong.com/posts/xk6mwCddkQbyGEpAM/what-is-a-pause-for?utm_source=tldrai",
+      "blurb": "A pause should give alignment research and policy time to catch up."
+    },
+    {
+      "ref": 17,
+      "section": "QUICK LINKS",
+      "heading": "MUSK DISPUTES REPORT ON GROK'S USE OF CLAUDE (6 MINUTE READ)",
+      "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation?utm_source=tldrai",
+      "blurb": "SpaceX engineers used Claude to improve Grok for more than a year."
+    },
+    {
+      "ref": 18,
+      "section": "QUICK LINKS",
+      "heading": "TEN CODING AGENTS, ONE REPO (4 MINUTE READ)",
+      "url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935?utm_source=tldrai",
+      "blurb": "A team running coding agents in parallel found that 132 Git worktrees consumed 82 GB, leaving just 115 MB free."
+    },
+    {
+      "ref": 19,
+      "section": "QUICK LINKS",
+      "heading": "GOOGLE'S CHART SKILL GETS A TEST RUN (10 MINUTE READ)",
+      "url": "https://flaviocopes.com/research-visuals?utm_source=tldrai",
+      "blurb": "Flavio Copes used submarine cables to test three ways Google's research-visuals skill draws diagrams, from coded charts to AI-generated maps."
+    }
+  ],
+  "dropped": []
+}
